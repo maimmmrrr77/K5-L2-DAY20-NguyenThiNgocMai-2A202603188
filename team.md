@@ -6,11 +6,11 @@
 
 ## 1. Thành viên và vai trò
 
-| Thành viên | Họ tên / MSV | Round 1 | Round 2 |
+| Thành viên | Họ tên | MSV | Round 1 | Round 2 |
 |---|---|---|---|
-| TV1 | Điền thông tin | Data Lead + Annotator | Guideline Owner |
-| TV2 | Điền thông tin | Reviewer + Annotator | Annotator chính |
-| TV3 | Điền thông tin | Guideline Owner + Annotator | Reviewer |
+| TV1 | Nguyễn Thị Ngọc Mai | 2A202603188 | Data Lead + Annotator | Guideline Owner |
+| TV2 | Họ tên | MSV | Reviewer + Annotator | Annotator chính |
+| TV3 | Họ tên | MSV | Guideline Owner + Annotator | Reviewer |
 
 ## 2. Phân chia dữ liệu
 
@@ -91,6 +91,3 @@ Kiểm tra chéo tối thiểu 60 nhãn; kiểm tra nguồn, quyền riêng tư 
 - [ ] `present.pdf` (5 slide)
 - [ ] Exit ticket và retro cá nhân
 
-## 8. Lưu ý trước khi triển khai
-
-Đây là phương án phân công đề xuất cho nhóm 3 người, cần coach xác nhận vì đề gốc quy định nhóm 4–5 người. Dữ liệu hiện tại có clip trùng video nguồn và c05, c06 chưa xác minh giấy phép; cần thay thế hoặc xin coach xác nhận phương án xử lý, đồng thời xác minh quyền sử dụng trước khi gán chính thức. Nếu thay clip, giữ nguyên mã clip và cập nhật bảng phân công, nguồn và lựa chọn overlap nếu cần. Làm mờ biển số và khuôn mặt nhận diện được trong ảnh minh chứng. Các nhiệm vụ trong checklist chưa được xác nhận hoàn thành.

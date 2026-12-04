@@ -106,15 +106,6 @@
           "side",
           "back"
         ]
-      },
-      {
-        "name": "edge_zone",
-        "mutable": false,
-        "input_type": "checkbox",
-        "default_value": "false",
-        "values": [
-          "false"
-        ]
       }
     ]
   },
@@ -146,15 +137,6 @@
           "front",
           "side",
           "back"
-        ]
-      },
-      {
-        "name": "edge_zone",
-        "mutable": false,
-        "input_type": "checkbox",
-        "default_value": "false",
-        "values": [
-          "false"
         ]
       }
     ]
