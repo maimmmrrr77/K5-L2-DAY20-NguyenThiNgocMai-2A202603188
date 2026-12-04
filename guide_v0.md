@@ -6,7 +6,7 @@
 
 Bộ dữ liệu hiện có 10 clip, mỗi clip gồm 20 frame liên tiếp, tổng cộng 200 frame. Dữ liệu bao gồm giao lộ, đường đô thị, hẻm không vạch, đường bị phương tiện che khuất, cao tốc trời mưa và giao thông ban đêm.
 
-Nhóm chọn 4 lớp chính:
+Nhóm chọn 5 lớp chính:
 
 | Lớp | Kiểu hình đề xuất | Thuộc tính dự kiến |
 |---|---|---|
@@ -14,6 +14,7 @@ Nhóm chọn 4 lớp chính:
 | drivable | Polygon | Loại vùng đường, occluded |
 | traffic_light | Rectangle | Trạng thái đèn, occluded |
 | traffic_sign | Rectangle | Nhóm biển báo, occluded |
+| crosswalk | Polygon | Loại vạch cho người đi bộ |
 
 Ưu tiên lane và drivable để xử lý các cảnh hẻm, vạch mờ và che khuất; traffic_light và traffic_sign để nhận diện phần tử điều khiển giao thông.
 
