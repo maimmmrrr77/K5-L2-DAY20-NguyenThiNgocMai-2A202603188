@@ -1,0 +1,35 @@
+{
+  "job_id": 35,
+  "task_id": 32,
+  "clip": "c09",
+  "annotation_version": 0,
+  "tracks": 4,
+  "tracks_by_class": {
+    "drivable": 1,
+    "lane": 3
+  },
+  "frames_covered": 20,
+  "visible_shapes": 73,
+  "track_ids": [
+    60,
+    61,
+    62,
+    63
+  ],
+  "drivable_track_id": 60,
+  "drivable_single_polygon_per_frame": true,
+  "vehicle_exclusion_check": "All 20 stored frames have zero filled-label and lane-stroke overlap with the reviewed/dilated car and windshield-interior/wiper exclusion masks.",
+  "review_notes": [
+    "Assistant-supported annotation with vehicle-segmentation boundary assistance and visual review; not approved team-gold.",
+    "Per explicit user instruction, there is exactly ONE drivable track with ONE simple polygon in every frame, no separate road pieces or extra IDs.",
+    "The drivable annotation is the main contiguous visible foreground carriageway, ending at the lower car silhouettes, road edges and windshield foreground. It omits road beyond vehicle silhouettes to preserve one polygon without holes.",
+    "Moving wipers split the visible road into separate components in frames 3-7 and 17-19. Only the main connected road component is retained, per the one-polygon requirement; the other visible fragments are deliberately not additional road labels. Component fractions are recorded in geometry_checks.json.",
+    "The windshield rim/dashboard and both resting and moving wipers are excluded. Low-confidence false car detections on the dashboard, wiper and roadside debris were discarded.",
+    "Two genuine cars are excluded in all frames. SUV body portions missed behind the moving wiper in frames 3 and 7 were manually supplemented.",
+    "Visible white dashed paint on L1/R1 and the solid outer edge R2 have one stable boundary ID each. Only a contiguous visible paint portion is drawn per boundary per frame. Unclear or vehicle/wiper-covered paint is omitted.",
+    "No traffic sign, traffic-control signal or crosswalk is confidently visible in this clip. Red rear/brake lamps on vehicles are not traffic_light labels.",
+    "Fog limits the far road boundary. Water spray and reflections are not assumed to be lane markings. Coordinates and paint endpoints were visually reviewed and trimmed against foreground exclusions.",
+    "Annotation is conservative where rain/spray obscures the exact tyre contact edge; the visual review is not an independent human gold audit.",
+    "Keep this overlap annotation independent from other annotators copies; no IAA or acceptance rates are fabricated."
+  ]
+}

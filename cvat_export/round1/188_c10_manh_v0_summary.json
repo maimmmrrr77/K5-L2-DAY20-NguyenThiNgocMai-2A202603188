@@ -1,0 +1,44 @@
+{
+  "job_id": 32,
+  "task_id": 29,
+  "clip": "c10",
+  "annotation_version": 0,
+  "tracks": 15,
+  "tracks_by_class": {
+    "drivable": 1,
+    "crosswalk": 6,
+    "lane": 4,
+    "traffic_light": 2,
+    "traffic_sign": 2
+  },
+  "frames_covered": 20,
+  "visible_shapes": 188,
+  "track_ids": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "vehicle_exclusion_check": "All 20 stored frames have zero filled-label and lane-stroke overlap with the reviewed/dilated vehicle masks.",
+  "review_notes": [
+    "Assistant-supported annotation with vehicle-segmentation boundary assistance and visual review; not approved team-gold.",
+    "Drivable is the visible foreground on the ego side of the white solid divider and inside the right edge line; vehicle silhouettes are excluded.",
+    "Crosswalk is split into visible pieces with shared group 1, appearing from frame 6; the stop line is not labeled as crosswalk.",
+    "Lane strokes stop at vehicle exclusions. Right-edge pieces share group 3 and left boundary group 2.",
+    "Two green vehicle signal heads are annotated. Countdown displays above/beside the lights are not separate traffic-light objects.",
+    "The no-right-turn sign and visible Tran Phu road-name board are annotated; the latter is initially partly occluded.",
+    "Very small auxiliary signals and distant sign details still merit human review.",
+    "Keep this overlap annotation independent from other annotators copies; no IAA or acceptance rates are fabricated."
+  ]
+}

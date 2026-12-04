@@ -1,0 +1,34 @@
+{
+  "job_id": 31,
+  "task_id": 28,
+  "clip": "c08",
+  "annotation_version": 0,
+  "tracks": 10,
+  "tracks_by_class": {
+    "lane": 2,
+    "drivable": 1,
+    "traffic_sign": 7
+  },
+  "frames_covered": 20,
+  "visible_annotations": 159,
+  "track_ids": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "review_notes": [
+    "Assistant-supported annotation; keep separate from other annotators independent overlap copies.",
+    "Drivable follows the main connected visible road and occluding vehicle lower contours; reviewer should confirm the group drivable convention.",
+    "Roadside and overhead boards are small; reviewer should inspect their tightness and first visible frames.",
+    "Dashed lane boundaries keep stable track IDs across painted gaps and occlusion.",
+    "No confident traffic-light or crosswalk instance was identified in this clip; none was fabricated.",
+    "This is saved annotation, not an approved team-gold or a Release QA decision."
+  ]
+}

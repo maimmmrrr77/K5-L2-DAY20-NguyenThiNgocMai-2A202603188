@@ -1,0 +1,44 @@
+{
+  "job_id": 34,
+  "task_id": 31,
+  "clip": "c04",
+  "annotation_version": 0,
+  "tracks": 12,
+  "tracks_by_class": {
+    "drivable": 1,
+    "lane": 4,
+    "traffic_sign": 3,
+    "traffic_light": 4
+  },
+  "frames_covered": 20,
+  "visible_shapes": 205,
+  "track_ids": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+  ],
+  "drivable_track_id": 48,
+  "drivable_single_polygon_per_frame": true,
+  "vehicle_exclusion_check": "All 20 stored frames have zero filled-label and lane-stroke overlap with the reviewed/dilated vehicle masks.",
+  "review_notes": [
+    "Assistant-supported annotation with vehicle-segmentation boundary assistance and visual review; not approved team-gold.",
+    "Per explicit user instruction, there is exactly ONE drivable track with ONE simple polygon in every frame, no separate road pieces or extra IDs.",
+    "The drivable annotation is the contiguous foreground carriageway, ending at the lower visible vehicle silhouettes. It conservatively omits visible road beyond those vehicles to preserve one polygon without holes.",
+    "Visible white dashed lane paint is labeled on L1 and R1. Vehicle-covered and uncertain paint is omitted; portions of each boundary share groups 1 and 2 respectively.",
+    "No crosswalk is confidently visible in these 20 frames, so no crosswalk is invented.",
+    "Four actual vehicle signal housings are annotated, excluding nearby countdown displays. Green is recorded when visible; unknown is retained when the actual lamp is unclear.",
+    "No-entry and keep-right median signs and the right-side turn restriction are annotated. Keep-right is hidden by the passing SUV in frames 5 through 8 and marked outside then.",
+    "Road boundaries use reviewed segmentation exclusions, filled small enclosed mask holes, and a two-pixel protective margin. Paint endpoints were visually reviewed and trimmed at vehicle exclusions.",
+    "Very small auxiliary signals and distant sign details still merit human review.",
+    "Keep this overlap annotation independent from other annotators copies; no IAA or acceptance rates are fabricated."
+  ]
+}

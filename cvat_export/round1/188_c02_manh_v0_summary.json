@@ -1,0 +1,46 @@
+{
+  "job_id": 33,
+  "task_id": 30,
+  "clip": "c02",
+  "annotation_version": 0,
+  "tracks": 17,
+  "tracks_by_class": {
+    "drivable": 11,
+    "crosswalk": 2,
+    "traffic_sign": 3,
+    "traffic_light": 1
+  },
+  "frames_covered": 20,
+  "visible_shapes": 206,
+  "track_ids": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "vehicle_exclusion_check": "All 20 stored frames have zero filled-label and lane-stroke overlap with the reviewed/dilated vehicle masks.",
+  "review_notes": [
+    "Assistant-supported annotation with vehicle-segmentation boundary assistance and visual review; not approved team-gold.",
+    "Visible intersection road is partitioned only to represent vehicle/person holes in CVAT polygon format. All parts share group 1.",
+    "Crosswalk includes its full visible foreground extent and avoids occluders. Parts share group 2; off-image portions are clipped at the image boundary.",
+    "Only actual visible painted lane dividers are allowed by the user. No confident longitudinal divider is visible in this c02 intersection; no virtual lane is invented.",
+    "One overhead vehicle signal head is annotated, excluding its adjacent countdown. Color is unknown when the lamp itself is unclear, and green in frame 19.",
+    "Three median regulatory signs are annotated: no entry, keep right and a distant turn restriction. Decorative building emblems are excluded.",
+    "The cart exclusions in frames 5/6, passenger back in frame 6, and bag in frame 19 were manually corrected. Small enclosed segmentation holes are conservatively excluded from the road.",
+    "Very small auxiliary signals and distant sign details still merit human review.",
+    "Keep this overlap annotation independent from other annotators copies; no IAA or acceptance rates are fabricated."
+  ]
+}
