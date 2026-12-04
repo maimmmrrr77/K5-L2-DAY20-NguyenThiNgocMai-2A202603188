@@ -6,7 +6,7 @@
 
 Bộ dữ liệu hiện có 10 clip, mỗi clip gồm 20 frame liên tiếp, tổng cộng 200 frame. Dữ liệu bao gồm giao lộ, đường đô thị, hẻm không vạch, đường bị phương tiện che khuất, cao tốc trời mưa và giao thông ban đêm.
 
-Nhóm chọn 4 lớp chính:
+Nhóm chọn 5 lớp chính:
 
 | Lớp | Kiểu hình đề xuất | Thuộc tính dự kiến |
 |---|---|---|
