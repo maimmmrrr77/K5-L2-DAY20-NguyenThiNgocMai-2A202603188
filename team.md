@@ -21,9 +21,9 @@
 
 | Thành viên | Overlap clip | Clip riêng | Tổng clip | Tổng frame |
 |---|---|---|---:|---:|
-| TV1 | c08, c10 | c01, c03, c05 | 5 | 100 |
+| TV1 | c08, c10 | c01, c03,  | 4 | 80 |
 | TV2 | c08, c10 | c02, c04, c09 | 5 | 100 |
-| TV3 | c08, c10 | c06, c07 | 4 | 80 |
+| TV3 | c08, c10 | c06, c07, c05 | 5 | 100 |
 | **Tổng lượt gán** | **120 frame** | **160 frame** | **14** | **280** |
 
 TV3 nhận ít clip riêng hơn để phụ trách guideline, form và tổng hợp tài liệu.
