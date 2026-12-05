@@ -80,7 +80,7 @@ Ghi các điểm còn phân vân vào edge-case log. Chốt bốn lớp dự ki�
 Kiểm tra chéo tối thiểu 60 nhãn; kiểm tra nguồn, quyền riêng tư và quy cách frame trên toàn bộ dữ liệu. Nhóm cùng quyết định Release / Hold / Rework dựa trên số liệu thực tế.
 
 ## 7. Checklist sản phẩm nộp
-
+- Link drive: https://drive.google.com/drive/folders/133FG-RqZq0ugcQbmguXtW7T4r5g9kMFL?usp=sharing
 - [ ] `sources.csv`, `contact_sheet.jpg`, `frames/`
 - [ ] `guideline_v0.pdf`, `guideline_v1.pdf`, `changelog.md`
 - [ ] `prelabel_report.md`
