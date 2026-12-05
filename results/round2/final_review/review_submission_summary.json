@@ -1,0 +1,54 @@
+{
+  "qc_export": "results/round2/final_review/qc_review_completed.csv",
+  "qc_export_sha256": "048e6c9e1f8e6a3120d6fbe25362b000a72477444e841cabc0e55fa6e7534f55",
+  "qc_seed": 42,
+  "qc": {
+    "PASS": 45,
+    "FAIL": 15,
+    "UNCERTAIN": 0,
+    "SKIP": 0,
+    "UNREVIEWED": 0
+  },
+  "decisive_rate": {
+    "pass_rate": 0.75,
+    "fail_rate": 0.25
+  },
+  "failure_breakdown": {
+    "SCHEMA_UNVERIFIED": 5,
+    "GEOMETRY": 1,
+    "ANNOTATION_UNSPECIFIED": 7,
+    "ANNOTATION_CLASS": 2
+  },
+  "repair_status": {
+    "PENDING_SCHEMA": 5,
+    "FIXED_IN_PRIVATE_CANDIDATE": 3,
+    "PENDING_CORRECTION": 7
+  },
+  "missing_exports": [
+    {
+      "file": "crosswalk_decisions.csv",
+      "expected_items": 45,
+      "received_decisions": null
+    },
+    {
+      "file": "lane_decisions.csv",
+      "expected_items": 20,
+      "received_decisions": null
+    },
+    {
+      "file": "tracking_decisions.csv",
+      "expected_items": 6,
+      "received_decisions": null
+    },
+    {
+      "file": "cvat_interpolation_checklist.csv",
+      "expected_items": 29,
+      "received_decisions": null
+    }
+  ],
+  "tracking_evidence": {
+    "MATCH_SWAP_DUPLICATE": 4,
+    "OCCLUSION_FRAGMENTATION": 2
+  },
+  "decision": "HOLD"
+}

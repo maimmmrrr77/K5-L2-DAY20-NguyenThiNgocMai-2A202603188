@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final Review Dashboard · Nhóm 188</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink: #182821; --muted: #526458; --paper: #f5f6f0; --card: #fff;
+  --line: #dce3d9; --accent: #245d43; --light: #e6f1e5; --dark: #18362b;
+  --risk: #963d28; --risk-bg: #faede4; --quiet: #eef0eb;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.5 "Segoe UI", system-ui, sans-serif; }
+button, textarea, select, input { font: inherit; }
+button, select { cursor: pointer; }
+button { color: inherit; }
+button:focus-visible, select:focus-visible, a:focus-visible, textarea:focus-visible { outline: 3px solid #418868; outline-offset: 3px; }
+button:disabled { opacity: .48; cursor: default; }
+[hidden] { display: none !important; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(1480px, calc(100% - 66px)); margin: 0 auto; }
+.mast { background: var(--dark); color: #fff; padding: 23px 0 24px; }
+.mast-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.context { font: 700 .72rem/1.3 var(--mono); letter-spacing: .12em; color: #bbe0c1; text-transform: uppercase; }
+h1 { margin-top: 5px; font-size: clamp(1.7rem, 3vw, 2.55rem); line-height: 1.14; letter-spacing: -.05em; }
+.top-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; align-items: center; }
+.hold { color: #f5d69f; font: 700 .71rem var(--mono); letter-spacing: .06em; padding: 7px 8px; }
+.ghost { border: 1px solid #769486; color: #fff; background: transparent; border-radius: 7px; padding: 7px 11px; font-size: .83rem; }
+.ghost:hover { background: #29513e; }
+.tab-band { background: #fff; border-bottom: 1px solid var(--line); }
+#tabs { display: flex; gap: 4px; overflow-x: auto; }
+.tab { background: transparent; border: 0; border-bottom: 3px solid transparent; padding: 13px 14px 11px; white-space: nowrap; color: var(--muted); font-weight: 650; }
+.tab[aria-selected="true"] { color: var(--accent); border-color: var(--accent); }
+.tab:hover { background: var(--paper); }
+.tab .count { font: 700 .72rem var(--mono); margin-left: 4px; }
+main { padding: 18px 0 29px; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px 18px; margin-bottom: 14px; flex-wrap: wrap; }
+.progress-set { min-width: 205px; }
+#progress-label { font-size: .85rem; font-weight: 700; display: block; }
+progress { width: 100%; height: 6px; background: var(--line); border: 0; border-radius: 6px; display: block; margin-top: 5px; accent-color: var(--accent); }
+progress::-webkit-progress-bar { background: var(--line); border-radius: 6px; }
+progress::-webkit-progress-value { background: var(--accent); border-radius: 6px; }
+.toolbar-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.button, select { border: 1px solid var(--line); border-radius: 7px; background: #fff; padding: 8px 11px; font-size: .83rem; }
+.button:hover, select:hover { border-color: var(--accent); }
+.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
+.primary:hover { background: #194930; }
+.notice { background: #f7e8cc; color: #56391d; padding: 9px 12px; border-radius: 7px; margin-bottom: 12px; }
+.workspace { display: grid; grid-template-columns: minmax(210px, 245px) minmax(0, 1fr); gap: 14px; align-items: start; }
+aside, article { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+aside { position: sticky; top: 12px; }
+.list-header { display: flex; justify-content: space-between; align-items: center; gap: 7px; padding: 12px 10px; border-bottom: 1px solid var(--line); }
+.list-header h2 { font-size: .9rem; }
+.list-header select { padding: 5px; max-width: 132px; }
+#queue { display: grid; padding: 5px; max-height: min(70vh, 700px); min-height: 60px; overflow: auto; }
+.item { background: #fff; border: 1px solid transparent; text-align: left; border-radius: 7px; padding: 8px; display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 2px 6px; }
+.item:hover { background: var(--paper); }
+.item[aria-current="true"] { background: var(--light); border-color: #b0c7b0; box-shadow: inset 3px 0 var(--accent); }
+.item strong { font-family: var(--mono); font-size: .83rem; }
+.item small { color: var(--muted); grid-column: 1 / -1; font-size: .75rem; overflow-wrap: anywhere; }
+.pill { display: inline-flex; width: fit-content; border-radius: 5px; padding: 3px 6px; font: 700 .67rem/1.2 var(--mono); color: var(--muted); background: var(--quiet); }
+.pill.risk { background: var(--risk-bg); color: var(--risk); }
+.pill.good { background: var(--light); color: var(--accent); }
+.detail-head { padding: 15px 16px 12px; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+#item-key { color: var(--accent); font: 700 .73rem var(--mono); text-transform: uppercase; }
+#item-title { font-size: clamp(1.12rem, 2.1vw, 1.52rem); letter-spacing: -.025em; margin: 3px 0; }
+#item-meta { color: var(--muted); font-size: .82rem; }
+.nav-buttons { display: flex; gap: 5px; }
+.nav-buttons .button { min-width: 44px; }
+.frames { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; padding: 0 12px; }
+.figure { margin: 0; border-radius: 7px; overflow: hidden; background: #172d25; }
+.frame-media { width: 100%; aspect-ratio: 16 / 9; display: grid; place-items: center; border: 0; padding: 0; background: #192823; color: #fff; overflow: hidden; }
+.frame-media img, .frame-media canvas { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; }
+.frame-media img { pointer-events: none; }
+.frame-media:hover { outline: 2px solid #7fc096; outline-offset: -2px; }
+.frame-media span { font-size: .8rem; padding: 8px; overflow-wrap: anywhere; }
+figcaption { display: flex; justify-content: space-between; gap: 6px; color: #e4eee8; padding: 6px 8px; font-size: .75rem; }
+figcaption span { color: #b3cabd; }
+.evidence-extra { margin: 8px 13px 0; }
+.evidence-extra summary { cursor: pointer; font-weight: 650; font-size: .83rem; color: var(--accent); }
+.evidence-extra .frames { padding: 7px 0 0; }
+#facts { display: grid; gap: 8px; background: var(--paper); border-radius: 7px; margin: 12px; padding: 11px 12px; color: var(--muted); font-size: .83rem; }
+.fact { display: grid; grid-template-columns: minmax(95px, 130px) 1fr; gap: 7px 10px; }
+.fact strong { color: var(--ink); }
+.review { padding: 0 12px 14px; }
+.review-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.review-head h3 { font-size: .97rem; }
+fieldset { border: 0; margin: 7px 0 8px; padding: 0; min-width: 0; }
+legend { font-weight: 650; font-size: .84rem; padding: 0; margin: 0 0 5px; }
+.choices { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.choice { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; font-size: .83rem; font-weight: 650; }
+.choice:hover { border-color: var(--accent); }
+.choice[aria-pressed="true"] { background: var(--dark); color: #fff; border-color: var(--dark); }
+.review label { font-size: .84rem; font-weight: 650; display: block; margin-bottom: 4px; }
+textarea { resize: vertical; width: 100%; min-height: 65px; padding: 8px; border: 1px solid var(--line); border-radius: 7px; color: var(--ink); background: #fff; }
+.scope-input { width: 100%; border: 1px solid var(--line); border-radius: 7px; padding: 8px; margin-bottom: 8px; }
+.scope-input:focus-visible { outline: 3px solid #418868; outline-offset: 2px; }
+.saved { color: var(--muted); font-size: .75rem; }
+.empty { color: var(--muted); padding: 18px 12px; }
+footer { padding: 0 0 14px; font-size: .76rem; color: var(--muted); }
+dialog { border: 0; border-radius: 9px; background: #152d24; color: #fff; padding: 10px; max-width: 96vw; max-height: 96vh; }
+dialog::backdrop { background: #14211ce8; }
+.zoom-head { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 0 0 8px; }
+#zoom-media img, #zoom-media canvas { display: block; max-width: min(91vw, 1700px); max-height: 84vh; object-fit: contain; }
+@media (max-width: 780px) {
+  .wrap { width: calc(100% - 24px); }
+  .workspace { grid-template-columns: 1fr; }
+  aside { position: static; }
+  #queue { max-height: 178px; }
+  .mast-inner { align-items: flex-start; }
+  .mast { padding: 16px 0; }
+  .top-actions { max-width: 165px; }
+}
+@media (max-width: 460px) {
+  .frames { grid-template-columns: 1fr; }
+  .mast-inner { display: block; }
+  .top-actions { max-width: none; margin-top: 10px; justify-content: flex-start; }
+  .fact { grid-template-columns: 1fr; gap: 2px; }
+}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <div>
+      <p class="context">Lab Day 20 · Nhóm 188</p>
+      <h1>Xác minh Round 2</h1>
+    </div>
+    <div class="top-actions">
+      <span class="hold">HOLD</span>
+      <button class="ghost" type="button" id="backup">Sao lưu</button>
+      <button class="ghost" type="button" id="restore">Khôi phục</button>
+      <input id="backup-input" type="file" accept=".json,application/json" hidden>
+    </div>
+  </div>
+</header>
+<div class="tab-band"><nav id="tabs" class="wrap" role="tablist" aria-label="Hạng mục review"></nav></div>
+<main class="wrap" id="main-panel" role="tabpanel">
+  <noscript>Cần bật JavaScript để sử dụng dashboard.</noscript>
+  <div class="toolbar">
+    <div class="progress-set">
+      <label id="progress-label" for="progress"></label>
+      <progress id="progress" max="1" value="0"></progress>
+    </div>
+    <div class="toolbar-actions">
+      <button class="button" type="button" id="next-open">Đến mục chưa ghi</button>
+      <button class="button primary" type="button" id="export">Xuất CSV</button>
+    </div>
+  </div>
+  <div id="notice" class="notice" role="status" hidden></div>
+  <div class="workspace">
+    <aside aria-label="Danh sách cần kiểm tra">
+      <div class="list-header"><h2 id="queue-title">Danh sách</h2><select id="filter" aria-label="Lọc danh sách"></select></div>
+      <div id="queue"></div>
+    </aside>
+    <article id="detail">
+      <div class="detail-head">
+        <div>
+          <p id="item-key"></p>
+          <h2 id="item-title"></h2>
+          <p id="item-meta"></p>
+        </div>
+        <div class="nav-buttons">
+          <button class="button" id="prev" type="button" aria-label="Mục trước" title="Mục trước (←)">←</button>
+          <button class="button" id="next" type="button" aria-label="Mục sau" title="Mục sau (→)">→</button>
+        </div>
+      </div>
+      <div id="frames" class="frames"></div>
+      <div id="extra"></div>
+      <div id="facts"></div>
+      <div class="review">
+        <div class="review-head"><h3>Quyết định review</h3><span id="saved" class="saved" role="status"></span></div>
+        <div id="actions"></div>
+        <label for="notes" id="notes-label">Ghi chú</label>
+        <textarea id="notes" rows="2"></textarea>
+      </div>
+    </article>
+    <article id="empty" class="empty" hidden>Không có mục phù hợp với bộ lọc.</article>
+  </div>
+</main>
+<footer class="wrap">Review nội bộ · Ảnh nguồn có thể chứa thông tin nhận diện · Frame được đánh số từ 0</footer>
+<dialog id="zoom">
+  <div class="zoom-head"><strong id="zoom-title"></strong><button class="ghost" id="close-zoom" type="button">Đóng</button></div>
+  <div id="zoom-media"></div>
+</dialog>
+
+<script id="data" type="application/json">{"seed":42,"qc":[{"sample_id":"QC-006","clip_id":"c03","frame":14,"label":"traffic_sign","track_id":"2","auto_status":"AUTO_FAIL","auto_detail":"invalid or duplicate attribute edge_zone=false","cause":"c03 XML lacks task label metadata. edge_zone=false is undeclared in the fallback schema; verify the CVAT task schema.","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-006_c03_f14.jpg","source_image":"Nộp/frames/c03/188_c03_015.jpg","uid":"qc:QC-006","codes":"QCV-21 / QCV-22 / QCV-24","group":"fail"},{"sample_id":"QC-015","clip_id":"c03","frame":8,"label":"traffic_light","track_id":"14","auto_status":"AUTO_FAIL","auto_detail":"invalid or duplicate attribute edge_zone=false","cause":"c03 XML lacks task label metadata. edge_zone=false is undeclared in the fallback schema; verify the CVAT task schema.","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-015_c03_f08.jpg","source_image":"Nộp/frames/c03/188_c03_009.jpg","uid":"qc:QC-015","codes":"QCV-21 / QCV-22 / QCV-24","group":"fail"},{"sample_id":"QC-030","clip_id":"c03","frame":15,"label":"traffic_sign","track_id":"18","auto_status":"AUTO_FAIL","auto_detail":"invalid or duplicate attribute edge_zone=false","cause":"c03 XML lacks task label metadata. edge_zone=false is undeclared in the fallback schema; verify the CVAT task schema.","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-030_c03_f15.jpg","source_image":"Nộp/frames/c03/188_c03_016.jpg","uid":"qc:QC-030","codes":"QCV-21 / QCV-22 / QCV-24","group":"fail"},{"sample_id":"QC-039","clip_id":"c03","frame":9,"label":"traffic_light","track_id":"17","auto_status":"AUTO_FAIL","auto_detail":"invalid or duplicate attribute edge_zone=false","cause":"c03 XML lacks task label metadata. edge_zone=false is undeclared in the fallback schema; verify the CVAT task schema.","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-039_c03_f09.jpg","source_image":"Nộp/frames/c03/188_c03_010.jpg","uid":"qc:QC-039","codes":"QCV-21 / QCV-22 / QCV-24","group":"fail"},{"sample_id":"QC-045","clip_id":"c03","frame":1,"label":"drivable","track_id":"5","auto_status":"AUTO_FAIL","auto_detail":"Self-intersection[136 453]","cause":"c03 drivable track 5 frame 1 has a self-intersection at (136, 453).","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-045_c03_f01.jpg","source_image":"Nộp/frames/c03/188_c03_002.jpg","uid":"qc:QC-045","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"fail"},{"sample_id":"QC-054","clip_id":"c03","frame":6,"label":"traffic_sign","track_id":"2","auto_status":"AUTO_FAIL","auto_detail":"invalid or duplicate attribute edge_zone=false","cause":"c03 XML lacks task label metadata. edge_zone=false is undeclared in the fallback schema; verify the CVAT task schema.","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-054_c03_f06.jpg","source_image":"Nộp/frames/c03/188_c03_007.jpg","uid":"qc:QC-054","codes":"QCV-21 / QCV-22 / QCV-24","group":"fail"},{"sample_id":"QC-001","clip_id":"c05","frame":8,"label":"drivable","track_id":"3","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-001_c05_f08.jpg","source_image":"Nộp/frames/c05/188_c05_009.jpg","uid":"qc:QC-001","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-002","clip_id":"c02","frame":4,"label":"traffic_light","track_id":"16","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-002_c02_f04.jpg","source_image":"Nộp/frames/c02/188_c02_005.jpg","uid":"qc:QC-002","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-003","clip_id":"c07","frame":10,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-003_c07_f10.jpg","source_image":"Nộp/frames/c07/188_c07_011.jpg","uid":"qc:QC-003","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-004","clip_id":"c09","frame":9,"label":"lane","track_id":"3","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-004_c09_f09.jpg","source_image":"Nộp/frames/c09/188_c09_010.jpg","uid":"qc:QC-004","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-005","clip_id":"c04","frame":17,"label":"traffic_light","track_id":"10","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-005_c04_f17.jpg","source_image":"Nộp/frames/c04/188_c04_018.jpg","uid":"qc:QC-005","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-007","clip_id":"c06","frame":15,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-007_c06_f15.jpg","source_image":"Nộp/frames/c06/188_c06_016.jpg","uid":"qc:QC-007","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-008","clip_id":"c04","frame":13,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-008_c04_f13.jpg","source_image":"Nộp/frames/c04/188_c04_014.jpg","uid":"qc:QC-008","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-009","clip_id":"c04","frame":9,"label":"traffic_sign","track_id":"7","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-009_c04_f09.jpg","source_image":"Nộp/frames/c04/188_c04_010.jpg","uid":"qc:QC-009","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-010","clip_id":"c05","frame":1,"label":"traffic_sign","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-010_c05_f01.jpg","source_image":"Nộp/frames/c05/188_c05_002.jpg","uid":"qc:QC-010","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-011","clip_id":"c01","frame":8,"label":"traffic_light","track_id":"9","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-011_c01_f08.jpg","source_image":"Nộp/frames/c01/188_c01_009.jpg","uid":"qc:QC-011","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-012","clip_id":"c04","frame":13,"label":"lane","track_id":"3","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-012_c04_f13.jpg","source_image":"Nộp/frames/c04/188_c04_014.jpg","uid":"qc:QC-012","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-013","clip_id":"c07","frame":6,"label":"traffic_sign","track_id":"3","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-013_c07_f06.jpg","source_image":"Nộp/frames/c07/188_c07_007.jpg","uid":"qc:QC-013","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-014","clip_id":"c02","frame":14,"label":"traffic_sign","track_id":"13","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-014_c02_f14.jpg","source_image":"Nộp/frames/c02/188_c02_015.jpg","uid":"qc:QC-014","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-016","clip_id":"c01","frame":8,"label":"traffic_sign","track_id":"17","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-016_c01_f08.jpg","source_image":"Nộp/frames/c01/188_c01_009.jpg","uid":"qc:QC-016","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-017","clip_id":"c09","frame":15,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-017_c09_f15.jpg","source_image":"Nộp/frames/c09/188_c09_016.jpg","uid":"qc:QC-017","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-018","clip_id":"c02","frame":2,"label":"drivable","track_id":"6","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-018_c02_f02.jpg","source_image":"Nộp/frames/c02/188_c02_003.jpg","uid":"qc:QC-018","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-019","clip_id":"c07","frame":11,"label":"lane","track_id":"1","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-019_c07_f11.jpg","source_image":"Nộp/frames/c07/188_c07_012.jpg","uid":"qc:QC-019","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-020","clip_id":"c03","frame":10,"label":"crosswalk","track_id":"20","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-020_c03_f10.jpg","source_image":"Nộp/frames/c03/188_c03_011.jpg","uid":"qc:QC-020","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-021","clip_id":"c03","frame":4,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-021_c03_f04.jpg","source_image":"Nộp/frames/c03/188_c03_005.jpg","uid":"qc:QC-021","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-022","clip_id":"c01","frame":6,"label":"drivable","track_id":"20","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-022_c01_f06.jpg","source_image":"Nộp/frames/c01/188_c01_007.jpg","uid":"qc:QC-022","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-023","clip_id":"c02","frame":0,"label":"crosswalk","track_id":"11","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-023_c02_f00.jpg","source_image":"Nộp/frames/c02/188_c02_001.jpg","uid":"qc:QC-023","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-024","clip_id":"c07","frame":18,"label":"traffic_light","track_id":"5","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-024_c07_f18.jpg","source_image":"Nộp/frames/c07/188_c07_019.jpg","uid":"qc:QC-024","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-025","clip_id":"c05","frame":17,"label":"drivable","track_id":"2","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-025_c05_f17.jpg","source_image":"Nộp/frames/c05/188_c05_018.jpg","uid":"qc:QC-025","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-026","clip_id":"c02","frame":6,"label":"traffic_light","track_id":"16","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-026_c02_f06.jpg","source_image":"Nộp/frames/c02/188_c02_007.jpg","uid":"qc:QC-026","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-027","clip_id":"c07","frame":12,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-027_c07_f12.jpg","source_image":"Nộp/frames/c07/188_c07_013.jpg","uid":"qc:QC-027","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-028","clip_id":"c09","frame":17,"label":"lane","track_id":"1","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-028_c09_f17.jpg","source_image":"Nộp/frames/c09/188_c09_018.jpg","uid":"qc:QC-028","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-029","clip_id":"c04","frame":4,"label":"traffic_light","track_id":"8","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-029_c04_f04.jpg","source_image":"Nộp/frames/c04/188_c04_005.jpg","uid":"qc:QC-029","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-031","clip_id":"c06","frame":0,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-031_c06_f00.jpg","source_image":"Nộp/frames/c06/188_c06_001.jpg","uid":"qc:QC-031","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-032","clip_id":"c04","frame":8,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-032_c04_f08.jpg","source_image":"Nộp/frames/c04/188_c04_009.jpg","uid":"qc:QC-032","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-033","clip_id":"c04","frame":8,"label":"traffic_sign","track_id":"5","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-033_c04_f08.jpg","source_image":"Nộp/frames/c04/188_c04_009.jpg","uid":"qc:QC-033","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-034","clip_id":"c05","frame":3,"label":"traffic_sign","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-034_c05_f03.jpg","source_image":"Nộp/frames/c05/188_c05_004.jpg","uid":"qc:QC-034","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-035","clip_id":"c01","frame":4,"label":"traffic_light","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-035_c01_f04.jpg","source_image":"Nộp/frames/c01/188_c01_005.jpg","uid":"qc:QC-035","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-036","clip_id":"c04","frame":0,"label":"lane","track_id":"3","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-036_c04_f00.jpg","source_image":"Nộp/frames/c04/188_c04_001.jpg","uid":"qc:QC-036","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-037","clip_id":"c07","frame":9,"label":"traffic_sign","track_id":"4","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-037_c07_f09.jpg","source_image":"Nộp/frames/c07/188_c07_010.jpg","uid":"qc:QC-037","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-038","clip_id":"c02","frame":9,"label":"traffic_sign","track_id":"13","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-038_c02_f09.jpg","source_image":"Nộp/frames/c02/188_c02_010.jpg","uid":"qc:QC-038","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-040","clip_id":"c01","frame":1,"label":"traffic_sign","track_id":"2","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-040_c01_f01.jpg","source_image":"Nộp/frames/c01/188_c01_002.jpg","uid":"qc:QC-040","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-041","clip_id":"c09","frame":19,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-041_c09_f19.jpg","source_image":"Nộp/frames/c09/188_c09_020.jpg","uid":"qc:QC-041","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-042","clip_id":"c02","frame":14,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-042_c02_f14.jpg","source_image":"Nộp/frames/c02/188_c02_015.jpg","uid":"qc:QC-042","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-043","clip_id":"c07","frame":13,"label":"lane","track_id":"1","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-043_c07_f13.jpg","source_image":"Nộp/frames/c07/188_c07_014.jpg","uid":"qc:QC-043","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-044","clip_id":"c03","frame":9,"label":"crosswalk","track_id":"20","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-044_c03_f09.jpg","source_image":"Nộp/frames/c03/188_c03_010.jpg","uid":"qc:QC-044","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-046","clip_id":"c01","frame":18,"label":"drivable","track_id":"20","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-046_c01_f18.jpg","source_image":"Nộp/frames/c01/188_c01_019.jpg","uid":"qc:QC-046","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-047","clip_id":"c02","frame":1,"label":"crosswalk","track_id":"12","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-047_c02_f01.jpg","source_image":"Nộp/frames/c02/188_c02_002.jpg","uid":"qc:QC-047","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-048","clip_id":"c07","frame":14,"label":"traffic_light","track_id":"6","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-048_c07_f14.jpg","source_image":"Nộp/frames/c07/188_c07_015.jpg","uid":"qc:QC-048","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-049","clip_id":"c05","frame":15,"label":"drivable","track_id":"3","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-049_c05_f15.jpg","source_image":"Nộp/frames/c05/188_c05_016.jpg","uid":"qc:QC-049","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-050","clip_id":"c02","frame":9,"label":"traffic_light","track_id":"16","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-050_c02_f09.jpg","source_image":"Nộp/frames/c02/188_c02_010.jpg","uid":"qc:QC-050","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-051","clip_id":"c07","frame":5,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-051_c07_f05.jpg","source_image":"Nộp/frames/c07/188_c07_006.jpg","uid":"qc:QC-051","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-052","clip_id":"c09","frame":12,"label":"lane","track_id":"1","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-052_c09_f12.jpg","source_image":"Nộp/frames/c09/188_c09_013.jpg","uid":"qc:QC-052","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-053","clip_id":"c04","frame":6,"label":"traffic_light","track_id":"8","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-053_c04_f06.jpg","source_image":"Nộp/frames/c04/188_c04_007.jpg","uid":"qc:QC-053","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-055","clip_id":"c06","frame":11,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-055_c06_f11.jpg","source_image":"Nộp/frames/c06/188_c06_012.jpg","uid":"qc:QC-055","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-056","clip_id":"c04","frame":1,"label":"drivable","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-056_c04_f01.jpg","source_image":"Nộp/frames/c04/188_c04_002.jpg","uid":"qc:QC-056","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"},{"sample_id":"QC-057","clip_id":"c04","frame":6,"label":"traffic_sign","track_id":"5","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-057_c04_f06.jpg","source_image":"Nộp/frames/c04/188_c04_007.jpg","uid":"qc:QC-057","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-058","clip_id":"c05","frame":4,"label":"traffic_sign","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-058_c05_f04.jpg","source_image":"Nộp/frames/c05/188_c05_005.jpg","uid":"qc:QC-058","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-059","clip_id":"c01","frame":0,"label":"traffic_light","track_id":"0","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-059_c01_f00.jpg","source_image":"Nộp/frames/c01/188_c01_001.jpg","uid":"qc:QC-059","codes":"QCV-21 / QCV-22 / QCV-24","group":"pass"},{"sample_id":"QC-060","clip_id":"c04","frame":8,"label":"lane","track_id":"3","auto_status":"AUTO_PASS","auto_detail":"Automated CVAT structure check for sampled object","cause":"","visual_status":"PENDING_REVIEW","visual_result":"","reviewer_notes":"","overlay":"results/round2/final_review/qc/overlays/QC-060_c04_f08.jpg","source_image":"Nộp/frames/c04/188_c04_009.jpg","uid":"qc:QC-060","codes":"QCV-21 / QCV-22 / QCV-23 / QCV-24","group":"pass"}],"crosswalk":[{"clip_id":"c10","frame":16,"track_id":"1","status":"VISIBLE_CROSSING_REDRAW","observation":"Parallel short painted strips become visible. Trace the exposed stripe cluster more tightly and stop at the motorcycle occlusion.","overlay":"results/round2/final_review/crosswalk/c10_f16.jpg","uid":"crosswalk:c10:16:1","group":"redraw","source_image":"Nộp/frames/c10/188_c10_017.jpg","polygon":[[597.0,490.0],[597.0,496.0],[596.0,497.0],[596.0,512.0],[595.0,513.0],[595.0,522.0],[623.0,522.0],[624.0,523.0],[664.0,523.0],[665.0,524.0],[705.0,524.0],[706.0,525.0],[745.0,525.0],[746.0,526.0],[761.0,526.0],[760.0,525.0],[760.0,510.0],[759.0,509.0],[759.0,502.0],[758.0,501.0],[758.0,489.0],[741.0,489.0],[741.0,491.0],[739.0,493.0],[735.0,493.0],[734.0,494.0],[734.0,495.0],[732.0,497.0],[732.0,498.0],[731.0,499.0],[731.0,500.0],[728.0,503.0],[726.0,503.0],[725.0,504.0],[718.0,504.0],[717.0,503.0],[716.0,503.0],[715.0,502.0],[714.0,502.0],[713.0,501.0],[712.0,501.0],[711.0,500.0],[710.0,500.0],[709.0,501.0],[709.0,502.0],[708.0,503.0],[708.0,504.0],[707.0,505.0],[706.0,505.0],[706.0,506.0],[705.0,507.0],[705.0,508.0],[704.0,509.0],[704.0,510.0],[703.0,511.0],[703.0,512.0],[702.0,513.0],[702.0,514.0],[701.0,515.0],[701.0,516.0],[700.0,517.0],[691.0,517.0],[690.0,516.0],[688.0,516.0],[685.0,513.0],[684.0,513.0],[683.0,512.0],[683.0,511.0],[682.0,510.0],[682.0,509.0],[681.0,508.0],[681.0,506.0],[679.0,504.0],[679.0,500.0],[674.0,500.0],[673.0,499.0],[673.0,488.0],[650.0,488.0],[650.0,489.0],[648.0,491.0],[648.0,493.0],[645.0,496.0],[638.0,496.0],[637.0,495.0],[635.0,495.0],[634.0,494.0],[633.0,494.0],[632.0,493.0],[631.0,493.0],[630.0,492.0],[630.0,491.0],[629.0,490.0],[629.0,489.0],[628.0,488.0],[628.0,487.0],[607.0,487.0],[604.0,490.0]]},{"clip_id":"c10","frame":17,"track_id":"1","status":"VISIBLE_CROSSING_REDRAW","observation":"Parallel short painted strips become visible. Trace the exposed stripe cluster more tightly and stop at the motorcycle occlusion.","overlay":"results/round2/final_review/crosswalk/c10_f17.jpg","uid":"crosswalk:c10:17:1","group":"redraw","source_image":"Nộp/frames/c10/188_c10_018.jpg","polygon":[[595.0,489.0],[595.0,503.0],[594.0,504.0],[594.0,509.0],[593.0,510.0],[593.0,512.0],[592.0,513.0],[592.0,524.0],[623.0,524.0],[624.0,525.0],[664.0,525.0],[665.0,526.0],[705.0,526.0],[706.0,527.0],[745.0,527.0],[746.0,528.0],[758.0,528.0],[757.0,527.0],[757.0,525.0],[756.0,524.0],[756.0,520.0],[755.0,520.0],[754.0,519.0],[754.0,504.0],[753.0,503.0],[753.0,490.0],[740.0,490.0],[739.0,491.0],[738.0,491.0],[737.0,492.0],[736.0,492.0],[735.0,493.0],[734.0,493.0],[734.0,494.0],[731.0,497.0],[731.0,498.0],[727.0,502.0],[716.0,502.0],[715.0,501.0],[714.0,501.0],[710.0,497.0],[709.0,497.0],[709.0,498.0],[705.0,502.0],[705.0,504.0],[704.0,505.0],[704.0,506.0],[703.0,507.0],[703.0,508.0],[702.0,509.0],[702.0,510.0],[701.0,511.0],[701.0,512.0],[699.0,514.0],[689.0,514.0],[688.0,513.0],[687.0,513.0],[678.0,504.0],[678.0,493.0],[674.0,493.0],[673.0,492.0],[673.0,489.0],[648.0,489.0],[647.0,490.0],[647.0,492.0],[646.0,493.0],[646.0,494.0],[644.0,496.0],[637.0,496.0],[636.0,495.0],[635.0,495.0],[633.0,493.0],[632.0,493.0],[627.0,488.0],[604.0,488.0],[603.0,489.0]]},{"clip_id":"c10","frame":18,"track_id":"1","status":"VISIBLE_CROSSING_REDRAW","observation":"Parallel short painted strips become visible. Trace the exposed stripe cluster more tightly and stop at the motorcycle occlusion.","overlay":"results/round2/final_review/crosswalk/c10_f18.jpg","uid":"crosswalk:c10:18:1","group":"redraw","source_image":"Nộp/frames/c10/188_c10_019.jpg","polygon":[[593.0,488.0],[593.0,520.0],[592.0,521.0],[592.0,522.0],[590.0,524.0],[590.0,525.0],[589.0,526.0],[589.0,527.0],[623.0,527.0],[624.0,528.0],[664.0,528.0],[665.0,529.0],[705.0,529.0],[706.0,530.0],[745.0,530.0],[746.0,531.0],[757.0,531.0],[753.0,527.0],[753.0,525.0],[751.0,523.0],[751.0,505.0],[750.0,504.0],[750.0,497.0],[749.0,496.0],[749.0,490.0],[735.0,490.0],[735.0,492.0],[730.0,497.0],[730.0,498.0],[727.0,501.0],[725.0,501.0],[724.0,502.0],[718.0,502.0],[717.0,501.0],[715.0,501.0],[714.0,500.0],[713.0,500.0],[709.0,496.0],[708.0,496.0],[708.0,497.0],[706.0,499.0],[706.0,500.0],[704.0,502.0],[704.0,503.0],[703.0,504.0],[703.0,505.0],[702.0,506.0],[702.0,507.0],[701.0,508.0],[701.0,509.0],[697.0,513.0],[687.0,513.0],[676.0,502.0],[675.0,502.0],[674.0,501.0],[674.0,494.0],[672.0,494.0],[671.0,493.0],[671.0,489.0],[646.0,489.0],[646.0,491.0],[645.0,492.0],[645.0,493.0],[642.0,496.0],[635.0,496.0],[634.0,495.0],[633.0,495.0],[629.0,491.0],[629.0,490.0],[627.0,488.0]]},{"clip_id":"c10","frame":19,"track_id":"1","status":"VISIBLE_CROSSING_REDRAW","observation":"Parallel short painted strips become visible. Trace the exposed stripe cluster more tightly and stop at the motorcycle occlusion.","overlay":"results/round2/final_review/crosswalk/c10_f19.jpg","uid":"crosswalk:c10:19:1","group":"redraw","source_image":"Nộp/frames/c10/188_c10_020.jpg","polygon":[[584.0,529.0],[623.0,529.0],[624.0,530.0],[664.0,530.0],[665.0,531.0],[705.0,531.0],[706.0,532.0],[745.0,532.0],[746.0,533.0],[765.0,533.0],[764.0,532.0],[763.0,532.0],[762.0,531.0],[760.0,531.0],[759.0,530.0],[756.0,530.0],[755.0,529.0],[754.0,529.0],[749.0,524.0],[749.0,522.0],[748.0,521.0],[748.0,520.0],[746.0,518.0],[746.0,517.0],[745.0,516.0],[745.0,490.0],[738.0,490.0],[737.0,491.0],[736.0,491.0],[735.0,492.0],[734.0,492.0],[733.0,493.0],[732.0,493.0],[730.0,495.0],[730.0,497.0],[729.0,498.0],[729.0,499.0],[727.0,501.0],[726.0,501.0],[724.0,503.0],[718.0,503.0],[717.0,502.0],[713.0,502.0],[712.0,501.0],[711.0,501.0],[705.0,495.0],[705.0,499.0],[703.0,501.0],[703.0,502.0],[702.0,503.0],[702.0,504.0],[701.0,505.0],[701.0,507.0],[698.0,510.0],[697.0,510.0],[696.0,511.0],[688.0,511.0],[684.0,507.0],[684.0,506.0],[683.0,505.0],[682.0,505.0],[676.0,499.0],[676.0,498.0],[672.0,498.0],[671.0,497.0],[671.0,490.0],[665.0,490.0],[664.0,489.0],[644.0,489.0],[643.0,490.0],[643.0,491.0],[642.0,492.0],[642.0,493.0],[639.0,496.0],[635.0,496.0],[634.0,495.0],[631.0,495.0],[630.0,494.0],[630.0,493.0],[628.0,491.0],[628.0,490.0],[627.0,490.0],[626.0,489.0],[593.0,489.0],[593.0,493.0],[592.0,494.0],[592.0,516.0],[591.0,517.0],[591.0,518.0],[590.0,519.0],[590.0,520.0],[589.0,521.0],[589.0,522.0],[588.0,523.0],[588.0,524.0],[586.0,526.0],[586.0,527.0]]},{"clip_id":"c10","frame":13,"track_id":"4","status":"INCORRECT_SCOPE","observation":"Triangle runs toward the transverse marking beside the left wheel and covers adjacent asphalt. This extent is not supported by individual crosswalk stripes.","overlay":"results/round2/final_review/crosswalk/c10_f13.jpg","uid":"crosswalk:c10:13:4","group":"scope","source_image":"Nộp/frames/c10/188_c10_014.jpg","polygon":[[455.0,501.0],[449.0,502.0],[448.0,503.0],[442.0,504.0],[441.0,505.0],[438.0,505.0],[437.0,506.0],[434.0,506.0],[430.0,508.0],[427.0,508.0],[426.0,509.0],[420.0,510.0],[424.0,510.0],[425.0,511.0],[455.0,511.0]]},{"clip_id":"c10","frame":14,"track_id":"4","status":"INCORRECT_SCOPE","observation":"Triangle runs toward the transverse marking beside the left wheel and covers adjacent asphalt. This extent is not supported by individual crosswalk stripes.","overlay":"results/round2/final_review/crosswalk/c10_f14.jpg","uid":"crosswalk:c10:14:4","group":"scope","source_image":"Nộp/frames/c10/188_c10_015.jpg","polygon":[[455.0,500.0],[454.0,501.0],[451.0,501.0],[450.0,502.0],[444.0,503.0],[440.0,505.0],[437.0,505.0],[436.0,506.0],[433.0,506.0],[429.0,508.0],[422.0,509.0],[418.0,511.0],[411.0,512.0],[420.0,512.0],[421.0,513.0],[455.0,513.0]]},{"clip_id":"c10","frame":15,"track_id":"4","status":"INCORRECT_SCOPE","observation":"Triangle runs toward the transverse marking beside the left wheel and covers adjacent asphalt. This extent is not supported by individual crosswalk stripes.","overlay":"results/round2/final_review/crosswalk/c10_f15.jpg","uid":"crosswalk:c10:15:4","group":"scope","source_image":"Nộp/frames/c10/188_c10_016.jpg","polygon":[[451.0,501.0],[447.0,503.0],[444.0,503.0],[440.0,505.0],[433.0,506.0],[429.0,508.0],[422.0,509.0],[418.0,511.0],[411.0,512.0],[407.0,514.0],[420.0,514.0],[421.0,515.0],[453.0,515.0],[453.0,501.0]]},{"clip_id":"c10","frame":16,"track_id":"4","status":"INCORRECT_SCOPE","observation":"Triangle runs toward the transverse marking beside the left wheel and covers adjacent asphalt. This extent is not supported by individual crosswalk stripes.","overlay":"results/round2/final_review/crosswalk/c10_f16.jpg","uid":"crosswalk:c10:16:4","group":"scope","source_image":"Nộp/frames/c10/188_c10_017.jpg","polygon":[[451.0,502.0],[445.0,503.0],[444.0,504.0],[438.0,505.0],[437.0,506.0],[434.0,506.0],[433.0,507.0],[427.0,508.0],[423.0,510.0],[416.0,511.0],[412.0,513.0],[405.0,514.0],[401.0,516.0],[394.0,517.0],[420.0,517.0],[421.0,518.0],[451.0,518.0]]},{"clip_id":"c10","frame":17,"track_id":"4","status":"INCORRECT_SCOPE","observation":"Triangle runs toward the transverse marking beside the left wheel and covers adjacent asphalt. This extent is not supported by individual crosswalk stripes.","overlay":"results/round2/final_review/crosswalk/c10_f17.jpg","uid":"crosswalk:c10:17:4","group":"scope","source_image":"Nộp/frames/c10/188_c10_018.jpg","polygon":[[450.0,502.0],[444.0,503.0],[443.0,504.0],[440.0,504.0],[439.0,505.0],[433.0,506.0],[429.0,508.0],[422.0,509.0],[418.0,511.0],[415.0,511.0],[411.0,513.0],[408.0,513.0],[404.0,515.0],[401.0,515.0],[400.0,516.0],[397.0,516.0],[393.0,518.0],[387.0,519.0],[420.0,519.0],[421.0,520.0],[450.0,520.0]]},{"clip_id":"c10","frame":17,"track_id":"5","status":"INCORRECT_SCOPE","observation":"Right wedge includes the gap by the curb and the transverse marking. Redraw only any stripe footprint visible past the motorcycle.","overlay":"results/round2/final_review/crosswalk/c10_f17.jpg","uid":"crosswalk:c10:17:5","group":"scope","source_image":"Nộp/frames/c10/188_c10_018.jpg","polygon":[[815.0,511.0],[815.0,523.0],[814.0,524.0],[814.0,525.0],[811.0,528.0],[811.0,529.0],[826.0,529.0],[827.0,530.0],[853.0,530.0],[852.0,529.0],[851.0,529.0],[845.0,523.0],[844.0,523.0],[838.0,517.0],[837.0,517.0],[831.0,511.0],[830.0,511.0],[827.0,508.0],[824.0,511.0]]},{"clip_id":"c10","frame":18,"track_id":"4","status":"INCORRECT_SCOPE","observation":"Triangle runs toward the transverse marking beside the left wheel and covers adjacent asphalt. This extent is not supported by individual crosswalk stripes.","overlay":"results/round2/final_review/crosswalk/c10_f18.jpg","uid":"crosswalk:c10:18:4","group":"scope","source_image":"Nộp/frames/c10/188_c10_019.jpg","polygon":[[448.0,502.0],[446.0,502.0],[442.0,504.0],[439.0,504.0],[435.0,506.0],[432.0,506.0],[428.0,508.0],[421.0,509.0],[417.0,511.0],[414.0,511.0],[410.0,513.0],[407.0,513.0],[403.0,515.0],[400.0,515.0],[396.0,517.0],[393.0,517.0],[392.0,518.0],[389.0,518.0],[385.0,520.0],[379.0,521.0],[381.0,522.0],[420.0,522.0],[421.0,523.0],[448.0,523.0]]},{"clip_id":"c10","frame":18,"track_id":"5","status":"INCORRECT_SCOPE","observation":"Right wedge includes the gap by the curb and the transverse marking. Redraw only any stripe footprint visible past the motorcycle.","overlay":"results/round2/final_review/crosswalk/c10_f18.jpg","uid":"crosswalk:c10:18:5","group":"scope","source_image":"Nộp/frames/c10/188_c10_019.jpg","polygon":[[809.0,522.0],[802.0,529.0],[802.0,530.0],[800.0,532.0],[826.0,532.0],[827.0,533.0],[860.0,533.0],[859.0,532.0],[858.0,532.0],[856.0,530.0],[855.0,530.0],[851.0,526.0],[850.0,526.0],[845.0,521.0],[844.0,521.0],[840.0,517.0],[839.0,517.0],[836.0,514.0],[827.0,514.0],[826.0,513.0],[825.0,513.0],[824.0,512.0],[823.0,512.0],[820.0,509.0],[820.0,501.0],[819.0,500.0],[818.0,500.0],[814.0,496.0],[813.0,496.0],[809.0,492.0]]},{"clip_id":"c10","frame":19,"track_id":"4","status":"INCORRECT_SCOPE","observation":"Triangle runs toward the transverse marking beside the left wheel and covers adjacent asphalt. This extent is not supported by individual crosswalk stripes.","overlay":"results/round2/final_review/crosswalk/c10_f19.jpg","uid":"crosswalk:c10:19:4","group":"scope","source_image":"Nộp/frames/c10/188_c10_020.jpg","polygon":[[444.0,503.0],[441.0,503.0],[437.0,505.0],[434.0,505.0],[430.0,507.0],[427.0,507.0],[423.0,509.0],[420.0,509.0],[416.0,511.0],[413.0,511.0],[409.0,513.0],[406.0,513.0],[402.0,515.0],[399.0,515.0],[395.0,517.0],[392.0,517.0],[388.0,519.0],[385.0,519.0],[381.0,521.0],[378.0,521.0],[374.0,523.0],[380.0,523.0],[381.0,524.0],[420.0,524.0],[421.0,525.0],[448.0,525.0],[446.0,521.0],[446.0,502.0]]},{"clip_id":"c10","frame":19,"track_id":"5","status":"INCORRECT_SCOPE","observation":"Right wedge includes the gap by the curb and the transverse marking. Redraw only any stripe footprint visible past the motorcycle.","overlay":"results/round2/final_review/crosswalk/c10_f19.jpg","uid":"crosswalk:c10:19:5","group":"scope","source_image":"Nộp/frames/c10/188_c10_020.jpg","polygon":[[802.0,520.0],[802.0,521.0],[797.0,526.0],[797.0,527.0],[795.0,529.0],[795.0,530.0],[794.0,531.0],[794.0,532.0],[793.0,533.0],[793.0,534.0],[826.0,534.0],[827.0,535.0],[867.0,535.0],[866.0,534.0],[864.0,534.0],[863.0,533.0],[862.0,533.0],[861.0,532.0],[860.0,532.0],[858.0,530.0],[857.0,530.0],[854.0,527.0],[853.0,527.0],[849.0,523.0],[848.0,523.0],[844.0,519.0],[843.0,519.0],[842.0,518.0],[839.0,518.0],[838.0,517.0],[837.0,517.0],[836.0,516.0],[835.0,516.0],[833.0,514.0],[832.0,514.0],[830.0,512.0],[830.0,508.0],[829.0,508.0],[826.0,505.0],[825.0,505.0],[821.0,501.0],[820.0,501.0],[817.0,498.0],[816.0,498.0],[812.0,494.0],[811.0,494.0],[808.0,491.0],[803.0,491.0],[803.0,519.0]]},{"clip_id":"c10","frame":6,"track_id":"1","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f06.jpg","uid":"crosswalk:c10:6:1","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_007.jpg","polygon":[[718.0,481.0],[714.0,481.0],[714.0,484.0],[713.0,485.0],[713.0,487.0],[711.0,489.0],[702.0,489.0],[701.0,488.0],[701.0,487.0],[700.0,486.0],[683.0,486.0],[682.0,485.0],[678.0,485.0],[677.0,484.0],[676.0,484.0],[676.0,487.0],[675.0,488.0],[673.0,488.0],[673.0,495.0],[672.0,496.0],[676.0,496.0],[677.0,497.0],[718.0,497.0]]},{"clip_id":"c10","frame":6,"track_id":"2","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f06.jpg","uid":"crosswalk:c10:6:2","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_007.jpg","polygon":[[633.0,479.0],[633.0,496.0],[643.0,496.0],[642.0,494.0],[642.0,490.0],[641.0,489.0],[641.0,487.0],[639.0,485.0],[639.0,479.0]]},{"clip_id":"c10","frame":6,"track_id":"3","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f06.jpg","uid":"crosswalk:c10:6:3","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_007.jpg","polygon":[[784.0,497.0],[784.0,498.0],[791.0,498.0],[792.0,499.0],[810.0,499.0],[809.0,498.0],[803.0,498.0],[801.0,496.0],[800.0,496.0],[797.0,493.0],[791.0,493.0],[789.0,495.0],[788.0,495.0],[787.0,496.0],[785.0,496.0]]},{"clip_id":"c10","frame":7,"track_id":"1","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f07.jpg","uid":"crosswalk:c10:7:1","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_008.jpg","polygon":[[670.0,492.0],[669.0,493.0],[669.0,495.0],[668.0,496.0],[668.0,497.0],[667.0,498.0],[667.0,499.0],[676.0,499.0],[677.0,500.0],[710.0,500.0],[710.0,486.0],[709.0,487.0],[701.0,487.0],[700.0,486.0],[697.0,486.0],[696.0,485.0],[683.0,485.0],[682.0,484.0],[678.0,484.0],[677.0,483.0],[675.0,483.0],[674.0,482.0],[670.0,482.0]]},{"clip_id":"c10","frame":7,"track_id":"2","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f07.jpg","uid":"crosswalk:c10:7:2","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_008.jpg","polygon":[[627.0,480.0],[627.0,499.0],[640.0,499.0],[639.0,498.0],[639.0,486.0],[638.0,485.0],[638.0,480.0]]},{"clip_id":"c10","frame":7,"track_id":"3","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f07.jpg","uid":"crosswalk:c10:7:3","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_008.jpg","polygon":[[765.0,483.0],[765.0,501.0],[791.0,501.0],[792.0,502.0],[812.0,502.0],[812.0,501.0],[810.0,499.0],[805.0,499.0],[804.0,498.0],[803.0,498.0],[802.0,497.0],[802.0,496.0],[800.0,494.0],[784.0,494.0],[781.0,497.0],[780.0,497.0],[779.0,498.0],[771.0,498.0],[770.0,497.0],[769.0,497.0],[766.0,494.0],[766.0,483.0]]},{"clip_id":"c10","frame":8,"track_id":"1","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f08.jpg","uid":"crosswalk:c10:8:1","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_009.jpg","polygon":[[665.0,485.0],[665.0,496.0],[664.0,497.0],[664.0,499.0],[663.0,500.0],[663.0,501.0],[662.0,502.0],[680.0,502.0],[681.0,503.0],[702.0,503.0],[702.0,483.0],[678.0,483.0],[677.0,482.0],[673.0,482.0],[672.0,481.0],[672.0,483.0],[671.0,484.0],[669.0,484.0],[668.0,485.0]]},{"clip_id":"c10","frame":8,"track_id":"2","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f08.jpg","uid":"crosswalk:c10:8:2","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_009.jpg","polygon":[[623.0,481.0],[623.0,501.0],[640.0,502.0],[638.0,497.0],[638.0,481.0]]},{"clip_id":"c10","frame":8,"track_id":"3","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f08.jpg","uid":"crosswalk:c10:8:3","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_009.jpg","polygon":[[755.0,483.0],[755.0,504.0],[778.0,504.0],[779.0,505.0],[815.0,505.0],[814.0,504.0],[814.0,503.0],[811.0,500.0],[808.0,500.0],[806.0,498.0],[806.0,497.0],[804.0,495.0],[804.0,494.0],[803.0,494.0],[802.0,493.0],[798.0,493.0],[797.0,494.0],[787.0,494.0],[784.0,497.0],[783.0,497.0],[782.0,498.0],[773.0,498.0],[772.0,497.0],[771.0,497.0],[769.0,495.0],[769.0,483.0]]},{"clip_id":"c10","frame":9,"track_id":"1","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f09.jpg","uid":"crosswalk:c10:9:1","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_010.jpg","polygon":[[664.0,485.0],[664.0,492.0],[662.0,495.0],[662.0,497.0],[658.0,505.0],[660.0,506.0],[695.0,506.0],[695.0,483.0],[678.0,483.0],[677.0,482.0],[669.0,482.0],[669.0,483.0],[667.0,485.0]]},{"clip_id":"c10","frame":9,"track_id":"2","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f09.jpg","uid":"crosswalk:c10:9:2","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_010.jpg","polygon":[[619.0,483.0],[619.0,498.0],[618.0,499.0],[618.0,505.0],[642.0,505.0],[640.0,503.0],[639.0,499.0],[636.0,496.0],[636.0,485.0],[634.0,483.0],[634.0,482.0],[624.0,482.0],[623.0,483.0]]},{"clip_id":"c10","frame":9,"track_id":"3","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f09.jpg","uid":"crosswalk:c10:9:3","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_010.jpg","polygon":[[746.0,484.0],[746.0,505.0],[745.0,506.0],[745.0,507.0],[751.0,507.0],[752.0,508.0],[797.0,508.0],[798.0,509.0],[812.0,509.0],[812.0,500.0],[810.0,498.0],[810.0,497.0],[806.0,493.0],[802.0,493.0],[801.0,494.0],[797.0,494.0],[796.0,495.0],[792.0,495.0],[791.0,494.0],[789.0,494.0],[786.0,497.0],[785.0,497.0],[784.0,498.0],[775.0,498.0],[774.0,497.0],[773.0,497.0],[772.0,496.0],[772.0,484.0]]},{"clip_id":"c10","frame":10,"track_id":"1","status":"PENDING_REVIEW","observation":"Possible pale marking among motorcycles and glare. Match the stripe direction in later frames before accepting this extent.","overlay":"results/round2/final_review/crosswalk/c10_f10.jpg","uid":"crosswalk:c10:10:1","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_011.jpg","polygon":[[617.0,482.0],[617.0,491.0],[616.0,492.0],[616.0,495.0],[615.0,496.0],[615.0,499.0],[614.0,500.0],[614.0,504.0],[613.0,505.0],[613.0,507.0],[614.0,508.0],[659.0,508.0],[660.0,509.0],[694.0,509.0],[694.0,505.0],[692.0,503.0],[692.0,484.0],[678.0,484.0],[677.0,483.0],[663.0,483.0],[663.0,484.0],[662.0,485.0],[662.0,489.0],[661.0,490.0],[661.0,493.0],[660.0,494.0],[660.0,496.0],[659.0,497.0],[659.0,498.0],[658.0,499.0],[658.0,500.0],[657.0,501.0],[657.0,502.0],[655.0,504.0],[654.0,504.0],[653.0,505.0],[642.0,505.0],[638.0,501.0],[638.0,500.0],[637.0,499.0],[637.0,497.0],[636.0,496.0],[636.0,494.0],[635.0,493.0],[635.0,484.0],[634.0,483.0],[624.0,483.0],[623.0,482.0]]},{"clip_id":"c10","frame":10,"track_id":"3","status":"PENDING_REVIEW","observation":"Possible pale marking among motorcycles and glare. Match the stripe direction in later frames before accepting this extent.","overlay":"results/round2/final_review/crosswalk/c10_f10.jpg","uid":"crosswalk:c10:10:3","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_011.jpg","polygon":[[738.0,485.0],[738.0,503.0],[736.0,505.0],[736.0,507.0],[734.0,509.0],[734.0,510.0],[751.0,510.0],[752.0,511.0],[797.0,511.0],[798.0,512.0],[800.0,512.0],[800.0,494.0],[796.0,494.0],[794.0,493.0],[790.0,497.0],[788.0,498.0],[778.0,498.0],[775.0,496.0],[775.0,485.0]]},{"clip_id":"c10","frame":10,"track_id":"4","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f10.jpg","uid":"crosswalk:c10:10:4","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_011.jpg","polygon":[[457.0,500.0],[456.0,501.0],[449.0,502.0],[445.0,504.0],[461.0,504.0],[461.0,499.0]]},{"clip_id":"c10","frame":11,"track_id":"1","status":"PENDING_REVIEW","observation":"Possible pale marking among motorcycles and glare. Match the stripe direction in later frames before accepting this extent.","overlay":"results/round2/final_review/crosswalk/c10_f11.jpg","uid":"crosswalk:c10:11:1","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_012.jpg","polygon":[[614.0,483.0],[614.0,485.0],[613.0,486.0],[613.0,492.0],[612.0,493.0],[612.0,494.0],[611.0,495.0],[611.0,501.0],[610.0,502.0],[610.0,510.0],[640.0,510.0],[641.0,511.0],[683.0,511.0],[684.0,512.0],[691.0,512.0],[691.0,511.0],[690.0,510.0],[690.0,509.0],[689.0,509.0],[687.0,507.0],[687.0,505.0],[686.0,504.0],[686.0,485.0],[678.0,485.0],[677.0,484.0],[661.0,484.0],[660.0,485.0],[660.0,489.0],[659.0,490.0],[659.0,493.0],[658.0,494.0],[658.0,495.0],[657.0,496.0],[657.0,497.0],[655.0,499.0],[655.0,500.0],[651.0,504.0],[642.0,504.0],[640.0,502.0],[639.0,502.0],[638.0,501.0],[638.0,500.0],[637.0,499.0],[637.0,498.0],[636.0,497.0],[636.0,496.0],[634.0,494.0],[634.0,491.0],[633.0,490.0],[633.0,484.0],[624.0,484.0],[623.0,483.0]]},{"clip_id":"c10","frame":11,"track_id":"3","status":"PENDING_REVIEW","observation":"Possible pale marking among motorcycles and glare. Match the stripe direction in later frames before accepting this extent.","overlay":"results/round2/final_review/crosswalk/c10_f11.jpg","uid":"crosswalk:c10:11:3","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_012.jpg","polygon":[[725.0,512.0],[727.0,513.0],[769.0,513.0],[770.0,514.0],[791.0,514.0],[791.0,499.0],[789.0,499.0],[788.0,500.0],[780.0,500.0],[778.0,499.0],[776.0,497.0],[776.0,486.0],[746.0,486.0],[746.0,497.0],[745.0,498.0],[741.0,498.0],[739.0,496.0],[739.0,486.0],[733.0,486.0],[732.0,485.0],[732.0,500.0],[731.0,501.0],[729.0,501.0],[729.0,506.0]]},{"clip_id":"c10","frame":11,"track_id":"4","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f11.jpg","uid":"crosswalk:c10:11:4","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_012.jpg","polygon":[[453.0,501.0],[452.0,502.0],[449.0,502.0],[448.0,503.0],[442.0,504.0],[441.0,505.0],[438.0,505.0],[437.0,506.0],[459.0,506.0],[459.0,500.0]]},{"clip_id":"c10","frame":12,"track_id":"1","status":"PENDING_REVIEW","observation":"Possible pale marking among motorcycles and glare. Match the stripe direction in later frames before accepting this extent.","overlay":"results/round2/final_review/crosswalk/c10_f12.jpg","uid":"crosswalk:c10:12:1","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_013.jpg","polygon":[[607.0,492.0],[607.0,499.0],[606.0,500.0],[606.0,512.0],[640.0,512.0],[641.0,513.0],[683.0,513.0],[684.0,514.0],[690.0,514.0],[690.0,513.0],[689.0,512.0],[689.0,510.0],[687.0,508.0],[687.0,505.0],[683.0,505.0],[682.0,504.0],[682.0,486.0],[678.0,486.0],[677.0,485.0],[659.0,485.0],[658.0,486.0],[658.0,491.0],[656.0,493.0],[656.0,494.0],[655.0,495.0],[655.0,496.0],[651.0,500.0],[644.0,500.0],[643.0,499.0],[641.0,499.0],[640.0,498.0],[639.0,498.0],[635.0,494.0],[635.0,493.0],[634.0,492.0],[634.0,491.0],[633.0,490.0],[633.0,489.0],[632.0,488.0],[632.0,485.0],[624.0,485.0],[623.0,484.0],[614.0,484.0],[614.0,490.0],[612.0,492.0]]},{"clip_id":"c10","frame":12,"track_id":"3","status":"PENDING_REVIEW","observation":"Possible pale marking among motorcycles and glare. Match the stripe direction in later frames before accepting this extent.","overlay":"results/round2/final_review/crosswalk/c10_f12.jpg","uid":"crosswalk:c10:12:3","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_013.jpg","polygon":[[719.0,514.0],[726.0,514.0],[727.0,515.0],[769.0,515.0],[770.0,516.0],[783.0,516.0],[783.0,504.0],[782.0,503.0],[782.0,487.0],[733.0,487.0],[732.0,486.0],[729.0,486.0],[729.0,504.0],[725.0,508.0],[724.0,508.0],[722.0,510.0],[722.0,511.0]]},{"clip_id":"c10","frame":12,"track_id":"4","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f12.jpg","uid":"crosswalk:c10:12:4","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_013.jpg","polygon":[[456.0,501.0],[453.0,501.0],[452.0,502.0],[449.0,502.0],[445.0,504.0],[442.0,504.0],[441.0,505.0],[434.0,506.0],[430.0,508.0],[458.0,508.0],[458.0,500.0]]},{"clip_id":"c10","frame":13,"track_id":"1","status":"PENDING_REVIEW","observation":"Possible pale marking among motorcycles and glare. Match the stripe direction in later frames before accepting this extent.","overlay":"results/round2/final_review/crosswalk/c10_f13.jpg","uid":"crosswalk:c10:13:1","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_014.jpg","polygon":[[603.0,492.0],[603.0,515.0],[640.0,515.0],[641.0,516.0],[683.0,516.0],[684.0,517.0],[689.0,517.0],[686.0,514.0],[686.0,512.0],[685.0,511.0],[685.0,510.0],[682.0,507.0],[682.0,506.0],[681.0,506.0],[680.0,505.0],[680.0,489.0],[679.0,488.0],[679.0,487.0],[673.0,487.0],[672.0,486.0],[657.0,486.0],[656.0,487.0],[656.0,489.0],[655.0,490.0],[655.0,492.0],[653.0,494.0],[653.0,495.0],[651.0,497.0],[650.0,497.0],[648.0,499.0],[640.0,499.0],[635.0,494.0],[635.0,493.0],[634.0,492.0],[634.0,491.0],[633.0,490.0],[633.0,489.0],[631.0,487.0],[631.0,486.0],[612.0,486.0],[612.0,487.0],[611.0,488.0],[611.0,489.0],[608.0,492.0]]},{"clip_id":"c10","frame":13,"track_id":"3","status":"PENDING_REVIEW","observation":"Possible pale marking among motorcycles and glare. Match the stripe direction in later frames before accepting this extent.","overlay":"results/round2/final_review/crosswalk/c10_f13.jpg","uid":"crosswalk:c10:13:3","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_014.jpg","polygon":[[711.0,517.0],[726.0,517.0],[727.0,518.0],[769.0,518.0],[770.0,519.0],[778.0,519.0],[778.0,512.0],[777.0,511.0],[777.0,508.0],[776.0,507.0],[776.0,488.0],[744.0,488.0],[744.0,493.0],[743.0,494.0],[743.0,496.0],[740.0,499.0],[735.0,499.0],[730.0,494.0],[730.0,493.0],[729.0,492.0],[729.0,488.0],[728.0,487.0],[721.0,487.0],[721.0,504.0],[719.0,506.0],[719.0,507.0],[714.0,512.0],[714.0,513.0],[712.0,515.0],[712.0,516.0]]},{"clip_id":"c10","frame":14,"track_id":"1","status":"PENDING_REVIEW","observation":"Possible pale marking among motorcycles and glare. Match the stripe direction in later frames before accepting this extent.","overlay":"results/round2/final_review/crosswalk/c10_f14.jpg","uid":"crosswalk:c10:14:1","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_015.jpg","polygon":[[601.0,493.0],[601.0,517.0],[623.0,517.0],[624.0,518.0],[664.0,518.0],[665.0,519.0],[694.0,519.0],[693.0,518.0],[693.0,517.0],[691.0,515.0],[690.0,515.0],[689.0,514.0],[688.0,514.0],[686.0,512.0],[685.0,512.0],[680.0,507.0],[680.0,498.0],[679.0,498.0],[677.0,496.0],[677.0,488.0],[673.0,488.0],[672.0,487.0],[655.0,487.0],[654.0,488.0],[654.0,490.0],[653.0,491.0],[653.0,492.0],[650.0,495.0],[650.0,496.0],[647.0,499.0],[639.0,499.0],[637.0,497.0],[637.0,496.0],[633.0,492.0],[633.0,491.0],[632.0,490.0],[632.0,489.0],[630.0,487.0],[610.0,487.0],[610.0,488.0],[609.0,489.0],[609.0,490.0],[607.0,492.0],[603.0,492.0],[602.0,491.0],[602.0,492.0]]},{"clip_id":"c10","frame":14,"track_id":"3","status":"PENDING_REVIEW","observation":"Possible pale marking among motorcycles and glare. Match the stripe direction in later frames before accepting this extent.","overlay":"results/round2/final_review/crosswalk/c10_f14.jpg","uid":"crosswalk:c10:14:3","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_015.jpg","polygon":[[739.0,489.0],[739.0,492.0],[738.0,493.0],[736.0,493.0],[736.0,494.0],[735.0,495.0],[735.0,496.0],[731.0,500.0],[731.0,501.0],[730.0,502.0],[730.0,503.0],[727.0,506.0],[720.0,506.0],[719.0,505.0],[718.0,505.0],[716.0,503.0],[716.0,502.0],[715.0,502.0],[714.0,501.0],[712.0,501.0],[712.0,504.0],[710.0,506.0],[710.0,507.0],[709.0,508.0],[709.0,509.0],[708.0,510.0],[708.0,512.0],[707.0,513.0],[707.0,515.0],[705.0,517.0],[705.0,518.0],[704.0,519.0],[705.0,519.0],[706.0,520.0],[745.0,520.0],[746.0,521.0],[773.0,521.0],[773.0,517.0],[772.0,516.0],[772.0,513.0],[771.0,512.0],[771.0,509.0],[770.0,508.0],[770.0,489.0]]},{"clip_id":"c10","frame":15,"track_id":"1","status":"PENDING_REVIEW","observation":"Possible pale marking among motorcycles and glare. Match the stripe direction in later frames before accepting this extent.","overlay":"results/round2/final_review/crosswalk/c10_f15.jpg","uid":"crosswalk:c10:15:1","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_016.jpg","polygon":[[599.0,491.0],[599.0,513.0],[598.0,514.0],[598.0,519.0],[623.0,519.0],[624.0,520.0],[664.0,520.0],[665.0,521.0],[705.0,521.0],[706.0,522.0],[745.0,522.0],[746.0,523.0],[767.0,523.0],[767.0,513.0],[766.0,512.0],[766.0,506.0],[765.0,505.0],[765.0,495.0],[764.0,494.0],[764.0,489.0],[740.0,489.0],[740.0,493.0],[739.0,494.0],[734.0,494.0],[734.0,495.0],[732.0,497.0],[732.0,498.0],[731.0,499.0],[731.0,500.0],[728.0,503.0],[727.0,503.0],[726.0,504.0],[719.0,504.0],[717.0,502.0],[716.0,502.0],[715.0,501.0],[714.0,501.0],[713.0,500.0],[712.0,501.0],[712.0,502.0],[711.0,503.0],[711.0,504.0],[710.0,505.0],[710.0,506.0],[709.0,507.0],[709.0,508.0],[707.0,510.0],[707.0,511.0],[706.0,512.0],[706.0,513.0],[705.0,514.0],[705.0,515.0],[703.0,517.0],[703.0,518.0],[701.0,520.0],[691.0,520.0],[688.0,517.0],[688.0,516.0],[685.0,513.0],[685.0,512.0],[684.0,511.0],[684.0,510.0],[682.0,508.0],[682.0,507.0],[681.0,506.0],[681.0,505.0],[680.0,504.0],[680.0,501.0],[675.0,501.0],[674.0,500.0],[674.0,498.0],[673.0,497.0],[673.0,488.0],[652.0,488.0],[652.0,489.0],[651.0,490.0],[651.0,491.0],[650.0,492.0],[650.0,494.0],[649.0,495.0],[649.0,498.0],[648.0,499.0],[640.0,499.0],[637.0,496.0],[637.0,495.0],[636.0,495.0],[634.0,493.0],[633.0,493.0],[629.0,489.0],[629.0,488.0],[628.0,487.0],[609.0,487.0],[609.0,488.0],[608.0,489.0],[607.0,489.0],[606.0,490.0],[605.0,490.0],[604.0,491.0]]},{"clip_id":"c10","frame":15,"track_id":"5","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f15.jpg","uid":"crosswalk:c10:15:5","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_016.jpg","polygon":[[824.0,508.0],[824.0,524.0],[826.0,524.0],[827.0,525.0],[843.0,525.0],[841.0,524.0],[825.0,508.0]]},{"clip_id":"c10","frame":16,"track_id":"5","status":"PENDING_REVIEW","observation":"Paint is not distinguishable from reflection, wheel occlusion or the road seam at this location.","overlay":"results/round2/final_review/crosswalk/c10_f16.jpg","uid":"crosswalk:c10:16:5","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_017.jpg","polygon":[[820.0,503.0],[820.0,527.0],[826.0,527.0],[827.0,528.0],[848.0,528.0],[846.0,527.0],[837.0,518.0],[836.0,518.0]]},{"clip_id":"c10","frame":17,"track_id":"6","status":"PENDING_REVIEW","observation":"Behind the white car, the dark bumper/shadow and nearby transverse line obscure the stripe footprint. Confirm with adjacent frames before drawing.","overlay":"results/round2/final_review/crosswalk/c10_f17.jpg","uid":"crosswalk:c10:17:6","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_018.jpg","polygon":[[564.0,523.0],[563.0,522.0],[563.0,521.0],[562.0,521.0],[561.0,520.0],[560.0,520.0],[558.0,518.0],[557.0,518.0],[556.0,517.0],[555.0,517.0],[554.0,516.0],[553.0,516.0],[552.0,515.0],[551.0,515.0],[550.0,514.0],[547.0,514.0],[546.0,515.0],[536.0,515.0],[535.0,516.0],[531.0,516.0],[530.0,517.0],[508.0,517.0],[507.0,516.0],[505.0,516.0],[504.0,517.0],[498.0,517.0],[497.0,518.0],[489.0,518.0],[488.0,519.0],[487.0,519.0],[485.0,521.0],[502.0,521.0],[503.0,522.0],[542.0,522.0],[543.0,523.0]]},{"clip_id":"c10","frame":18,"track_id":"6","status":"PENDING_REVIEW","observation":"Behind the white car, the dark bumper/shadow and nearby transverse line obscure the stripe footprint. Confirm with adjacent frames before drawing.","overlay":"results/round2/final_review/crosswalk/c10_f18.jpg","uid":"crosswalk:c10:18:6","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_019.jpg","polygon":[[562.0,526.0],[561.0,525.0],[561.0,524.0],[560.0,523.0],[560.0,522.0],[557.0,519.0],[556.0,519.0],[555.0,518.0],[554.0,518.0],[553.0,517.0],[552.0,517.0],[548.0,513.0],[547.0,513.0],[546.0,512.0],[535.0,512.0],[534.0,513.0],[528.0,513.0],[527.0,514.0],[504.0,514.0],[503.0,515.0],[499.0,515.0],[498.0,516.0],[496.0,516.0],[495.0,517.0],[494.0,517.0],[493.0,518.0],[492.0,518.0],[491.0,519.0],[490.0,519.0],[489.0,520.0],[488.0,520.0],[487.0,521.0],[485.0,521.0],[484.0,522.0],[482.0,522.0],[481.0,523.0],[479.0,523.0],[478.0,524.0],[502.0,524.0],[503.0,525.0],[542.0,525.0],[543.0,526.0]]},{"clip_id":"c10","frame":19,"track_id":"6","status":"PENDING_REVIEW","observation":"Behind the white car, the dark bumper/shadow and nearby transverse line obscure the stripe footprint. Confirm with adjacent frames before drawing.","overlay":"results/round2/final_review/crosswalk/c10_f19.jpg","uid":"crosswalk:c10:19:6","group":"unresolved","source_image":"Nộp/frames/c10/188_c10_020.jpg","polygon":[[565.0,526.0],[564.0,526.0],[559.0,520.0],[550.0,516.0],[547.0,513.0],[545.0,513.0],[544.0,512.0],[541.0,512.0],[540.0,513.0],[531.0,513.0],[530.0,514.0],[522.0,514.0],[521.0,515.0],[515.0,515.0],[514.0,514.0],[503.0,514.0],[502.0,515.0],[497.0,515.0],[496.0,516.0],[489.0,517.0],[483.0,520.0],[480.0,523.0],[479.0,523.0],[475.0,526.0],[502.0,526.0],[503.0,527.0],[542.0,527.0],[543.0,528.0],[567.0,528.0]]}],"lane":[{"clip_id":"c08","frame":4,"gold_tracks":"","flags":"0:outside=1/occluded=1","visual_observation":"The near segment remains visible left of the bus despite the candidate gap.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f04.jpg","uid":"lane:c08:4","source_image":"Nộp/frames/c08/188_c08_005.jpg","group":"gap"},{"clip_id":"c08","frame":5,"gold_tracks":"","flags":"","visual_observation":"The near segment remains visible left of the bus despite the candidate gap.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f05.jpg","uid":"lane:c08:5","source_image":"Nộp/frames/c08/188_c08_006.jpg","group":"gap"},{"clip_id":"c08","frame":6,"gold_tracks":"","flags":"","visual_observation":"The near segment remains visible left of the bus despite the candidate gap.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f06.jpg","uid":"lane:c08:6","source_image":"Nộp/frames/c08/188_c08_007.jpg","group":"gap"},{"clip_id":"c08","frame":7,"gold_tracks":"","flags":"","visual_observation":"The near segment remains visible left of the bus despite the candidate gap.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f07.jpg","uid":"lane:c08:7","source_image":"Nộp/frames/c08/188_c08_008.jpg","group":"gap"},{"clip_id":"c08","frame":13,"gold_tracks":"","flags":"9:outside=1/occluded=0","visual_observation":"The near segment remains visible left of the bus despite the candidate gap.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f13.jpg","uid":"lane:c08:13","source_image":"Nộp/frames/c08/188_c08_014.jpg","group":"gap"},{"clip_id":"c08","frame":0,"gold_tracks":"0","flags":"0:outside=0/occluded=0","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f00.jpg","uid":"lane:c08:0","source_image":"Nộp/frames/c08/188_c08_001.jpg","group":"present"},{"clip_id":"c08","frame":1,"gold_tracks":"0","flags":"0:outside=0/occluded=1","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f01.jpg","uid":"lane:c08:1","source_image":"Nộp/frames/c08/188_c08_002.jpg","group":"present"},{"clip_id":"c08","frame":2,"gold_tracks":"0","flags":"0:outside=0/occluded=1","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f02.jpg","uid":"lane:c08:2","source_image":"Nộp/frames/c08/188_c08_003.jpg","group":"present"},{"clip_id":"c08","frame":3,"gold_tracks":"0","flags":"0:outside=0/occluded=1","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f03.jpg","uid":"lane:c08:3","source_image":"Nộp/frames/c08/188_c08_004.jpg","group":"present"},{"clip_id":"c08","frame":8,"gold_tracks":"9","flags":"9:outside=0/occluded=0","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f08.jpg","uid":"lane:c08:8","source_image":"Nộp/frames/c08/188_c08_009.jpg","group":"present"},{"clip_id":"c08","frame":9,"gold_tracks":"9","flags":"9:outside=0/occluded=0","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f09.jpg","uid":"lane:c08:9","source_image":"Nộp/frames/c08/188_c08_010.jpg","group":"present"},{"clip_id":"c08","frame":10,"gold_tracks":"9","flags":"9:outside=0/occluded=0","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f10.jpg","uid":"lane:c08:10","source_image":"Nộp/frames/c08/188_c08_011.jpg","group":"present"},{"clip_id":"c08","frame":11,"gold_tracks":"9","flags":"9:outside=0/occluded=0","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f11.jpg","uid":"lane:c08:11","source_image":"Nộp/frames/c08/188_c08_012.jpg","group":"present"},{"clip_id":"c08","frame":12,"gold_tracks":"9","flags":"9:outside=0/occluded=0","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f12.jpg","uid":"lane:c08:12","source_image":"Nộp/frames/c08/188_c08_013.jpg","group":"present"},{"clip_id":"c08","frame":14,"gold_tracks":"9","flags":"9:outside=0/occluded=0","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f14.jpg","uid":"lane:c08:14","source_image":"Nộp/frames/c08/188_c08_015.jpg","group":"present"},{"clip_id":"c08","frame":15,"gold_tracks":"9","flags":"9:outside=0/occluded=0","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f15.jpg","uid":"lane:c08:15","source_image":"Nộp/frames/c08/188_c08_016.jpg","group":"present"},{"clip_id":"c08","frame":16,"gold_tracks":"9","flags":"9:outside=0/occluded=0","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f16.jpg","uid":"lane:c08:16","source_image":"Nộp/frames/c08/188_c08_017.jpg","group":"present"},{"clip_id":"c08","frame":17,"gold_tracks":"9","flags":"9:outside=0/occluded=1","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f17.jpg","uid":"lane:c08:17","source_image":"Nộp/frames/c08/188_c08_018.jpg","group":"present"},{"clip_id":"c08","frame":18,"gold_tracks":"9","flags":"9:outside=0/occluded=1","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f18.jpg","uid":"lane:c08:18","source_image":"Nộp/frames/c08/188_c08_019.jpg","group":"present"},{"clip_id":"c08","frame":19,"gold_tracks":"9","flags":"9:outside=0/occluded=1","visual_observation":"The near left marking follows the same alignment; the bus masks the far continuation.","identity":"SAME_L1_MARKING_SUPPORTED","action":"Review visible endpoints and occlusion before merging or filling","review_status":"PENDING_REVIEW","overlay":"results/round2/final_review/lane/c08_f19.jpg","uid":"lane:c08:19","source_image":"Nộp/frames/c08/188_c08_020.jpg","group":"present"}],"tracking":[{"clip":"c08","a":"mai","b":"thuong","frame":14,"label":"traffic_sign","event":"id_switch_candidate_a","id_a":"5","id_b":"8","detail":"previous A ID 2","review_status":"MATCH_SWAP_DUPLICATE","visual_observation":"Both boxes cover the same physical sign in the overlap frame. The original ID continues after the one-frame competing box.","overlay":"results/round2/final_review/id_switch/01_compare.jpg","uid":"tracking:01","previous_frame":13,"group":"","source_before":"Nộp/frames/c08/188_c08_014.jpg","source_after":"Nộp/frames/c08/188_c08_015.jpg","overlay_before":"results/round2/final_review/id_switch/01_f13.jpg","overlay_after":"results/round2/final_review/id_switch/01_f14.jpg"},{"clip":"c08","a":"mai","b":"thuong","frame":15,"label":"traffic_sign","event":"id_switch_candidate_a","id_a":"2","id_b":"8","detail":"previous A ID 5","review_status":"MATCH_SWAP_DUPLICATE","visual_observation":"Both boxes cover the same physical sign in the overlap frame. The original ID continues after the one-frame competing box.","overlay":"results/round2/final_review/id_switch/02_compare.jpg","uid":"tracking:02","previous_frame":14,"group":"","source_before":"Nộp/frames/c08/188_c08_015.jpg","source_after":"Nộp/frames/c08/188_c08_016.jpg","overlay_before":"results/round2/final_review/id_switch/02_f14.jpg","overlay_after":"results/round2/final_review/id_switch/02_f15.jpg"},{"clip":"c08","a":"mai","b":"thuong","frame":18,"label":"traffic_sign","event":"id_switch_candidate_a","id_a":"7","id_b":"7","detail":"previous A ID 0","review_status":"MATCH_SWAP_DUPLICATE","visual_observation":"Both boxes cover the same physical sign in the overlap frame. The original ID continues after the one-frame competing box.","overlay":"results/round2/final_review/id_switch/03_compare.jpg","uid":"tracking:03","previous_frame":17,"group":"","source_before":"Nộp/frames/c08/188_c08_018.jpg","source_after":"Nộp/frames/c08/188_c08_019.jpg","overlay_before":"results/round2/final_review/id_switch/03_f17.jpg","overlay_after":"results/round2/final_review/id_switch/03_f18.jpg"},{"clip":"c08","a":"mai","b":"thuong","frame":19,"label":"traffic_sign","event":"id_switch_candidate_a","id_a":"0","id_b":"7","detail":"previous A ID 7","review_status":"MATCH_SWAP_DUPLICATE","visual_observation":"Both boxes cover the same physical sign in the overlap frame. The original ID continues after the one-frame competing box.","overlay":"results/round2/final_review/id_switch/04_compare.jpg","uid":"tracking:04","previous_frame":18,"group":"","source_before":"Nộp/frames/c08/188_c08_019.jpg","source_after":"Nộp/frames/c08/188_c08_020.jpg","overlay_before":"results/round2/final_review/id_switch/04_f18.jpg","overlay_after":"results/round2/final_review/id_switch/04_f19.jpg"},{"clip":"c10","a":"mai","b":"manh","frame":3,"label":"lane","event":"id_switch_candidate_b","id_a":"10","id_b":"10","detail":"previous B ID 8","review_status":"OCCLUSION_FRAGMENTATION","visual_observation":"Two annotation segments remain visible on opposite sides of the motorcycle. One physical curb-side marking is split; both evaluator events describe the same transition.","overlay":"results/round2/final_review/id_switch/05_compare.jpg","uid":"tracking:05","previous_frame":2,"group":"","source_before":"Nộp/frames/c10/188_c10_003.jpg","source_after":"Nộp/frames/c10/188_c10_004.jpg","overlay_before":"results/round2/final_review/id_switch/05_f02.jpg","overlay_after":"results/round2/final_review/id_switch/05_f03.jpg"},{"clip":"c10","a":"manh","b":"thuong","frame":3,"label":"lane","event":"id_switch_candidate_a","id_a":"10","id_b":"2","detail":"previous A ID 8","review_status":"OCCLUSION_FRAGMENTATION","visual_observation":"Two annotation segments remain visible on opposite sides of the motorcycle. One physical curb-side marking is split; both evaluator events describe the same transition.","overlay":"results/round2/final_review/id_switch/06_compare.jpg","uid":"tracking:06","previous_frame":2,"group":"","source_before":"Nộp/frames/c10/188_c10_003.jpg","source_after":"Nộp/frames/c10/188_c10_004.jpg","overlay_before":"results/round2/final_review/id_switch/06_f02.jpg","overlay_after":"results/round2/final_review/id_switch/06_f03.jpg"}],"cvat":[{"file":"188_c08_mai_v1.xml","track_id":"9","frame":4,"pinned":"True","iou_before":"0.9922643404622241","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_mai_v1.xml:9:4","source_image":"Nộp/frames/c08/188_c08_005.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_mai_v1_f04.jpg","polygon":[[0.0,596.59],[195.16,562.76],[289.86,573.57],[430.79,559.3],[149.94,720.0],[0.0,720.0]]},{"file":"188_c08_mai_v1.xml","track_id":"10","frame":15,"pinned":"True","iou_before":"0.9842183750878039","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_mai_v1.xml:10:15","source_image":"Nộp/frames/c08/188_c08_016.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_mai_v1_f15.jpg","polygon":[[908.6,720.0],[1280.0,720.0],[1280.0,620.54],[1045.66,580.2],[927.7,558.4],[822.15,515.0],[811.8,538.3],[787.45,561.7],[757.8,526.85],[742.7,503.0],[722.08,527.32],[695.8,500.3],[683.9,506.0]]},{"file":"188_c08_mai_v1.xml","track_id":"10","frame":17,"pinned":"True","iou_before":"0.9903547174044927","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_mai_v1.xml:10:17","source_image":"Nộp/frames/c08/188_c08_018.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_mai_v1_f17.jpg","polygon":[[908.6,720.0],[1280.0,720.0],[1280.0,616.3],[1082.03,598.6],[928.23,558.93],[803.3,504.7],[789.1,528.5],[755.87,545.8],[728.33,508.17],[714.37,520.8],[691.83,502.2],[689.85,503.15],[683.9,506.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"0","frame":1,"pinned":"True","iou_before":"0.9796964084564629","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:0:1","source_image":"Nộp/frames/c08/188_c08_002.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f01.jpg","polygon":[[174.2,720.0],[426.7,581.25],[436.7,585.25],[660.2,585.45],[675.9,555.05],[679.7,512.45],[697.21,499.56],[739.2,505.65],[750.41,517.96],[762.1,529.5],[769.7,532.95],[780.79,536.9],[792.55,534.45],[794.9,531.5],[859.05,568.75],[866.19,598.88],[872.5,613.39],[888.29,632.21],[908.41,642.77],[937.35,654.83],[943.35,652.7],[969.9,660.7],[980.5,661.95],[988.5,653.8],[988.85,643.15],[1131.5,720.0],[1010.85,719.59]]},{"file":"188_c08_thuong_v1.xml","track_id":"0","frame":5,"pinned":"True","iou_before":"0.9881355234975764","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:0:5","source_image":"Nộp/frames/c08/188_c08_006.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f05.jpg","polygon":[[169.35,719.67],[411.56,587.62],[426.92,578.75],[432.07,581.0],[620.4,584.07],[655.57,582.4],[667.23,544.93],[668.7,521.53],[686.47,505.83],[703.2,506.23],[725.43,516.57],[754.07,525.8],[761.27,546.6],[771.13,570.53],[790.3,583.48],[816.67,587.03],[832.0,575.37],[840.0,564.1],[1135.37,720.0],[940.8,719.33]]},{"file":"188_c08_thuong_v1.xml","track_id":"0","frame":6,"pinned":"True","iou_before":"0.986885917880502","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:0:6","source_image":"Nộp/frames/c08/188_c08_007.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f06.jpg","polygon":[[166.03,719.83],[394.59,595.86],[425.31,578.12],[427.88,579.25],[635.55,582.63],[653.13,581.8],[664.37,548.87],[674.33,504.47],[714.27,508.73],[744.53,523.2],[748.73,542.0],[759.07,563.87],[779.29,575.65],[801.43,572.17],[813.8,559.43],[817.8,553.8],[921.0,607.47],[1027.0,673.87],[1039.27,685.93],[1060.0,688.93],[1114.13,720.0],[1016.85,719.67]]},{"file":"188_c08_thuong_v1.xml","track_id":"0","frame":14,"pinned":"True","iou_before":"0.9914388808483477","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:0:14","source_image":"Nộp/frames/c08/188_c08_015.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f14.jpg","polygon":[[419.62,583.48],[172.95,720.0],[1125.87,719.88],[1194.23,720.0],[843.25,564.36],[841.33,568.45],[835.54,569.61],[793.95,560.7],[783.1,555.4],[762.27,539.89],[743.33,525.09],[739.68,529.79],[728.25,532.92],[716.73,531.22],[715.64,531.03],[691.66,512.41],[686.66,502.52],[658.71,501.73],[656.47,501.51],[649.76,500.83],[646.3,557.77],[633.25,580.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"0","frame":17,"pinned":"True","iou_before":"0.991706048137718","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:0:17","source_image":"Nộp/frames/c08/188_c08_018.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f17.jpg","polygon":[[153.33,719.33],[424.67,585.4],[488.87,587.73],[629.5,580.7],[635.3,563.17],[639.03,502.37],[662.8,500.4],[679.13,501.4],[685.27,514.8],[717.87,531.47],[733.13,526.73],[741.94,535.83],[761.4,542.19],[768.96,550.45],[783.41,549.76],[789.05,540.2],[1203.53,720.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"0","frame":18,"pinned":"True","iou_before":"0.9921126810864701","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:0:18","source_image":"Nộp/frames/c08/188_c08_019.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f18.jpg","polygon":[[154.67,718.67],[421.33,587.3],[453.43,588.47],[630.7,580.9],[633.6,572.13],[638.56,505.13],[667.0,502.5],[675.17,503.0],[678.23,509.7],[727.13,535.83],[734.77,533.47],[739.17,538.01],[779.8,543.18],[782.62,538.4],[1202.27,720.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"3","frame":1,"pinned":"True","iou_before":"0.9821490794344447","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:3:1","source_image":"Nộp/frames/c08/188_c08_002.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f01.jpg","polygon":[[0.0,719.33],[0.0,604.93],[46.0,594.13],[130.63,586.17],[264.0,592.67],[318.67,588.0],[406.0,552.27],[438.13,559.97],[132.33,720.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"3","frame":2,"pinned":"True","iou_before":"0.981022940566389","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:3:2","source_image":"Nộp/frames/c08/188_c08_003.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f02.jpg","polygon":[[0.0,718.67],[0.0,607.17],[160.27,573.33],[230.0,583.33],[248.0,585.33],[335.33,581.0],[355.67,572.67],[402.0,550.63],[436.07,561.63],[133.97,720.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"3","frame":5,"pinned":"True","iou_before":"0.9892569215890625","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:3:5","source_image":"Nộp/frames/c08/188_c08_006.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f05.jpg","polygon":[[0.0,718.0],[0.0,600.35],[235.5,549.5],[240.5,557.5],[260.5,567.0],[268.0,570.0],[367.5,560.0],[389.75,551.9],[426.05,563.9],[116.9,720.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"3","frame":7,"pinned":"True","iou_before":"0.9892416877836381","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:3:7","source_image":"Nộp/frames/c08/188_c08_008.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f07.jpg","polygon":[[0.0,718.5],[0.0,599.2],[274.5,542.92],[288.75,553.42],[300.0,557.92],[365.75,550.5],[385.0,544.0],[423.35,562.43],[115.85,720.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"3","frame":18,"pinned":"True","iou_before":"0.9818538862161477","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:3:18","source_image":"Nộp/frames/c08/188_c08_019.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f18.jpg","polygon":[[0.0,719.33],[0.0,631.33],[20.0,630.67],[120.45,625.75],[182.55,613.4],[221.05,603.55],[264.35,589.3],[310.0,568.65],[312.25,555.45],[335.85,550.7],[344.35,546.2],[410.57,573.83],[119.4,719.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"4","frame":15,"pinned":"True","iou_before":"0.9706233920855637","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:4:15","source_image":"Nộp/frames/c08/188_c08_016.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f15.jpg","polygon":[[1233.56,720.0],[822.78,542.23],[820.11,538.9],[844.78,526.56],[992.95,578.55],[1020.37,583.8],[1065.75,581.75],[1236.3,607.05],[1280.0,618.15],[1280.0,720.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"4","frame":17,"pinned":"True","iou_before":"0.9744497810006219","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"pinned","uid":"cvat:188_c08_thuong_v1.xml:4:17","source_image":"Nộp/frames/c08/188_c08_018.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c08_thuong_v1_f17.jpg","polygon":[[1243.13,720.0],[787.66,528.2],[803.0,519.26],[809.6,512.96],[827.76,517.66],[830.43,522.46],[995.63,579.93],[1148.73,600.87],[1164.07,604.2],[1280.0,625.46],[1280.0,720.0]]},{"file":"188_c10_mai_v1.xml","track_id":"11","frame":2,"pinned":"True","iou_before":"0.9734920013261049","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c10","group":"pinned","uid":"cvat:188_c10_mai_v1.xml:11:2","source_image":"Nộp/frames/c10/188_c10_003.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c10_mai_v1_f02.jpg","polygon":[[0.0,647.59],[428.01,523.32],[445.32,603.44],[654.86,592.58],[656.02,574.46],[679.98,573.86],[686.1,527.36],[835.19,555.75],[1220.12,720.0],[0.0,720.0]]},{"file":"188_c10_mai_v1.xml","track_id":"11","frame":3,"pinned":"True","iou_before":"0.9752860933998643","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c10","group":"pinned","uid":"cvat:188_c10_mai_v1.xml:11:3","source_image":"Nộp/frames/c10/188_c10_004.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c10_mai_v1_f03.jpg","polygon":[[0.0,646.33],[431.5,522.45],[450.88,598.76],[651.94,583.22],[653.68,556.04],[689.62,555.14],[693.7,524.14],[877.86,579.14],[1240.08,720.0],[0.0,720.0]]},{"file":"188_c10_mai_v1.xml","track_id":"11","frame":14,"pinned":"True","iou_before":"0.996377531051831","iou_after":"1.0","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c10","group":"pinned","uid":"cvat:188_c10_mai_v1.xml:11:14","source_image":"Nộp/frames/c10/188_c10_015.jpg","overlay":"results/round2/drivable_simplification/overlays/188_c10_mai_v1_f14.jpg","polygon":[[0.0,650.12],[438.5,520.7],[494.96,542.3],[605.4,539.62],[649.0,519.2],[891.52,568.6],[1280.0,720.0],[0.0,720.0]]},{"file":"188_c08_mai_v1.xml","track_id":"9","frame":1,"pinned":"False","iou_before":"0.9914234261929353","iou_after":"0.9935712598174453","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"neighbor","uid":"cvat:188_c08_mai_v1.xml:9:1","source_image":"Nộp/frames/c08/188_c08_002.jpg","overlay":"results/round2/overlays/gold/c08_f01_drivable.jpg","polygon":[[0.0,596.59],[62.89,585.41],[180.93,596.24],[275.63,588.79],[426.27,554.79],[149.94,720.0],[0.0,720.0]]},{"file":"188_c08_mai_v1.xml","track_id":"9","frame":2,"pinned":"False","iou_before":"0.9881150050496199","iou_after":"0.9920722836744527","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"neighbor","uid":"cvat:188_c08_mai_v1.xml:9:2","source_image":"Nộp/frames/c08/188_c08_003.jpg","overlay":"results/round2/overlays/gold/c08_f02_drivable.jpg","polygon":[[0.0,596.59],[62.89,585.41],[185.67,585.08],[280.37,583.72],[427.78,556.29],[149.94,720.0],[0.0,720.0]]},{"file":"188_c08_mai_v1.xml","track_id":"9","frame":3,"pinned":"False","iou_before":"0.9885472412425208","iou_after":"0.9938684372933472","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"neighbor","uid":"cvat:188_c08_mai_v1.xml:9:3","source_image":"Nộp/frames/c08/188_c08_004.jpg","overlay":"results/round2/overlays/gold/c08_f03_drivable.jpg","polygon":[[0.0,596.59],[62.89,585.41],[190.41,573.92],[285.11,578.65],[429.29,557.79],[149.94,720.0],[0.0,720.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"3","frame":8,"pinned":"False","iou_before":"0.9861900142564621","iou_after":"0.9921559252009042","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"neighbor","uid":"cvat:188_c08_thuong_v1.xml:3:8","source_image":"Nộp/frames/c08/188_c08_009.jpg","overlay":"results/round2/overlays/gold/c08_f08_drivable.jpg","polygon":[[0.0,719.0],[0.0,600.4],[292.0,539.85],[301.5,546.85],[309.0,549.85],[361.5,547.0],[381.0,541.0],[419.5,564.25],[118.0,720.0]]},{"file":"188_c08_thuong_v1.xml","track_id":"3","frame":9,"pinned":"False","iou_before":"0.9891870953630962","iou_after":"0.9920807031266992","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c08","group":"neighbor","uid":"cvat:188_c08_thuong_v1.xml:3:9","source_image":"Nộp/frames/c08/188_c08_010.jpg","overlay":"results/round2/overlays/gold/c08_f09_drivable.jpg","polygon":[[0.0,719.5],[0.0,601.6],[309.5,536.78],[314.25,540.28],[318.0,541.78],[357.25,543.5],[377.0,538.0],[415.65,566.08],[120.15,720.0]]},{"file":"188_c10_mai_v1.xml","track_id":"11","frame":1,"pinned":"False","iou_before":"0.9837322655748296","iou_after":"0.9876407623530132","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c10","group":"neighbor","uid":"cvat:188_c10_mai_v1.xml:11:1","source_image":"Nộp/frames/c10/188_c10_002.jpg","overlay":"results/round2/overlays/gold/c10_f01_drivable.jpg","polygon":[[0.0,648.86],[424.51,524.19],[439.76,608.12],[478.31,602.24],[664.06,597.26],[678.5,530.58],[792.52,532.37],[1200.16,720.0],[0.0,720.0]]},{"file":"188_c10_mai_v1.xml","track_id":"11","frame":4,"pinned":"False","iou_before":"0.9822167041983502","iou_after":"0.9893000707993873","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c10","group":"neighbor","uid":"cvat:188_c10_mai_v1.xml:11:4","source_image":"Nộp/frames/c10/188_c10_005.jpg","overlay":"results/round2/overlays/gold/c10_f04_drivable.jpg","polygon":[[0.0,645.06],[435.0,521.57],[461.26,593.35],[649.02,573.86],[651.34,537.62],[699.26,536.42],[701.3,520.92],[920.53,602.52],[1260.04,720.0],[0.0,720.0]]},{"file":"188_c10_mai_v1.xml","track_id":"11","frame":11,"pinned":"False","iou_before":"0.9949462154679817","iou_after":"0.995131399467623","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c10","group":"neighbor","uid":"cvat:188_c10_mai_v1.xml:11:11","source_image":"Nộp/frames/c10/188_c10_012.jpg","overlay":"results/round2/overlays/gold/c10_f11_drivable.jpg","polygon":[[0.0,650.12],[438.5,520.7],[488.84,554.6],[606.3,548.38],[649.0,519.2],[785.74,534.96],[878.38,580.9],[1280.0,720.0],[0.0,720.0]]},{"file":"188_c10_mai_v1.xml","track_id":"11","frame":12,"pinned":"False","iou_before":"0.9948595261676275","iou_after":"0.9952373676471779","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c10","group":"neighbor","uid":"cvat:188_c10_mai_v1.xml:11:12","source_image":"Nộp/frames/c10/188_c10_013.jpg","overlay":"results/round2/overlays/gold/c10_f12_drivable.jpg","polygon":[[0.0,650.12],[438.5,520.7],[490.88,550.5],[606.0,545.46],[649.0,519.2],[795.38,540.52],[882.76,576.8],[1280.0,720.0],[0.0,720.0]]},{"file":"188_c10_mai_v1.xml","track_id":"11","frame":13,"pinned":"False","iou_before":"0.9953155780358622","iou_after":"0.9957247845874788","changed_in_proxy":"True","method":"CVAT keep-keyframes rule + local IAA interpolation proxy","clip":"c10","group":"neighbor","uid":"cvat:188_c10_mai_v1.xml:11:13","source_image":"Nộp/frames/c10/188_c10_014.jpg","overlay":"results/round2/overlays/gold/c10_f13_drivable.jpg","polygon":[[0.0,650.12],[438.5,520.7],[492.92,546.4],[605.7,542.54],[649.0,519.2],[805.02,546.08],[887.14,572.7],[1280.0,720.0],[0.0,720.0]]}],"dataset":"lab188-final-1793bb9c5b9e0e4d"}</script>
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const data = JSON.parse($("data").textContent);
+  const storageKey = "lab188.final-round2.review.v1";
+  const versions = {
+    qc: { title: "QC2", file: "qc_review_completed.csv", options: ["PASS", "FAIL", "UNCERTAIN", "SKIP"] },
+    crosswalk: { title: "Crosswalk", file: "crosswalk_decisions.csv", options: ["KEEP", "EDIT", "DELETE", "UNCERTAIN"] },
+    lane: { title: "Lane", file: "lane_decisions.csv", options: ["VISIBLE", "PARTIAL", "NOT_VISIBLE", "UNCERTAIN"] },
+    tracking: { title: "Tracking", file: "tracking_decisions.csv", options: ["ID_SWITCH", "MATCHING_AMBIGUITY", "OCCLUSION", "UNCERTAIN"] },
+    cvat: { title: "Nội suy CVAT", file: "cvat_interpolation_checklist.csv", options: ["UNCHANGED", "CHANGED", "UNCERTAIN"] }
+  };
+  const labels = {
+    PASS: "PASS", FAIL: "FAIL", UNCERTAIN: "Chưa chắc", SKIP: "Bỏ qua",
+    KEEP: "Giữ", EDIT: "Sửa", DELETE: "Xóa",
+    VISIBLE: "Thấy rõ", PARTIAL: "Thấy một phần", NOT_VISIBLE: "Không thấy",
+    ID_SWITCH: "Đổi ID", MATCHING_AMBIGUITY: "Bất đồng ghép", OCCLUSION: "Che khuất",
+    UNCHANGED: "Giữ hình học", CHANGED: "Đổi hình học",
+    SAME_OBJECT: "Cùng đối tượng", DIFFERENT_OBJECT: "Khác đối tượng"
+  };
+  const filters = {
+    qc: [["fail", "AUTO_FAIL"], ["pass", "AUTO_PASS"]],
+    crosswalk: [["redraw", "Cần vẽ lại"], ["scope", "Sai phạm vi"]],
+    lane: [["gap", "Frame thiếu lane"], ["present", "Frame có lane"]],
+    tracking: [],
+    cvat: [["pinned", "19 đã ghim"], ["neighbor", "10 frame lân cận"]]
+  };
+  const groupLabels = {
+    fail: "AUTO_FAIL", pass: "AUTO_PASS", redraw: "Cần vẽ lại", scope: "Sai phạm vi", unresolved: "Chờ phân xử",
+    gap: "Thiếu lane", present: "Có lane", pinned: "Đã ghim", neighbor: "Lân cận"
+  };
+  const tabNames = Object.keys(versions);
+  const localState = { choices: {}, laneIdentity: "" };
+  let storageAvailable = true;
+  let active = "qc";
+  let selected = {};
+  let currentFilter = "all";
+
+  function element(tag, className, value) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (value !== undefined) node.textContent = value;
+    return node;
+  }
+
+  function emptyChoice() {
+    return { decision: "", note: "", scope: "", updated: "" };
+  }
+
+  function choiceFor(row) {
+    return localState.choices[row.uid] || emptyChoice();
+  }
+
+  function validateBackup(saved) {
+    if (!saved || saved.dataset !== data.dataset || !saved.choices || typeof saved.choices !== "object") {
+      throw new Error("Bản sao lưu không khớp bộ dữ liệu hiện tại.");
+    }
+    const choices = {};
+    for (const tab of tabNames) {
+      for (const row of data[tab]) {
+        const item = saved.choices[row.uid];
+        if (!item || typeof item !== "object") continue;
+        const decision = versions[tab].options.includes(item.decision) ? item.decision : "";
+        choices[row.uid] = {
+          decision,
+          note: typeof item.note === "string" ? item.note : "",
+          scope: tab === "lane" && typeof item.scope === "string" ? item.scope : "",
+          updated: typeof item.updated === "string" ? item.updated : ""
+        };
+      }
+    }
+    const identity = ["SAME_OBJECT", "DIFFERENT_OBJECT", "UNCERTAIN"].includes(saved.laneIdentity)
+      ? saved.laneIdentity : "";
+    return { choices, laneIdentity: identity };
+  }
+
+  function serialize() {
+    return { dataset: data.dataset, choices: localState.choices, laneIdentity: localState.laneIdentity };
+  }
+
+  function notify(message) {
+    $("notice").textContent = message;
+    $("notice").hidden = !message;
+  }
+
+  function persist() {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(serialize()));
+      storageAvailable = true;
+      $("saved").textContent = "Đã lưu trên máy";
+    } catch {
+      storageAvailable = false;
+      $("saved").textContent = "Chỉ lưu trong cửa sổ này";
+      notify("Trình duyệt không lưu được tiến độ. Bấm Sao lưu trước khi đóng dashboard.");
+    }
+  }
+
+  try {
+    const previous = localStorage.getItem(storageKey);
+    if (previous) Object.assign(localState, validateBackup(JSON.parse(previous)));
+  } catch {
+    storageAvailable = false;
+    notify("Không đọc được tiến độ đã lưu. Bạn có thể khôi phục từ bản sao lưu JSON.");
+  }
+
+  function filenameFor(row) {
+    return row.file || row.clip_id || row.clip;
+  }
+
+  function rowTitle(row) {
+    if (active === "qc") return row.sample_id;
+    if (active === "tracking") return row.clip + " · f" + row.frame;
+    return (row.clip_id || row.clip) + " · f" + row.frame;
+  }
+
+  function rowSubtitle(row) {
+    if (active === "qc") return [row.clip_id, "f" + row.frame, row.label, "#" + row.track_id].join(" · ");
+    if (active === "crosswalk") return "Track Mạnh #" + row.track_id;
+    if (active === "lane") return row.gold_tracks ? "Team-gold #" + row.gold_tracks : "Team-gold #0 / #9";
+    if (active === "tracking") return row.label + " · " + row.a + " ↔ " + row.b;
+    return filenameFor(row) + " · #" + row.track_id;
+  }
+
+  function eligible(item) {
+    if (currentFilter === "all") return true;
+    if (currentFilter === "open") return !choiceFor(item).decision;
+    return item.group === currentFilter;
+  }
+
+  function renderQueue() {
+    const list = $("queue");
+    const scroll = list.scrollTop;
+    list.replaceChildren();
+    const rows = data[active].filter(eligible);
+    for (const row of rows) {
+      const button = element("button", "item");
+      button.type = "button";
+      button.dataset.uid = row.uid;
+      if (row.uid === selected[active]) button.setAttribute("aria-current", "true");
+      const decision = choiceFor(row).decision;
+      const badge = decision || groupLabels[row.group] || "Chờ xác minh";
+      const risk = ["fail", "redraw", "scope", "gap", "neighbor"].includes(row.group);
+      button.append(element("strong", "", rowTitle(row)),
+                    element("span", "pill" + (decision ? " good" : risk ? " risk" : ""), badge),
+                    element("small", "", rowSubtitle(row)));
+      button.addEventListener("click", () => selectRow(row.uid));
+      list.append(button);
+    }
+    if (!rows.length) list.append(element("p", "empty", "Không có mục phù hợp."));
+    list.scrollTop = scroll;
+  }
+
+  function updateProgress() {
+    const rows = data[active];
+    const decisions = rows.map(row => choiceFor(row).decision).filter(Boolean);
+    const skipped = decisions.filter(value => value === "SKIP").length;
+    const checked = decisions.length - skipped;
+    const unit = active === "lane" ? "frame đã ghi" : active === "cvat" ? "mục đã đối chiếu" : "mục đã kiểm";
+    $("progress-label").textContent = checked + "/" + rows.length + " " + unit
+      + (skipped ? " · " + skipped + " bỏ qua" : "") + (active === "qc" ? " · Seed " + data.seed : "");
+    $("progress").max = rows.length;
+    $("progress").value = checked;
+    $("next-open").disabled = decisions.length === rows.length;
+  }
+
+  function framePicture(title, src, polygon) {
+    const figure = element("figure", "figure");
+    const trigger = element("button", "frame-media");
+    trigger.type = "button";
+    trigger.setAttribute("aria-label", "Phóng to " + title);
+    const img = new Image();
+    img.alt = title;
+    img.decoding = "async";
+    img.addEventListener("error", () => {
+      trigger.disabled = true;
+      trigger.replaceChildren(element("span", "", "Thiếu ảnh: " + src));
+    });
+    if (polygon) {
+      img.addEventListener("load", () => {
+        const canvas = element("canvas");
+        canvas.setAttribute("role", "img");
+        canvas.setAttribute("aria-label", title);
+        canvas.width = img.naturalWidth;
+        canvas.height = img.naturalHeight;
+        const ctx = canvas.getContext("2d");
+        if (!ctx) return;
+        ctx.drawImage(img, 0, 0);
+        ctx.beginPath();
+        polygon.forEach(([x, y], index) => index ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+        ctx.closePath();
+        ctx.fillStyle = "rgba(255, 190, 62, .28)";
+        ctx.fill();
+        ctx.strokeStyle = "#ffbd47";
+        ctx.lineWidth = 3;
+        ctx.stroke();
+        trigger.replaceChildren(canvas);
+      });
+    }
+    trigger.append(img);
+    img.src = src;
+    trigger.addEventListener("click", () => {
+      $("zoom-title").textContent = title;
+      const current = trigger.firstElementChild;
+      const enlarged = current.cloneNode();
+      if (current.tagName === "CANVAS") enlarged.getContext("2d").drawImage(current, 0, 0);
+      $("zoom-media").replaceChildren(enlarged);
+      $("zoom").showModal();
+    });
+    const caption = element("figcaption", "", title);
+    caption.append(element("span", "", "Phóng to ↗"));
+    figure.append(trigger, caption);
+    return figure;
+  }
+
+  function showFrames(row) {
+    const panel = $("frames");
+    const extra = $("extra");
+    extra.replaceChildren();
+    if (active === "tracking") {
+      panel.replaceChildren(framePicture("Trước · f" + row.previous_frame + " · overlay", row.overlay_before),
+                            framePicture("Sau · f" + row.frame + " · overlay", row.overlay_after));
+      const detail = element("details", "evidence-extra");
+      const original = element("div", "frames");
+      original.append(framePicture("Ảnh gốc · f" + row.previous_frame, row.source_before),
+                      framePicture("Ảnh gốc · f" + row.frame, row.source_after));
+      detail.append(element("summary", "", "Ảnh gốc trước và sau"), original);
+      extra.append(detail);
+      return;
+    }
+    const original = framePicture("Ảnh gốc", row.source_image);
+    if (active === "cvat" && !row.overlay) {
+      const figure = element("figure", "figure");
+      figure.append(element("p", "frame-media", "Mục này chưa có ảnh export từ CVAT."));
+      figure.append(element("figcaption", "", "So sánh sau import/export thực tế"));
+      panel.replaceChildren(original, figure);
+      return;
+    }
+    const title = row.polygon ? "Polygon #" + row.track_id + " · viền vàng" : "Overlay hiện có";
+    panel.replaceChildren(original, framePicture(title, row.overlay, row.polygon));
+  }
+
+  function showFacts(row) {
+    let facts;
+    if (active === "qc") facts = [
+      ["Kiểm tự động", row.auto_status], ["Mã kiểm QC2", row.codes || "Chưa có mã cho mục này"],
+      ["Chi tiết tự động", row.auto_detail], ...(row.cause ? [["Nguyên nhân cần đối chiếu", row.cause]] : [])
+    ];
+    if (active === "crosswalk") facts = [
+      ["Phân loại trước", groupLabels[row.group]], ["Đề xuất xử lý", row.observation]
+    ];
+    if (active === "lane") facts = [
+      ["Track đối chiếu", "Team-gold c08 · #0 và #9"],
+      ["Cờ CVAT", row.flags || "Không có shape Team-gold ở frame này"],
+      ["Quan sát trước", row.visual_observation], ["Phạm vi cần chốt", row.action]
+    ];
+    if (active === "tracking") facts = [
+      ["Track đang ghép", row.a + " #" + row.id_a + " ↔ " + row.b + " #" + row.id_b],
+      ["Cờ evaluator", row.event + " · " + row.detail], ["Quan sát trước", row.visual_observation]
+    ];
+    if (active === "cvat") facts = [
+      ["Nhóm kiểm tra", row.group === "pinned" ? "Polygon đã đổi keyframe 0 → 1" : "Frame lân cận đổi trong mô phỏng"],
+      ["IoU mô phỏng", fmtIou(row.iou_before) + " → " + fmtIou(row.iou_after)],
+      ["Minh chứng", "Polygon trong XML hiện tại và overlay có sẵn. Chưa có ảnh export đối chứng."],
+      ["Cần đối chiếu", "Sau import/export, so polygon, Track ID và các cờ keyframe, outside, occluded với XML hiện tại."]
+    ];
+    $("facts").replaceChildren(...facts.map(([key, value]) => {
+      const line = element("div", "fact");
+      line.append(element("strong", "", key), element("span", "", value));
+      return line;
+    }));
+  }
+
+  function fmtIou(value) {
+    return value === "" ? "N/A" : Number(value).toFixed(5);
+  }
+
+  function choiceGroup(title, options, value, callback) {
+    const group = element("fieldset");
+    group.append(element("legend", "", title));
+    const buttons = element("div", "choices");
+    for (const option of options) {
+      const button = element("button", "choice", labels[option]);
+      button.type = "button";
+      button.dataset.value = option;
+      button.setAttribute("aria-pressed", String(option === value));
+      button.addEventListener("click", () => {
+        const nextValue = button.getAttribute("aria-pressed") === "true" ? "" : option;
+        for (const child of buttons.children) child.setAttribute("aria-pressed", String(child.dataset.value === nextValue));
+        callback(nextValue);
+      });
+      buttons.append(button);
+    }
+    group.append(buttons);
+    return group;
+  }
+
+  function writeChoice(row, updated) {
+    localState.choices[row.uid] = { ...choiceFor(row), ...updated, updated: new Date().toISOString() };
+    persist();
+    updateProgress();
+    renderQueue();
+  }
+
+  function renderRow(row) {
+    $("detail").hidden = !row;
+    $("empty").hidden = Boolean(row);
+    if (!row) return;
+    $("item-key").textContent = active === "qc" ? row.sample_id : active === "cvat" ? "Kiểm tra import/export" : versions[active].title;
+    const clip = row.clip_id || row.clip;
+    $("item-title").textContent = clip + " · Frame " + row.frame
+      + (row.track_id !== undefined ? " · Track #" + row.track_id : "");
+    $("item-meta").textContent = active === "cvat" ? row.file : rowSubtitle(row);
+    showFrames(row);
+    showFacts(row);
+    const actions = $("actions");
+    actions.replaceChildren();
+    if (active === "lane") {
+      actions.append(choiceGroup("Danh tính chung của track #0 và #9", ["SAME_OBJECT", "DIFFERENT_OBJECT", "UNCERTAIN"],
+                                 localState.laneIdentity, value => { localState.laneIdentity = value; persist(); }));
+    }
+    const title = active === "lane" ? "Phạm vi vạch tại frame này" : active === "cvat" ? "Kết quả đối chiếu thật" : "Lựa chọn";
+    actions.append(choiceGroup(title, versions[active].options, choiceFor(row).decision,
+                               decision => writeChoice(row, { decision })));
+    if (active === "lane") {
+      const label = element("label", "", "Phạm vi vạch đề xuất");
+      label.htmlFor = "lane-scope";
+      const scope = element("input", "scope-input");
+      scope.id = "lane-scope";
+      scope.type = "text";
+      scope.placeholder = "Mô tả điểm đầu, điểm cuối và đoạn bị che";
+      scope.value = choiceFor(row).scope;
+      scope.addEventListener("input", () => writeChoice(row, { scope: scope.value }));
+      actions.append(label, scope);
+    }
+    $("notes-label").textContent = "Ghi chú";
+    $("notes").value = choiceFor(row).note;
+    $("saved").textContent = storageAvailable ? "Lưu tự động trên máy" : "Chỉ lưu trong cửa sổ này";
+    const visible = data[active].filter(eligible);
+    const index = visible.indexOf(row);
+    $("prev").disabled = index <= 0;
+    $("next").disabled = index < 0 || index >= visible.length - 1;
+  }
+
+  function selectRow(uid) {
+    selected[active] = uid;
+    renderQueue();
+    renderRow(data[active].find(item => item.uid === uid));
+    const queue = $("queue");
+    const chosen = queue.querySelector('[aria-current="true"]');
+    if (chosen) {
+      const listBounds = queue.getBoundingClientRect();
+      const rowBounds = chosen.getBoundingClientRect();
+      if (rowBounds.top < listBounds.top) queue.scrollTop -= listBounds.top - rowBounds.top;
+      if (rowBounds.bottom > listBounds.bottom) queue.scrollTop += rowBounds.bottom - listBounds.bottom;
+    }
+  }
+
+  function move(step) {
+    const rows = data[active].filter(eligible);
+    const index = rows.findIndex(row => row.uid === selected[active]);
+    if (rows[index + step]) selectRow(rows[index + step].uid);
+  }
+
+  function switchTab(tab) {
+    active = tab;
+    currentFilter = "all";
+    for (const button of $("tabs").children) {
+      const isActive = button.dataset.tab === active;
+      button.setAttribute("aria-selected", String(isActive));
+      button.tabIndex = isActive ? 0 : -1;
+    }
+    $("main-panel").setAttribute("aria-labelledby", "tab-" + tab);
+    const options = [["all", "Tất cả"], ["open", "Chưa ghi"], ...filters[tab]];
+    $("filter").replaceChildren(...options.map(([value, name]) => new Option(name, value)));
+    $("queue-title").textContent = "Danh sách";
+    selectRow(selected[active] || data[active][0]?.uid);
+    updateProgress();
+  }
+
+  function download(name, content, type) {
+    const url = URL.createObjectURL(new Blob([content], { type }));
+    const anchor = element("a");
+    anchor.href = url;
+    anchor.download = name;
+    document.body.append(anchor);
+    anchor.click();
+    anchor.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 3000);
+  }
+
+  function csvValue(value) {
+    let text = String(value ?? "");
+    // Keep spreadsheet software from treating reviewer text as a formula.
+    if (typeof value === "string" && /^[\s]*[=+\-@]/.test(text)) text = "'" + text;
+    return '"' + text.replaceAll('"', '""') + '"';
+  }
+
+  const columns = {
+    qc: ["sample_id", "clip_id", "frame", "label", "track_id", "codes", "auto_status", "auto_detail", "cause", "visual_status", "source_image", "overlay"],
+    crosswalk: ["clip_id", "frame", "track_id", "status", "observation", "source_image", "overlay"],
+    lane: ["clip_id", "frame", "gold_tracks", "flags", "visual_observation", "action", "source_image", "overlay"],
+    tracking: ["clip", "previous_frame", "frame", "label", "a", "id_a", "b", "id_b", "event", "detail", "review_status", "visual_observation", "source_before", "source_after", "overlay_before", "overlay_after"],
+    cvat: ["file", "clip", "track_id", "frame", "pinned", "changed_in_proxy", "iou_before", "iou_after", "method", "source_image", "overlay"]
+  };
+
+  function exportCsv() {
+    const fields = [
+      ...columns[active], ...(active === "qc" ? ["qc_seed"] : []),
+      ...(active === "lane" ? ["identity_0_vs_9", "lane_scope"] : []),
+      active === "qc" ? "visual_result" : "decision", "reviewer_notes", "reviewed_at"
+    ];
+    const lines = [fields.map(csvValue).join(",")];
+    for (const row of data[active]) {
+      const review = choiceFor(row);
+      const record = { ...row, qc_seed: data.seed, identity_0_vs_9: localState.laneIdentity,
+                       lane_scope: review.scope,
+                       decision: review.decision, visual_result: review.decision,
+                       reviewer_notes: review.note, reviewed_at: review.updated };
+      lines.push(fields.map(field => csvValue(record[field])).join(","));
+    }
+    download(versions[active].file, "\uFEFF" + lines.join("\r\n") + "\r\n", "text/csv;charset=utf-8");
+  }
+
+  for (const tab of tabNames) {
+    const button = element("button", "tab", versions[tab].title);
+    button.type = "button";
+    button.id = "tab-" + tab;
+    button.dataset.tab = tab;
+    button.setAttribute("role", "tab");
+    button.setAttribute("aria-controls", "main-panel");
+    button.append(element("span", "count", data[tab].length));
+    button.addEventListener("click", () => switchTab(tab));
+    $("tabs").append(button);
+  }
+  $("tabs").addEventListener("keydown", event => {
+    const direction = event.key === "ArrowLeft" ? -1 : event.key === "ArrowRight" ? 1 : 0;
+    if (!direction) return;
+    event.preventDefault();
+    event.stopPropagation();
+    const tab = tabNames[(tabNames.indexOf(active) + direction + tabNames.length) % tabNames.length];
+    switchTab(tab);
+    $("tab-" + tab).focus();
+  });
+  $("filter").addEventListener("change", event => {
+    currentFilter = event.target.value;
+    const rows = data[active].filter(eligible);
+    selectRow((rows.find(row => row.uid === selected[active]) || rows[0])?.uid);
+  });
+  $("prev").addEventListener("click", () => move(-1));
+  $("next").addEventListener("click", () => move(1));
+  $("next-open").addEventListener("click", () => {
+    const rows = data[active];
+    const position = rows.findIndex(row => row.uid === selected[active]);
+    const row = [...rows.slice(position + 1), ...rows.slice(0, position + 1)].find(item => !choiceFor(item).decision);
+    if (!row) return;
+    if (!eligible(row)) {
+      currentFilter = "all";
+      $("filter").value = "all";
+    }
+    selectRow(row.uid);
+  });
+  $("notes").addEventListener("input", event => {
+    const row = data[active].find(item => item.uid === selected[active]);
+    if (row) writeChoice(row, { note: event.target.value });
+  });
+  $("export").addEventListener("click", exportCsv);
+  $("backup").addEventListener("click", () => download("lab188_review_backup.json", JSON.stringify(serialize(), null, 2), "application/json"));
+  $("restore").addEventListener("click", () => $("backup-input").click());
+  $("backup-input").addEventListener("change", async event => {
+    const file = event.target.files[0];
+    if (!file) return;
+    try {
+      const recovered = validateBackup(JSON.parse(await file.text()));
+      if (Object.keys(localState.choices).length && !confirm("Thay tiến độ đang mở bằng bản sao lưu này?")) return;
+      Object.assign(localState, recovered);
+      persist();
+      switchTab(active);
+      notify(storageAvailable ? "Đã khôi phục tiến độ." : "Đã khôi phục trong cửa sổ này. Trình duyệt không lưu được trên máy.");
+    } catch (error) {
+      notify(error.message || "Không đọc được bản sao lưu.");
+    } finally {
+      event.target.value = "";
+    }
+  });
+  $("close-zoom").addEventListener("click", () => $("zoom").close());
+  document.addEventListener("keydown", event => {
+    if ($("zoom").open || ["INPUT", "TEXTAREA", "SELECT", "BUTTON"].includes(event.target.tagName)) return;
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      move(event.key === "ArrowLeft" ? -1 : 1);
+    }
+  });
+  switchTab(active);
+})();
+</script>
+</body>
+</html>

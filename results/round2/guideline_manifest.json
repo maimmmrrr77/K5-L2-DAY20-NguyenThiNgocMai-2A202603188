@@ -1,0 +1,56 @@
+{
+  "round1_sha256_before": {
+    "Nộp/cvat_export/round1/188_c01_mai_v0.xml": "5188220a195b33be1808f82abba471d8a2ebae9a369b4aa72ae8b4a3e38315ca",
+    "Nộp/cvat_export/round1/188_c02_manh_v0.xml": "b5aaa1ced0b06945610468a9852f47c4ac73251995d154bad2ac882b40b1f25c",
+    "Nộp/cvat_export/round1/188_c03_mai_v0.xml": "5e2311e09730dd190675ade7fd8217da5e0dd3626899d26986ed364d87751632",
+    "Nộp/cvat_export/round1/188_c04_manh_v0.xml": "8941d7ddf5614a1abb4ff1d73764647efa9e1e46ad64f4ae98659a6a5e3aaa83",
+    "Nộp/cvat_export/round1/188_c05_thuong_v0.xml": "574c91176c0b5d6fa6f32f4528a1e61e24eab6c559779853a7f09cdb8f703a6b",
+    "Nộp/cvat_export/round1/188_c06_thuong_v0.xml": "e224ec9cf3fd1132725740e6c945821ebe8ee146d70be574251a52740f99f4c1",
+    "Nộp/cvat_export/round1/188_c07_thuong_v0.xml": "743766e809eabaea41524011376b34fe3b513b4e2ba2ccb3ad1bf7315f5e5e8a",
+    "Nộp/cvat_export/round1/188_c08_mai_v0.xml": "6352675eb7d4de18874377e60b459d2d8307ff2aed168a6e3c8258ffd8e5eee8",
+    "Nộp/cvat_export/round1/188_c08_manh_v0.xml": "47f2614440eaddecdeee1fbbc3a5c53b0b3af2e9437f25dd092dcc123df193ea",
+    "Nộp/cvat_export/round1/188_c08_thuong_v0.xml": "fdc707718e4cdaab08ac2a368fcf130022cef399a9ffb7f21adbb26f2a873d77",
+    "Nộp/cvat_export/round1/188_c09_manh_v0.xml": "173e2312f45b5cd35a3e900f427610e958bea28c5058c5ad6ac65af09f6f7934",
+    "Nộp/cvat_export/round1/188_c10_mai_v0.xml": "1663f279811017906c25fc76f898af691385ae6a4e31fdf800ba2f3b75511aea",
+    "Nộp/cvat_export/round1/188_c10_manh_v0.xml": "7604ac63568de93b211a78b13d766d971c3e6b254a77cb86e94fb8a72a639902",
+    "Nộp/cvat_export/round1/188_c10_thuong_v0.xml": "2109ccb47d1fd1e99b3a8b909d330af5a2a3fd3ffbd5a56a845453128bbd15d6"
+  },
+  "round1_sha256_after": {
+    "Nộp/cvat_export/round1/188_c01_mai_v0.xml": "5188220a195b33be1808f82abba471d8a2ebae9a369b4aa72ae8b4a3e38315ca",
+    "Nộp/cvat_export/round1/188_c02_manh_v0.xml": "b5aaa1ced0b06945610468a9852f47c4ac73251995d154bad2ac882b40b1f25c",
+    "Nộp/cvat_export/round1/188_c03_mai_v0.xml": "5e2311e09730dd190675ade7fd8217da5e0dd3626899d26986ed364d87751632",
+    "Nộp/cvat_export/round1/188_c04_manh_v0.xml": "8941d7ddf5614a1abb4ff1d73764647efa9e1e46ad64f4ae98659a6a5e3aaa83",
+    "Nộp/cvat_export/round1/188_c05_thuong_v0.xml": "574c91176c0b5d6fa6f32f4528a1e61e24eab6c559779853a7f09cdb8f703a6b",
+    "Nộp/cvat_export/round1/188_c06_thuong_v0.xml": "e224ec9cf3fd1132725740e6c945821ebe8ee146d70be574251a52740f99f4c1",
+    "Nộp/cvat_export/round1/188_c07_thuong_v0.xml": "743766e809eabaea41524011376b34fe3b513b4e2ba2ccb3ad1bf7315f5e5e8a",
+    "Nộp/cvat_export/round1/188_c08_mai_v0.xml": "6352675eb7d4de18874377e60b459d2d8307ff2aed168a6e3c8258ffd8e5eee8",
+    "Nộp/cvat_export/round1/188_c08_manh_v0.xml": "47f2614440eaddecdeee1fbbc3a5c53b0b3af2e9437f25dd092dcc123df193ea",
+    "Nộp/cvat_export/round1/188_c08_thuong_v0.xml": "fdc707718e4cdaab08ac2a368fcf130022cef399a9ffb7f21adbb26f2a873d77",
+    "Nộp/cvat_export/round1/188_c09_manh_v0.xml": "173e2312f45b5cd35a3e900f427610e958bea28c5058c5ad6ac65af09f6f7934",
+    "Nộp/cvat_export/round1/188_c10_mai_v0.xml": "1663f279811017906c25fc76f898af691385ae6a4e31fdf800ba2f3b75511aea",
+    "Nộp/cvat_export/round1/188_c10_manh_v0.xml": "7604ac63568de93b211a78b13d766d971c3e6b254a77cb86e94fb8a72a639902",
+    "Nộp/cvat_export/round1/188_c10_thuong_v0.xml": "2109ccb47d1fd1e99b3a8b909d330af5a2a3fd3ffbd5a56a845453128bbd15d6"
+  },
+  "evaluator_sha256": "6213f91d6ab222d31e986318a2a8e594ed4a4185fedd34ea0fd6003218b63a4d",
+  "focus_items": 10,
+  "round2_sha256": {
+    "Nộp/cvat_export/round2/188_c08_mai_v1.xml": "5e11c86a6b8bab315f1f805112d9cc8714d5b88f0ed5a5f2c599514057e8a221",
+    "Nộp/cvat_export/round2/188_c08_manh_v1.xml": "f3374ea4e9c2c853eca05ebf95b04ea34fe5abcdeb84fda205a0b58e5f41c283",
+    "Nộp/cvat_export/round2/188_c08_thuong_v1.xml": "d69db2c96a6539683b0261af25de72093bb81e18f6924f163c8c5d1124eaa9bd",
+    "Nộp/cvat_export/round2/188_c10_mai_v1.xml": "e08ebab14112a920d4238bf46e7232e3363dd42f37c0dbe1f70015cb0c33a802",
+    "Nộp/cvat_export/round2/188_c10_manh_v1.xml": "c1beea39d5a96f00ff1b3277905a5d230b9a0235eeb0a6de06b0ffaf59e336d6",
+    "Nộp/cvat_export/round2/188_c10_thuong_v1.xml": "f4f3fd62a075aa895cd6875d9e3d64e37cc63f4285af7ec3964d53d740fa2bb3"
+  },
+  "input_after_optimization_sha256": {
+    "results/round2/guideline_baseline/188_c08_mai_v1.xml": "cee05981893dbf9dd5c98784211ef2a26b4ede6b70d682b8b0acc281b8dede7a",
+    "results/round2/guideline_baseline/188_c08_manh_v1.xml": "f3374ea4e9c2c853eca05ebf95b04ea34fe5abcdeb84fda205a0b58e5f41c283",
+    "results/round2/guideline_baseline/188_c08_thuong_v1.xml": "d69db2c96a6539683b0261af25de72093bb81e18f6924f163c8c5d1124eaa9bd",
+    "results/round2/guideline_baseline/188_c10_mai_v1.xml": "47299b9586dbd30ebfae5287d414a0f809c1ee4bf9d704e135a92c102de09406",
+    "results/round2/guideline_baseline/188_c10_manh_v1.xml": "5cf22f965de5115c457ee58eaaccb5c3dd5655c4647b452e2aef9921d3132b6e",
+    "results/round2/guideline_baseline/188_c10_thuong_v1.xml": "f4f3fd62a075aa895cd6875d9e3d64e37cc63f4285af7ec3964d53d740fa2bb3"
+  },
+  "gold_sha256": {
+    "Nộp/cvat_export/team_gold/188_c08_team_gold_candidate.xml": "ac6d03cd72245e3c8280a8fb66f290b8288f6d6da73d985fe39f2e0025dd7106",
+    "Nộp/cvat_export/team_gold/188_c10_team_gold_candidate.xml": "e1899d50a1abd9ade9840b04d0a5e3712089b3993802c159d99a449bfacb43ed"
+  }
+}

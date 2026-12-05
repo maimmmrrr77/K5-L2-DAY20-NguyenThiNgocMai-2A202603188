@@ -1,0 +1,172 @@
+{
+  "round1_sha256_before": {
+    "cvat_export/round1/188_c01_mai_v0.xml": "5188220a195b33be1808f82abba471d8a2ebae9a369b4aa72ae8b4a3e38315ca",
+    "cvat_export/round1/188_c02_manh_v0.xml": "b5aaa1ced0b06945610468a9852f47c4ac73251995d154bad2ac882b40b1f25c",
+    "cvat_export/round1/188_c03_mai_v0.xml": "5e2311e09730dd190675ade7fd8217da5e0dd3626899d26986ed364d87751632",
+    "cvat_export/round1/188_c04_manh_v0.xml": "8941d7ddf5614a1abb4ff1d73764647efa9e1e46ad64f4ae98659a6a5e3aaa83",
+    "cvat_export/round1/188_c05_thuong_v0.xml": "574c91176c0b5d6fa6f32f4528a1e61e24eab6c559779853a7f09cdb8f703a6b",
+    "cvat_export/round1/188_c06_thuong_v0.xml": "e224ec9cf3fd1132725740e6c945821ebe8ee146d70be574251a52740f99f4c1",
+    "cvat_export/round1/188_c07_thuong_v0.xml": "743766e809eabaea41524011376b34fe3b513b4e2ba2ccb3ad1bf7315f5e5e8a",
+    "cvat_export/round1/188_c08_mai_v0.xml": "6352675eb7d4de18874377e60b459d2d8307ff2aed168a6e3c8258ffd8e5eee8",
+    "cvat_export/round1/188_c08_manh_v0.xml": "47f2614440eaddecdeee1fbbc3a5c53b0b3af2e9437f25dd092dcc123df193ea",
+    "cvat_export/round1/188_c08_thuong_v0.xml": "fdc707718e4cdaab08ac2a368fcf130022cef399a9ffb7f21adbb26f2a873d77",
+    "cvat_export/round1/188_c09_manh_v0.xml": "173e2312f45b5cd35a3e900f427610e958bea28c5058c5ad6ac65af09f6f7934",
+    "cvat_export/round1/188_c10_mai_v0.xml": "1663f279811017906c25fc76f898af691385ae6a4e31fdf800ba2f3b75511aea",
+    "cvat_export/round1/188_c10_manh_v0.xml": "7604ac63568de93b211a78b13d766d971c3e6b254a77cb86e94fb8a72a639902",
+    "cvat_export/round1/188_c10_thuong_v0.xml": "2109ccb47d1fd1e99b3a8b909d330af5a2a3fd3ffbd5a56a845453128bbd15d6"
+  },
+  "round1_sha256_after": {
+    "cvat_export/round1/188_c01_mai_v0.xml": "5188220a195b33be1808f82abba471d8a2ebae9a369b4aa72ae8b4a3e38315ca",
+    "cvat_export/round1/188_c02_manh_v0.xml": "b5aaa1ced0b06945610468a9852f47c4ac73251995d154bad2ac882b40b1f25c",
+    "cvat_export/round1/188_c03_mai_v0.xml": "5e2311e09730dd190675ade7fd8217da5e0dd3626899d26986ed364d87751632",
+    "cvat_export/round1/188_c04_manh_v0.xml": "8941d7ddf5614a1abb4ff1d73764647efa9e1e46ad64f4ae98659a6a5e3aaa83",
+    "cvat_export/round1/188_c05_thuong_v0.xml": "574c91176c0b5d6fa6f32f4528a1e61e24eab6c559779853a7f09cdb8f703a6b",
+    "cvat_export/round1/188_c06_thuong_v0.xml": "e224ec9cf3fd1132725740e6c945821ebe8ee146d70be574251a52740f99f4c1",
+    "cvat_export/round1/188_c07_thuong_v0.xml": "743766e809eabaea41524011376b34fe3b513b4e2ba2ccb3ad1bf7315f5e5e8a",
+    "cvat_export/round1/188_c08_mai_v0.xml": "6352675eb7d4de18874377e60b459d2d8307ff2aed168a6e3c8258ffd8e5eee8",
+    "cvat_export/round1/188_c08_manh_v0.xml": "47f2614440eaddecdeee1fbbc3a5c53b0b3af2e9437f25dd092dcc123df193ea",
+    "cvat_export/round1/188_c08_thuong_v0.xml": "fdc707718e4cdaab08ac2a368fcf130022cef399a9ffb7f21adbb26f2a873d77",
+    "cvat_export/round1/188_c09_manh_v0.xml": "173e2312f45b5cd35a3e900f427610e958bea28c5058c5ad6ac65af09f6f7934",
+    "cvat_export/round1/188_c10_mai_v0.xml": "1663f279811017906c25fc76f898af691385ae6a4e31fdf800ba2f3b75511aea",
+    "cvat_export/round1/188_c10_manh_v0.xml": "7604ac63568de93b211a78b13d766d971c3e6b254a77cb86e94fb8a72a639902",
+    "cvat_export/round1/188_c10_thuong_v0.xml": "2109ccb47d1fd1e99b3a8b909d330af5a2a3fd3ffbd5a56a845453128bbd15d6"
+  },
+  "originals_unchanged": true,
+  "evaluator_sha256": "6213f91d6ab222d31e986318a2a8e594ed4a4185fedd34ea0fd6003218b63a4d",
+  "evaluator_unchanged": true,
+  "config": {
+    "team": "188",
+    "clips": [
+      "c08",
+      "c10"
+    ],
+    "frames": 20,
+    "iou": 0.5,
+    "lane_buffer": 5,
+    "qc_seed": 42
+  },
+  "baseline_sha256": {
+    "results/iaa_v0/attribute_kappa.csv": "6251dba90ac7927ba4fe9b4756910353deb641719818ec7321272b897f4c5180",
+    "results/iaa_v0/class_summary.csv": "5887996b78c69e4c681c5dc2650635d967cd49b08eb513fdece33b327e14c15a",
+    "results/iaa_v0/disagreements.csv": "62d4dd6f545e33781e37c2a7a7cbbb1c1f51bdc9f5782e01a4d481d65832ef7e",
+    "results/iaa_v0/iaa_report.md": "660cbb37ae338df9434c284dfcaf3b13ce6d40801b41f641d24ace6a306f25f8",
+    "results/iaa_v0/manifest.json": "dc4f508c3b88206a63e53fd44d5f2c543c5d1ae5008db2a07d6b244de32c933f",
+    "results/iaa_v0/pairwise_metrics.csv": "7522b8d595c80149b920287ed4cbf288fec9ea11a4c95e6075ef7302eb7f7b8c"
+  },
+  "lineage": [
+    {
+      "source": "cvat_export/round1/188_c08_mai_v0.xml",
+      "source_sha256": "6352675eb7d4de18874377e60b459d2d8307ff2aed168a6e3c8258ffd8e5eee8",
+      "output": "cvat_export/round2/188_c08_mai_v1.xml",
+      "output_sha256": "d84d73c36c11d93f858ca99639a28cce734607547346d07ae591c1871abca2da",
+      "shape_edits": 3
+    },
+    {
+      "source": "cvat_export/round1/188_c08_manh_v0.xml",
+      "source_sha256": "47f2614440eaddecdeee1fbbc3a5c53b0b3af2e9437f25dd092dcc123df193ea",
+      "output": "cvat_export/round2/188_c08_manh_v1.xml",
+      "output_sha256": "0292a703f9461a3d8d060b47b1a85659ed0daf976c3b2f113b6b291d31324967",
+      "shape_edits": 0
+    },
+    {
+      "source": "cvat_export/round1/188_c08_thuong_v0.xml",
+      "source_sha256": "fdc707718e4cdaab08ac2a368fcf130022cef399a9ffb7f21adbb26f2a873d77",
+      "output": "cvat_export/round2/188_c08_thuong_v1.xml",
+      "output_sha256": "49e09cc70e47e6f4e95eb68c3913f3ad7f482266bb2b0abea8cc25d4bea8be80",
+      "shape_edits": 0
+    },
+    {
+      "source": "cvat_export/round1/188_c10_mai_v0.xml",
+      "source_sha256": "1663f279811017906c25fc76f898af691385ae6a4e31fdf800ba2f3b75511aea",
+      "output": "cvat_export/round2/188_c10_mai_v1.xml",
+      "output_sha256": "3214679fbf1aa5d16fa5103eac691bfca0ee88367e3bf2f3208b1125ce86a06a",
+      "shape_edits": 0
+    },
+    {
+      "source": "cvat_export/round1/188_c10_manh_v0.xml",
+      "source_sha256": "7604ac63568de93b211a78b13d766d971c3e6b254a77cb86e94fb8a72a639902",
+      "output": "cvat_export/round2/188_c10_manh_v1.xml",
+      "output_sha256": "a1a29e2c17d2fbf5eaec346de9b68513ca1cb67886d380069d364d9445594552",
+      "shape_edits": 19
+    },
+    {
+      "source": "cvat_export/round1/188_c10_thuong_v0.xml",
+      "source_sha256": "2109ccb47d1fd1e99b3a8b909d330af5a2a3fd3ffbd5a56a845453128bbd15d6",
+      "output": "cvat_export/round2/188_c10_thuong_v1.xml",
+      "output_sha256": "15067ae8b162e958ba262115f13572653aa2f276c894e5f96895a0681aeba060",
+      "shape_edits": 0
+    }
+  ],
+  "guideline_sha256": "3689702c9e993d5286eef6a23fe123ec839ed65751d2a2a1e33ac19eb0123a93",
+  "guideline_status_as_supplied": "DRAFT",
+  "review_decisions": null,
+  "review_decisions_sha256": null,
+  "baseline_reproduced": true,
+  "evaluator_commands": {
+    "v0": [
+      "iaa\\iaa_video.py",
+      "--input",
+      "cvat_export\\round1",
+      "--out",
+      "<temporary directory>",
+      "--team",
+      "188",
+      "--clips",
+      "c08",
+      "c10",
+      "--version",
+      "v0",
+      "--frames",
+      "20",
+      "--iou",
+      "0.5",
+      "--lane-buffer",
+      "5"
+    ],
+    "v1": [
+      "iaa\\iaa_video.py",
+      "--input",
+      "cvat_export\\round2",
+      "--out",
+      "results\\iaa_v1",
+      "--team",
+      "188",
+      "--clips",
+      "c08",
+      "c10",
+      "--version",
+      "v1",
+      "--frames",
+      "20",
+      "--iou",
+      "0.5",
+      "--lane-buffer",
+      "5"
+    ]
+  },
+  "pipeline_sha256": {
+    "tools/build_team_gold.py": "b0b49db09b6563c92e2fceedeee1018fe897c6c334fbc87792261ab9a67407e2",
+    "tools/qc_round2.py": "9d6aa459bbc590ded19e7435bf7f0a575d379f308c0332af75dfa382c103c08f",
+    "tools/round2_common.py": "b0878171b098eef62cc9cf90aa6487e7bd6e276cf352d1d7a9f75f8096d3c398",
+    "tools/round2_refine.py": "7d22288bf784e3886876318069b5568232813fc2a576876d9e780f00a0e3d2d6",
+    "tools/run_round2.py": "082cce775a900073ba7e690884d87f474f04e8a4f436ff093ef694c8bc66bc44"
+  },
+  "candidate_sha256": {
+    "cvat_export/team_gold/188_c08_team_gold_candidate.xml": "8ce012dcf6fac557107360e91dd42ed6f1b2852f41507ea414075a528ede150a",
+    "cvat_export/team_gold/188_c10_team_gold_candidate.xml": "58e129814bfc10759e454fc2a20ec0315c961ff1a428e5c1ed7e9bafa7b0211b"
+  },
+  "artifacts_sha256": {
+    "edge_cases.csv": "ac6cf6c8019fdc1859c79c3fb234eed7ee936e34b23f7a9efa3d6b132235324a",
+    "iaa_report.md": "2c82acce9ff6bd8afd2aae2d077a339fe60960307d6ec4f1877a24e3ef143895",
+    "qc2_sheet.csv": "a2105736950bb52be70b6eefef0841bf76a3b7f998c1553e0b22fd0fffbcd622",
+    "results/iaa_comparison.csv": "05e469ddc49b4d502918da8cc8ab64b8d0ac076b3d489ecc83edab42356d11fd",
+    "results/round2/change_log.csv": "830c328428b6407bc7b91b1086546cb79a4bc1ed1a6628811587db9db84128e9",
+    "results/round2/dataset_audit.json": "ae7dfa0b710f03f6f39639782d7dab21827c6ea6c2d102dc928b2dabc5424d87",
+    "results/round2/gold_comparison.csv": "156205b899fb6bd2a695e2b0d7ab53abd9505eb0a67f39e12aa821d09e83e73d",
+    "results/round2/gold_review_queue.csv": "dd9a134262409fb436f3a0a82ed12a8009587cf309a017e907cc2cd12216d81d",
+    "results/round2/qc_summary.json": "32a438e3cb0ad0ebefa3b9e03e7016582eb4879c0b71da5fccf4a37b0c4827e2",
+    "results/round2/review_queue.csv": "7f78f90e90d31bc0db1e1a507184191fd1dbf5e776230d05d76edf634cde92b1",
+    "results/round2/tracking_review.csv": "e6b966a9104e5be8a7827fc535e93013f92da8c0341fd4d2c8fb3558f4caddc9",
+    "results/round2/validation_report.json": "ecee9bd44559817b37a4c342b2cc0d184b53eb578ea9181ec1ebb51838af09d4"
+  }
+}

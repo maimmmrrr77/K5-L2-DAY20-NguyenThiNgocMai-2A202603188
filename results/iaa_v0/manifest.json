@@ -1,0 +1,71 @@
+{
+  "config": {
+    "input": "cvat_export\\round1",
+    "out": "results\\iaa_v0",
+    "version": "v0",
+    "team": "188",
+    "clips": [
+      "c08",
+      "c10"
+    ],
+    "frames": 20,
+    "iou": 0.5,
+    "lane_buffer": 5.0
+  },
+  "files": [
+    {
+      "clip": "c08",
+      "annotator": "mai",
+      "file": "cvat_export\\round1\\188_c08_mai_v0.xml",
+      "sha256": "6352675eb7d4de18874377e60b459d2d8307ff2aed168a6e3c8258ffd8e5eee8",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    },
+    {
+      "clip": "c08",
+      "annotator": "manh",
+      "file": "cvat_export\\round1\\188_c08_manh_v0.xml",
+      "sha256": "47f2614440eaddecdeee1fbbc3a5c53b0b3af2e9437f25dd092dcc123df193ea",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    },
+    {
+      "clip": "c08",
+      "annotator": "thuong",
+      "file": "cvat_export\\round1\\188_c08_thuong_v0.xml",
+      "sha256": "fdc707718e4cdaab08ac2a368fcf130022cef399a9ffb7f21adbb26f2a873d77",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    },
+    {
+      "clip": "c10",
+      "annotator": "mai",
+      "file": "cvat_export\\round1\\188_c10_mai_v0.xml",
+      "sha256": "1663f279811017906c25fc76f898af691385ae6a4e31fdf800ba2f3b75511aea",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    },
+    {
+      "clip": "c10",
+      "annotator": "manh",
+      "file": "cvat_export\\round1\\188_c10_manh_v0.xml",
+      "sha256": "7604ac63568de93b211a78b13d766d971c3e6b254a77cb86e94fb8a72a639902",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    },
+    {
+      "clip": "c10",
+      "annotator": "thuong",
+      "file": "cvat_export\\round1\\188_c10_thuong_v0.xml",
+      "sha256": "2109ccb47d1fd1e99b3a8b909d330af5a2a3fd3ffbd5a56a845453128bbd15d6",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    }
+  ]
+}

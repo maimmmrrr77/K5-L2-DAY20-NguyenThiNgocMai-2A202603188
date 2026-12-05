@@ -1,0 +1,1137 @@
+﻿clip,a,b,frame,label,event,id_a,id_b,detail
+c08,mai,manh,0,lane,unmatched_a,11,,
+c08,mai,manh,0,lane,unmatched_b,,0,
+c08,mai,manh,0,lane,unmatched_b,,1,
+c08,mai,manh,1,lane,unmatched_a,11,,
+c08,mai,manh,1,lane,unmatched_b,,0,
+c08,mai,manh,1,lane,unmatched_b,,1,
+c08,mai,manh,2,lane,unmatched_a,11,,
+c08,mai,manh,2,lane,unmatched_b,,0,
+c08,mai,manh,2,lane,unmatched_b,,1,
+c08,mai,manh,3,lane,unmatched_a,11,,
+c08,mai,manh,3,lane,unmatched_b,,0,
+c08,mai,manh,3,lane,unmatched_b,,1,
+c08,mai,manh,4,lane,unmatched_a,11,,
+c08,mai,manh,4,lane,unmatched_b,,0,
+c08,mai,manh,4,lane,unmatched_b,,1,
+c08,mai,manh,5,lane,unmatched_a,11,,
+c08,mai,manh,5,lane,unmatched_b,,0,
+c08,mai,manh,5,lane,unmatched_b,,1,
+c08,mai,manh,6,lane,unmatched_a,11,,
+c08,mai,manh,6,lane,unmatched_b,,0,
+c08,mai,manh,6,lane,unmatched_b,,1,
+c08,mai,manh,7,lane,unmatched_a,11,,
+c08,mai,manh,7,lane,unmatched_b,,0,
+c08,mai,manh,7,lane,unmatched_b,,1,
+c08,mai,manh,8,lane,unmatched_b,,1,
+c08,mai,manh,9,lane,unmatched_b,,1,
+c08,mai,manh,10,lane,unmatched_b,,1,
+c08,mai,manh,11,lane,unmatched_b,,1,
+c08,mai,manh,12,lane,unmatched_b,,1,
+c08,mai,manh,13,lane,unmatched_a,11,,
+c08,mai,manh,13,lane,unmatched_b,,0,
+c08,mai,manh,13,lane,unmatched_b,,1,
+c08,mai,manh,14,lane,unmatched_b,,1,
+c08,mai,manh,15,lane,unmatched_b,,1,
+c08,mai,manh,16,lane,unmatched_b,,1,
+c08,mai,manh,17,lane,unmatched_b,,1,
+c08,mai,manh,18,lane,unmatched_b,,1,
+c08,mai,manh,19,lane,unmatched_b,,1,
+c08,mai,manh,0,drivable,unmatched_a,8,,
+c08,mai,manh,0,drivable,unmatched_a,9,,
+c08,mai,manh,0,drivable,unmatched_a,10,,
+c08,mai,manh,0,drivable,unmatched_b,,2,
+c08,mai,manh,1,drivable,unmatched_a,8,,
+c08,mai,manh,1,drivable,unmatched_a,9,,
+c08,mai,manh,1,drivable,unmatched_a,10,,
+c08,mai,manh,1,drivable,unmatched_b,,2,
+c08,mai,manh,2,drivable,unmatched_a,8,,
+c08,mai,manh,2,drivable,unmatched_a,9,,
+c08,mai,manh,2,drivable,unmatched_a,10,,
+c08,mai,manh,2,drivable,unmatched_b,,2,
+c08,mai,manh,3,drivable,unmatched_a,8,,
+c08,mai,manh,3,drivable,unmatched_a,9,,
+c08,mai,manh,3,drivable,unmatched_a,10,,
+c08,mai,manh,3,drivable,unmatched_b,,2,
+c08,mai,manh,4,drivable,unmatched_a,8,,
+c08,mai,manh,4,drivable,unmatched_a,9,,
+c08,mai,manh,4,drivable,unmatched_a,10,,
+c08,mai,manh,4,drivable,unmatched_b,,2,
+c08,mai,manh,5,drivable,unmatched_a,8,,
+c08,mai,manh,5,drivable,unmatched_a,9,,
+c08,mai,manh,5,drivable,unmatched_a,10,,
+c08,mai,manh,5,drivable,unmatched_b,,2,
+c08,mai,manh,6,drivable,unmatched_a,8,,
+c08,mai,manh,6,drivable,unmatched_a,9,,
+c08,mai,manh,6,drivable,unmatched_a,10,,
+c08,mai,manh,6,drivable,unmatched_b,,2,
+c08,mai,manh,7,drivable,unmatched_a,8,,
+c08,mai,manh,7,drivable,unmatched_a,9,,
+c08,mai,manh,7,drivable,unmatched_a,10,,
+c08,mai,manh,7,drivable,unmatched_b,,2,
+c08,mai,manh,8,drivable,unmatched_a,8,,
+c08,mai,manh,8,drivable,unmatched_a,9,,
+c08,mai,manh,8,drivable,unmatched_a,10,,
+c08,mai,manh,8,drivable,unmatched_b,,2,
+c08,mai,manh,9,drivable,unmatched_a,8,,
+c08,mai,manh,9,drivable,unmatched_a,9,,
+c08,mai,manh,9,drivable,unmatched_a,10,,
+c08,mai,manh,9,drivable,unmatched_b,,2,
+c08,mai,manh,10,drivable,unmatched_a,8,,
+c08,mai,manh,10,drivable,unmatched_a,9,,
+c08,mai,manh,10,drivable,unmatched_a,10,,
+c08,mai,manh,10,drivable,unmatched_b,,2,
+c08,mai,manh,11,drivable,unmatched_a,8,,
+c08,mai,manh,11,drivable,unmatched_a,9,,
+c08,mai,manh,11,drivable,unmatched_a,10,,
+c08,mai,manh,11,drivable,unmatched_b,,2,
+c08,mai,manh,12,drivable,unmatched_a,8,,
+c08,mai,manh,12,drivable,unmatched_a,9,,
+c08,mai,manh,12,drivable,unmatched_a,10,,
+c08,mai,manh,12,drivable,unmatched_b,,2,
+c08,mai,manh,13,drivable,unmatched_a,8,,
+c08,mai,manh,13,drivable,unmatched_a,9,,
+c08,mai,manh,13,drivable,unmatched_a,10,,
+c08,mai,manh,13,drivable,unmatched_b,,2,
+c08,mai,manh,14,drivable,unmatched_a,8,,
+c08,mai,manh,14,drivable,unmatched_a,9,,
+c08,mai,manh,14,drivable,unmatched_a,10,,
+c08,mai,manh,14,drivable,unmatched_b,,2,
+c08,mai,manh,15,drivable,unmatched_a,8,,
+c08,mai,manh,15,drivable,unmatched_a,9,,
+c08,mai,manh,15,drivable,unmatched_a,10,,
+c08,mai,manh,15,drivable,unmatched_b,,2,
+c08,mai,manh,16,drivable,unmatched_a,8,,
+c08,mai,manh,16,drivable,unmatched_a,9,,
+c08,mai,manh,16,drivable,unmatched_a,10,,
+c08,mai,manh,16,drivable,unmatched_b,,2,
+c08,mai,manh,17,drivable,unmatched_a,8,,
+c08,mai,manh,17,drivable,unmatched_a,9,,
+c08,mai,manh,17,drivable,unmatched_a,10,,
+c08,mai,manh,17,drivable,unmatched_b,,2,
+c08,mai,manh,18,drivable,unmatched_a,8,,
+c08,mai,manh,18,drivable,unmatched_a,9,,
+c08,mai,manh,18,drivable,unmatched_a,10,,
+c08,mai,manh,18,drivable,unmatched_b,,2,
+c08,mai,manh,19,drivable,unmatched_a,8,,
+c08,mai,manh,19,drivable,unmatched_a,9,,
+c08,mai,manh,19,drivable,unmatched_a,10,,
+c08,mai,manh,19,drivable,unmatched_b,,2,
+c08,mai,manh,0,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,0,traffic_sign,attribute_disagreement,1,3,group: other vs information
+c08,mai,manh,0,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,0,traffic_sign,unmatched_b,,4,
+c08,mai,manh,0,traffic_sign,unmatched_b,,7,
+c08,mai,manh,1,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,1,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,1,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,1,traffic_sign,unmatched_b,,7,
+c08,mai,manh,2,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,2,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,2,traffic_sign,unmatched_b,,5,
+c08,mai,manh,2,traffic_sign,unmatched_b,,7,
+c08,mai,manh,3,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,3,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,3,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,3,traffic_sign,unmatched_b,,7,
+c08,mai,manh,4,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,4,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,4,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,4,traffic_sign,unmatched_b,,7,
+c08,mai,manh,5,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,5,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,5,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,5,traffic_sign,unmatched_b,,7,
+c08,mai,manh,6,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,6,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,6,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,6,traffic_sign,unmatched_b,,7,
+c08,mai,manh,6,traffic_sign,unmatched_b,,8,
+c08,mai,manh,7,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,7,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,7,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,7,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,7,traffic_sign,unmatched_b,,7,
+c08,mai,manh,8,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,8,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,8,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,8,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,8,traffic_sign,unmatched_b,,7,
+c08,mai,manh,9,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,9,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,9,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,9,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,9,traffic_sign,unmatched_b,,7,
+c08,mai,manh,10,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,10,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,10,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,10,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,10,traffic_sign,unmatched_b,,7,
+c08,mai,manh,11,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,11,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,11,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,11,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,11,traffic_sign,unmatched_b,,7,
+c08,mai,manh,12,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,12,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,12,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,12,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,12,traffic_sign,unmatched_b,,7,
+c08,mai,manh,13,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,13,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,13,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,13,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,13,traffic_sign,unmatched_b,,7,
+c08,mai,manh,14,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,14,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,14,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,14,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,14,traffic_sign,unmatched_a,5,,
+c08,mai,manh,14,traffic_sign,unmatched_b,,7,
+c08,mai,manh,15,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,15,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,15,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,15,traffic_sign,unmatched_a,6,,
+c08,mai,manh,15,traffic_sign,unmatched_b,,5,
+c08,mai,manh,15,traffic_sign,unmatched_b,,7,
+c08,mai,manh,16,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,16,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,16,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,16,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,16,traffic_sign,unmatched_a,6,,
+c08,mai,manh,16,traffic_sign,unmatched_b,,7,
+c08,mai,manh,16,traffic_sign,unmatched_b,,9,
+c08,mai,manh,17,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,17,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,17,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,17,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,17,traffic_sign,unmatched_b,,7,
+c08,mai,manh,17,traffic_sign,unmatched_b,,9,
+c08,mai,manh,18,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,18,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,18,traffic_sign,attribute_disagreement,3,4,group: other vs information
+c08,mai,manh,18,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,18,traffic_sign,unmatched_a,7,,
+c08,mai,manh,18,traffic_sign,unmatched_b,,7,
+c08,mai,manh,18,traffic_sign,unmatched_b,,9,
+c08,mai,manh,19,traffic_sign,attribute_disagreement,0,5,group: other vs information
+c08,mai,manh,19,traffic_sign,attribute_disagreement,2,6,group: other vs information
+c08,mai,manh,19,traffic_sign,attribute_disagreement,4,8,group: other vs information
+c08,mai,manh,19,traffic_sign,unmatched_a,3,,
+c08,mai,manh,19,traffic_sign,unmatched_b,,4,
+c08,mai,manh,19,traffic_sign,unmatched_b,,7,
+c08,mai,manh,19,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,0,lane,lane_deviation,11,1,12.032 px
+c08,mai,thuong,2,lane,unmatched_a,11,,
+c08,mai,thuong,2,lane,unmatched_b,,1,
+c08,mai,thuong,3,lane,unmatched_a,11,,
+c08,mai,thuong,3,lane,unmatched_b,,1,
+c08,mai,thuong,4,lane,unmatched_a,11,,
+c08,mai,thuong,4,lane,unmatched_b,,1,
+c08,mai,thuong,5,lane,unmatched_a,11,,
+c08,mai,thuong,5,lane,unmatched_b,,1,
+c08,mai,thuong,5,lane,unmatched_b,,2,
+c08,mai,thuong,6,lane,unmatched_a,11,,
+c08,mai,thuong,6,lane,unmatched_b,,1,
+c08,mai,thuong,6,lane,unmatched_b,,2,
+c08,mai,thuong,7,lane,unmatched_a,11,,
+c08,mai,thuong,7,lane,unmatched_b,,1,
+c08,mai,thuong,7,lane,unmatched_b,,2,
+c08,mai,thuong,8,lane,unmatched_a,11,,
+c08,mai,thuong,8,lane,unmatched_b,,1,
+c08,mai,thuong,8,lane,unmatched_b,,2,
+c08,mai,thuong,9,lane,unmatched_a,11,,
+c08,mai,thuong,9,lane,unmatched_b,,1,
+c08,mai,thuong,9,lane,unmatched_b,,2,
+c08,mai,thuong,10,lane,unmatched_a,11,,
+c08,mai,thuong,10,lane,unmatched_b,,1,
+c08,mai,thuong,10,lane,unmatched_b,,2,
+c08,mai,thuong,11,lane,unmatched_a,11,,
+c08,mai,thuong,11,lane,unmatched_b,,1,
+c08,mai,thuong,11,lane,unmatched_b,,2,
+c08,mai,thuong,12,lane,unmatched_a,11,,
+c08,mai,thuong,12,lane,unmatched_b,,1,
+c08,mai,thuong,12,lane,unmatched_b,,2,
+c08,mai,thuong,13,lane,unmatched_a,11,,
+c08,mai,thuong,13,lane,unmatched_b,,1,
+c08,mai,thuong,13,lane,unmatched_b,,2,
+c08,mai,thuong,14,lane,unmatched_a,11,,
+c08,mai,thuong,14,lane,unmatched_b,,1,
+c08,mai,thuong,14,lane,unmatched_b,,2,
+c08,mai,thuong,15,lane,unmatched_a,11,,
+c08,mai,thuong,15,lane,unmatched_b,,1,
+c08,mai,thuong,15,lane,unmatched_b,,2,
+c08,mai,thuong,16,lane,unmatched_a,11,,
+c08,mai,thuong,16,lane,unmatched_b,,1,
+c08,mai,thuong,16,lane,unmatched_b,,2,
+c08,mai,thuong,17,lane,lane_deviation,11,1,5.649 px
+c08,mai,thuong,17,lane,unmatched_b,,2,
+c08,mai,thuong,18,lane,unmatched_b,,2,
+c08,mai,thuong,19,lane,unmatched_b,,2,
+c08,mai,thuong,0,drivable,unmatched_a,10,,
+c08,mai,thuong,0,drivable,unmatched_b,,4,
+c08,mai,thuong,1,drivable,unmatched_a,10,,
+c08,mai,thuong,1,drivable,unmatched_b,,4,
+c08,mai,thuong,2,drivable,unmatched_a,10,,
+c08,mai,thuong,2,drivable,unmatched_b,,4,
+c08,mai,thuong,4,drivable,unmatched_a,10,,
+c08,mai,thuong,4,drivable,unmatched_b,,4,
+c08,mai,thuong,5,drivable,unmatched_a,10,,
+c08,mai,thuong,5,drivable,unmatched_b,,4,
+c08,mai,thuong,6,drivable,unmatched_a,10,,
+c08,mai,thuong,6,drivable,unmatched_b,,4,
+c08,mai,thuong,7,drivable,unmatched_a,10,,
+c08,mai,thuong,7,drivable,unmatched_b,,4,
+c08,mai,thuong,8,drivable,unmatched_a,10,,
+c08,mai,thuong,8,drivable,unmatched_b,,4,
+c08,mai,thuong,9,drivable,unmatched_a,10,,
+c08,mai,thuong,9,drivable,unmatched_b,,4,
+c08,mai,thuong,10,drivable,unmatched_a,10,,
+c08,mai,thuong,10,drivable,unmatched_b,,4,
+c08,mai,thuong,11,drivable,unmatched_a,10,,
+c08,mai,thuong,11,drivable,unmatched_b,,4,
+c08,mai,thuong,12,drivable,unmatched_a,10,,
+c08,mai,thuong,12,drivable,unmatched_b,,4,
+c08,mai,thuong,13,drivable,unmatched_a,10,,
+c08,mai,thuong,13,drivable,unmatched_b,,4,
+c08,mai,thuong,14,drivable,unmatched_a,10,,
+c08,mai,thuong,14,drivable,unmatched_b,,4,
+c08,mai,thuong,15,drivable,unmatched_a,10,,
+c08,mai,thuong,15,drivable,unmatched_b,,4,
+c08,mai,thuong,16,drivable,unmatched_a,10,,
+c08,mai,thuong,16,drivable,unmatched_b,,4,
+c08,mai,thuong,17,drivable,unmatched_a,10,,
+c08,mai,thuong,17,drivable,unmatched_b,,4,
+c08,mai,thuong,18,drivable,unmatched_a,10,,
+c08,mai,thuong,18,drivable,unmatched_b,,4,
+c08,mai,thuong,19,drivable,unmatched_a,10,,
+c08,mai,thuong,19,drivable,unmatched_b,,4,
+c08,mai,thuong,0,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,0,traffic_sign,attribute_disagreement,1,6,group: other vs information
+c08,mai,thuong,0,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,0,traffic_sign,unmatched_b,,5,
+c08,mai,thuong,0,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,1,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,1,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,1,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,1,traffic_sign,unmatched_b,,6,
+c08,mai,thuong,1,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,2,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,2,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,2,traffic_sign,unmatched_b,,7,
+c08,mai,thuong,2,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,2,traffic_sign,unmatched_b,,10,
+c08,mai,thuong,3,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,3,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,3,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,3,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,3,traffic_sign,unmatched_b,,10,
+c08,mai,thuong,4,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,4,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,4,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,4,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,4,traffic_sign,unmatched_b,,10,
+c08,mai,thuong,5,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,5,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,5,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,5,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,5,traffic_sign,unmatched_b,,10,
+c08,mai,thuong,6,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,6,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,6,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,6,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,6,traffic_sign,unmatched_b,,10,
+c08,mai,thuong,7,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,7,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,7,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,7,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,7,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,8,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,8,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,8,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,8,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,8,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,9,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,9,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,9,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,9,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,9,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,10,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,10,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,10,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,10,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,10,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,11,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,11,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,11,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,11,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,11,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,12,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,12,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,12,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,12,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,12,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,13,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,13,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,13,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,13,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,13,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,13,traffic_sign,unmatched_b,,11,
+c08,mai,thuong,14,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,14,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,14,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,14,traffic_sign,id_switch_candidate_a,5,8,previous A ID 2
+c08,mai,thuong,14,traffic_sign,attribute_disagreement,5,8,group: other vs information
+c08,mai,thuong,14,traffic_sign,unmatched_a,2,,
+c08,mai,thuong,14,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,14,traffic_sign,unmatched_b,,11,
+c08,mai,thuong,15,traffic_sign,id_switch_candidate_a,2,8,previous A ID 5
+c08,mai,thuong,15,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,15,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,15,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,15,traffic_sign,unmatched_a,6,,
+c08,mai,thuong,15,traffic_sign,unmatched_b,,7,
+c08,mai,thuong,15,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,15,traffic_sign,unmatched_b,,11,
+c08,mai,thuong,16,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,16,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,16,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,16,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,16,traffic_sign,unmatched_a,6,,
+c08,mai,thuong,16,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,16,traffic_sign,unmatched_b,,11,
+c08,mai,thuong,17,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,17,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,17,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,17,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,17,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,17,traffic_sign,unmatched_b,,11,
+c08,mai,thuong,18,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,18,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory
+c08,mai,thuong,18,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,18,traffic_sign,id_switch_candidate_a,7,7,previous A ID 0
+c08,mai,thuong,18,traffic_sign,attribute_disagreement,7,7,group: other vs information
+c08,mai,thuong,18,traffic_sign,unmatched_a,0,,
+c08,mai,thuong,18,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,18,traffic_sign,unmatched_b,,11,
+c08,mai,thuong,19,traffic_sign,id_switch_candidate_a,0,7,previous A ID 7
+c08,mai,thuong,19,traffic_sign,attribute_disagreement,0,7,group: other vs information
+c08,mai,thuong,19,traffic_sign,attribute_disagreement,2,8,group: other vs information
+c08,mai,thuong,19,traffic_sign,attribute_disagreement,4,10,group: other vs information
+c08,mai,thuong,19,traffic_sign,unmatched_a,3,,
+c08,mai,thuong,19,traffic_sign,unmatched_b,,5,
+c08,mai,thuong,19,traffic_sign,unmatched_b,,9,
+c08,mai,thuong,19,traffic_sign,unmatched_b,,11,
+c08,manh,thuong,0,lane,unmatched_a,0,,
+c08,manh,thuong,0,lane,unmatched_a,1,,
+c08,manh,thuong,0,lane,unmatched_b,,1,
+c08,manh,thuong,1,lane,unmatched_a,1,,
+c08,manh,thuong,2,lane,unmatched_a,1,,
+c08,manh,thuong,3,lane,unmatched_a,1,,
+c08,manh,thuong,4,lane,unmatched_a,0,,
+c08,manh,thuong,4,lane,unmatched_a,1,,
+c08,manh,thuong,4,lane,unmatched_b,,1,
+c08,manh,thuong,5,lane,unmatched_a,0,,
+c08,manh,thuong,5,lane,unmatched_a,1,,
+c08,manh,thuong,5,lane,unmatched_b,,1,
+c08,manh,thuong,5,lane,unmatched_b,,2,
+c08,manh,thuong,6,lane,unmatched_a,0,,
+c08,manh,thuong,6,lane,unmatched_a,1,,
+c08,manh,thuong,6,lane,unmatched_b,,1,
+c08,manh,thuong,6,lane,unmatched_b,,2,
+c08,manh,thuong,7,lane,unmatched_a,0,,
+c08,manh,thuong,7,lane,unmatched_a,1,,
+c08,manh,thuong,7,lane,unmatched_b,,1,
+c08,manh,thuong,7,lane,unmatched_b,,2,
+c08,manh,thuong,8,lane,unmatched_a,0,,
+c08,manh,thuong,8,lane,unmatched_a,1,,
+c08,manh,thuong,8,lane,unmatched_b,,1,
+c08,manh,thuong,8,lane,unmatched_b,,2,
+c08,manh,thuong,9,lane,unmatched_a,0,,
+c08,manh,thuong,9,lane,unmatched_a,1,,
+c08,manh,thuong,9,lane,unmatched_b,,1,
+c08,manh,thuong,9,lane,unmatched_b,,2,
+c08,manh,thuong,10,lane,unmatched_a,0,,
+c08,manh,thuong,10,lane,unmatched_a,1,,
+c08,manh,thuong,10,lane,unmatched_b,,1,
+c08,manh,thuong,10,lane,unmatched_b,,2,
+c08,manh,thuong,11,lane,unmatched_a,0,,
+c08,manh,thuong,11,lane,unmatched_a,1,,
+c08,manh,thuong,11,lane,unmatched_b,,1,
+c08,manh,thuong,11,lane,unmatched_b,,2,
+c08,manh,thuong,12,lane,unmatched_a,0,,
+c08,manh,thuong,12,lane,unmatched_a,1,,
+c08,manh,thuong,12,lane,unmatched_b,,1,
+c08,manh,thuong,12,lane,unmatched_b,,2,
+c08,manh,thuong,13,lane,unmatched_a,0,,
+c08,manh,thuong,13,lane,unmatched_a,1,,
+c08,manh,thuong,13,lane,unmatched_b,,1,
+c08,manh,thuong,13,lane,unmatched_b,,2,
+c08,manh,thuong,14,lane,unmatched_a,0,,
+c08,manh,thuong,14,lane,unmatched_a,1,,
+c08,manh,thuong,14,lane,unmatched_b,,1,
+c08,manh,thuong,14,lane,unmatched_b,,2,
+c08,manh,thuong,15,lane,unmatched_a,0,,
+c08,manh,thuong,15,lane,unmatched_a,1,,
+c08,manh,thuong,15,lane,unmatched_b,,1,
+c08,manh,thuong,15,lane,unmatched_b,,2,
+c08,manh,thuong,16,lane,lane_deviation,0,1,10.545 px
+c08,manh,thuong,16,lane,unmatched_a,1,,
+c08,manh,thuong,16,lane,unmatched_b,,2,
+c08,manh,thuong,17,lane,unmatched_a,1,,
+c08,manh,thuong,17,lane,unmatched_b,,2,
+c08,manh,thuong,18,lane,unmatched_a,1,,
+c08,manh,thuong,18,lane,unmatched_b,,2,
+c08,manh,thuong,19,lane,unmatched_a,1,,
+c08,manh,thuong,19,lane,unmatched_b,,2,
+c08,manh,thuong,0,drivable,unmatched_b,,3,
+c08,manh,thuong,0,drivable,unmatched_b,,4,
+c08,manh,thuong,1,drivable,unmatched_b,,3,
+c08,manh,thuong,1,drivable,unmatched_b,,4,
+c08,manh,thuong,2,drivable,unmatched_b,,3,
+c08,manh,thuong,2,drivable,unmatched_b,,4,
+c08,manh,thuong,3,drivable,unmatched_b,,3,
+c08,manh,thuong,3,drivable,unmatched_b,,4,
+c08,manh,thuong,4,drivable,unmatched_b,,3,
+c08,manh,thuong,4,drivable,unmatched_b,,4,
+c08,manh,thuong,5,drivable,unmatched_b,,3,
+c08,manh,thuong,5,drivable,unmatched_b,,4,
+c08,manh,thuong,6,drivable,unmatched_b,,3,
+c08,manh,thuong,6,drivable,unmatched_b,,4,
+c08,manh,thuong,7,drivable,unmatched_b,,3,
+c08,manh,thuong,7,drivable,unmatched_b,,4,
+c08,manh,thuong,8,drivable,unmatched_b,,3,
+c08,manh,thuong,8,drivable,unmatched_b,,4,
+c08,manh,thuong,9,drivable,unmatched_b,,3,
+c08,manh,thuong,9,drivable,unmatched_b,,4,
+c08,manh,thuong,10,drivable,unmatched_b,,3,
+c08,manh,thuong,10,drivable,unmatched_b,,4,
+c08,manh,thuong,11,drivable,unmatched_b,,3,
+c08,manh,thuong,11,drivable,unmatched_b,,4,
+c08,manh,thuong,12,drivable,unmatched_b,,3,
+c08,manh,thuong,12,drivable,unmatched_b,,4,
+c08,manh,thuong,13,drivable,unmatched_b,,3,
+c08,manh,thuong,13,drivable,unmatched_b,,4,
+c08,manh,thuong,14,drivable,unmatched_b,,3,
+c08,manh,thuong,14,drivable,unmatched_b,,4,
+c08,manh,thuong,15,drivable,unmatched_b,,3,
+c08,manh,thuong,15,drivable,unmatched_b,,4,
+c08,manh,thuong,16,drivable,unmatched_b,,3,
+c08,manh,thuong,16,drivable,unmatched_b,,4,
+c08,manh,thuong,17,drivable,unmatched_b,,3,
+c08,manh,thuong,17,drivable,unmatched_b,,4,
+c08,manh,thuong,18,drivable,unmatched_b,,3,
+c08,manh,thuong,18,drivable,unmatched_b,,4,
+c08,manh,thuong,19,drivable,unmatched_b,,3,
+c08,manh,thuong,19,drivable,unmatched_b,,4,
+c08,manh,thuong,0,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,0,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory
+c08,manh,thuong,1,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,1,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory
+c08,manh,thuong,1,traffic_sign,unmatched_b,,6,
+c08,manh,thuong,2,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,2,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory
+c08,manh,thuong,2,traffic_sign,unmatched_b,,10,
+c08,manh,thuong,3,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,3,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory
+c08,manh,thuong,3,traffic_sign,unmatched_b,,10,
+c08,manh,thuong,4,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,4,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory
+c08,manh,thuong,4,traffic_sign,unmatched_b,,10,
+c08,manh,thuong,5,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,5,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory
+c08,manh,thuong,5,traffic_sign,unmatched_b,,10,
+c08,manh,thuong,6,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,6,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory
+c08,manh,thuong,7,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,7,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory
+c08,manh,thuong,8,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,8,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,8,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,9,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,9,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,9,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,10,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,10,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,10,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,11,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,11,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,11,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,12,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,12,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,12,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,13,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,13,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,13,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,13,traffic_sign,unmatched_b,,11,
+c08,manh,thuong,14,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,14,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,14,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,14,traffic_sign,unmatched_b,,11,
+c08,manh,thuong,15,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,15,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,15,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,15,traffic_sign,unmatched_b,,11,
+c08,manh,thuong,16,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,16,traffic_sign,attribute_disagreement,9,11,group: information vs prohibitory
+c08,manh,thuong,16,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,16,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,17,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,17,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,17,traffic_sign,unmatched_a,9,,
+c08,manh,thuong,17,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,17,traffic_sign,unmatched_b,,11,
+c08,manh,thuong,18,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,18,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,18,traffic_sign,unmatched_a,9,,
+c08,manh,thuong,18,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,18,traffic_sign,unmatched_b,,11,
+c08,manh,thuong,19,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory
+c08,manh,thuong,19,traffic_sign,unmatched_a,7,,
+c08,manh,thuong,19,traffic_sign,unmatched_a,9,,
+c08,manh,thuong,19,traffic_sign,unmatched_b,,9,
+c08,manh,thuong,19,traffic_sign,unmatched_b,,11,
+c10,mai,,1,traffic_light,flicker_candidate,0,,color: green -> unknown; verify actual scene
+c10,mai,manh,2,lane,unmatched_b,,9,
+c10,mai,manh,3,lane,id_switch_candidate_b,10,10,previous B ID 8
+c10,mai,manh,3,lane,unmatched_b,,8,
+c10,mai,manh,4,lane,unmatched_b,,8,
+c10,mai,manh,5,lane,unmatched_b,,8,
+c10,mai,manh,6,lane,unmatched_b,,8,
+c10,mai,manh,16,lane,lane_deviation,9,7,5.673 px
+c10,mai,manh,17,lane,lane_deviation,9,7,8.332 px
+c10,mai,manh,18,lane,lane_deviation,9,7,10.169 px
+c10,mai,manh,19,lane,lane_deviation,9,7,13.160 px
+c10,mai,manh,19,lane,lane_deviation,10,10,7.066 px
+c10,mai,manh,1,drivable,unmatched_a,1,,
+c10,mai,manh,13,drivable,unmatched_a,3,,
+c10,mai,manh,0,traffic_light,unmatched_a,7,,
+c10,mai,manh,0,traffic_light,unmatched_a,8,,
+c10,mai,manh,0,traffic_light,unmatched_b,,12,
+c10,mai,manh,1,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,1,traffic_light,unmatched_a,7,,
+c10,mai,manh,1,traffic_light,unmatched_a,8,,
+c10,mai,manh,1,traffic_light,unmatched_b,,12,
+c10,mai,manh,2,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,2,traffic_light,unmatched_a,7,,
+c10,mai,manh,2,traffic_light,unmatched_a,8,,
+c10,mai,manh,2,traffic_light,unmatched_b,,12,
+c10,mai,manh,3,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,3,traffic_light,unmatched_a,7,,
+c10,mai,manh,3,traffic_light,unmatched_a,8,,
+c10,mai,manh,3,traffic_light,unmatched_b,,12,
+c10,mai,manh,4,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,4,traffic_light,unmatched_a,7,,
+c10,mai,manh,4,traffic_light,unmatched_a,8,,
+c10,mai,manh,4,traffic_light,unmatched_b,,12,
+c10,mai,manh,5,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,5,traffic_light,unmatched_a,7,,
+c10,mai,manh,5,traffic_light,unmatched_a,8,,
+c10,mai,manh,5,traffic_light,unmatched_b,,12,
+c10,mai,manh,6,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,6,traffic_light,unmatched_a,7,,
+c10,mai,manh,6,traffic_light,unmatched_a,8,,
+c10,mai,manh,6,traffic_light,unmatched_b,,12,
+c10,mai,manh,7,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,7,traffic_light,unmatched_a,7,,
+c10,mai,manh,7,traffic_light,unmatched_a,8,,
+c10,mai,manh,7,traffic_light,unmatched_b,,12,
+c10,mai,manh,8,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,8,traffic_light,unmatched_a,7,,
+c10,mai,manh,8,traffic_light,unmatched_a,8,,
+c10,mai,manh,8,traffic_light,unmatched_b,,12,
+c10,mai,manh,9,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,9,traffic_light,unmatched_a,7,,
+c10,mai,manh,9,traffic_light,unmatched_a,8,,
+c10,mai,manh,9,traffic_light,unmatched_b,,12,
+c10,mai,manh,10,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,10,traffic_light,unmatched_a,7,,
+c10,mai,manh,10,traffic_light,unmatched_a,8,,
+c10,mai,manh,10,traffic_light,unmatched_b,,12,
+c10,mai,manh,11,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,11,traffic_light,unmatched_a,7,,
+c10,mai,manh,11,traffic_light,unmatched_a,8,,
+c10,mai,manh,11,traffic_light,unmatched_b,,12,
+c10,mai,manh,12,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,12,traffic_light,unmatched_a,7,,
+c10,mai,manh,12,traffic_light,unmatched_a,8,,
+c10,mai,manh,12,traffic_light,unmatched_b,,12,
+c10,mai,manh,13,traffic_light,unmatched_a,0,,
+c10,mai,manh,13,traffic_light,unmatched_a,7,,
+c10,mai,manh,13,traffic_light,unmatched_a,8,,
+c10,mai,manh,13,traffic_light,unmatched_b,,11,
+c10,mai,manh,13,traffic_light,unmatched_b,,12,
+c10,mai,manh,14,traffic_light,unmatched_a,0,,
+c10,mai,manh,14,traffic_light,unmatched_a,7,,
+c10,mai,manh,14,traffic_light,unmatched_a,8,,
+c10,mai,manh,14,traffic_light,unmatched_b,,11,
+c10,mai,manh,14,traffic_light,unmatched_b,,12,
+c10,mai,manh,15,traffic_light,unmatched_a,0,,
+c10,mai,manh,15,traffic_light,unmatched_a,7,,
+c10,mai,manh,15,traffic_light,unmatched_a,8,,
+c10,mai,manh,15,traffic_light,unmatched_b,,11,
+c10,mai,manh,15,traffic_light,unmatched_b,,12,
+c10,mai,manh,16,traffic_light,unmatched_a,0,,
+c10,mai,manh,16,traffic_light,unmatched_a,7,,
+c10,mai,manh,16,traffic_light,unmatched_a,8,,
+c10,mai,manh,16,traffic_light,unmatched_b,,11,
+c10,mai,manh,16,traffic_light,unmatched_b,,12,
+c10,mai,manh,17,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,17,traffic_light,unmatched_a,7,,
+c10,mai,manh,17,traffic_light,unmatched_a,8,,
+c10,mai,manh,17,traffic_light,unmatched_b,,12,
+c10,mai,manh,18,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,18,traffic_light,unmatched_a,7,,
+c10,mai,manh,18,traffic_light,unmatched_a,8,,
+c10,mai,manh,18,traffic_light,unmatched_b,,12,
+c10,mai,manh,19,traffic_light,attribute_disagreement,0,11,color: unknown vs green
+c10,mai,manh,19,traffic_light,unmatched_a,7,,
+c10,mai,manh,19,traffic_light,unmatched_a,8,,
+c10,mai,manh,19,traffic_light,unmatched_b,,12,
+c10,mai,manh,0,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,0,traffic_sign,unmatched_b,,14,
+c10,mai,manh,1,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,1,traffic_sign,unmatched_b,,14,
+c10,mai,manh,2,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,2,traffic_sign,unmatched_b,,14,
+c10,mai,manh,3,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,3,traffic_sign,unmatched_b,,14,
+c10,mai,manh,4,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,4,traffic_sign,unmatched_b,,14,
+c10,mai,manh,5,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,5,traffic_sign,unmatched_b,,14,
+c10,mai,manh,6,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,6,traffic_sign,unmatched_a,2,,
+c10,mai,manh,7,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,7,traffic_sign,unmatched_a,2,,
+c10,mai,manh,8,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,8,traffic_sign,unmatched_a,2,,
+c10,mai,manh,9,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,9,traffic_sign,unmatched_a,2,,
+c10,mai,manh,9,traffic_sign,unmatched_b,,14,
+c10,mai,manh,10,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,10,traffic_sign,unmatched_a,2,,
+c10,mai,manh,10,traffic_sign,unmatched_b,,14,
+c10,mai,manh,11,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,11,traffic_sign,unmatched_a,2,,
+c10,mai,manh,11,traffic_sign,unmatched_b,,14,
+c10,mai,manh,12,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,12,traffic_sign,unmatched_a,2,,
+c10,mai,manh,12,traffic_sign,unmatched_b,,14,
+c10,mai,manh,13,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,13,traffic_sign,unmatched_a,2,,
+c10,mai,manh,13,traffic_sign,unmatched_b,,14,
+c10,mai,manh,14,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,14,traffic_sign,unmatched_a,2,,
+c10,mai,manh,14,traffic_sign,unmatched_b,,14,
+c10,mai,manh,15,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,15,traffic_sign,unmatched_a,2,,
+c10,mai,manh,15,traffic_sign,unmatched_b,,14,
+c10,mai,manh,16,traffic_sign,attribute_disagreement,4,14,group: other vs information
+c10,mai,manh,16,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,16,traffic_sign,unmatched_a,2,,
+c10,mai,manh,17,traffic_sign,attribute_disagreement,4,14,group: other vs information
+c10,mai,manh,17,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,17,traffic_sign,unmatched_a,2,,
+c10,mai,manh,18,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,18,traffic_sign,unmatched_a,2,,
+c10,mai,manh,18,traffic_sign,unmatched_a,5,,
+c10,mai,manh,18,traffic_sign,unmatched_b,,14,
+c10,mai,manh,19,traffic_sign,attribute_disagreement,6,13,group: other vs prohibitory
+c10,mai,manh,19,traffic_sign,unmatched_a,2,,
+c10,mai,manh,19,traffic_sign,unmatched_b,,14,
+c10,mai,manh,6,crosswalk,unmatched_b,,1,
+c10,mai,manh,6,crosswalk,unmatched_b,,2,
+c10,mai,manh,6,crosswalk,unmatched_b,,3,
+c10,mai,manh,7,crosswalk,unmatched_b,,1,
+c10,mai,manh,7,crosswalk,unmatched_b,,2,
+c10,mai,manh,7,crosswalk,unmatched_b,,3,
+c10,mai,manh,8,crosswalk,unmatched_b,,1,
+c10,mai,manh,8,crosswalk,unmatched_b,,2,
+c10,mai,manh,8,crosswalk,unmatched_b,,3,
+c10,mai,manh,9,crosswalk,unmatched_b,,1,
+c10,mai,manh,9,crosswalk,unmatched_b,,2,
+c10,mai,manh,9,crosswalk,unmatched_b,,3,
+c10,mai,manh,10,crosswalk,unmatched_b,,1,
+c10,mai,manh,10,crosswalk,unmatched_b,,3,
+c10,mai,manh,10,crosswalk,unmatched_b,,4,
+c10,mai,manh,11,crosswalk,unmatched_b,,1,
+c10,mai,manh,11,crosswalk,unmatched_b,,3,
+c10,mai,manh,11,crosswalk,unmatched_b,,4,
+c10,mai,manh,12,crosswalk,unmatched_b,,1,
+c10,mai,manh,12,crosswalk,unmatched_b,,3,
+c10,mai,manh,12,crosswalk,unmatched_b,,4,
+c10,mai,manh,13,crosswalk,unmatched_b,,1,
+c10,mai,manh,13,crosswalk,unmatched_b,,3,
+c10,mai,manh,13,crosswalk,unmatched_b,,4,
+c10,mai,manh,14,crosswalk,unmatched_b,,1,
+c10,mai,manh,14,crosswalk,unmatched_b,,3,
+c10,mai,manh,14,crosswalk,unmatched_b,,4,
+c10,mai,manh,15,crosswalk,unmatched_b,,1,
+c10,mai,manh,15,crosswalk,unmatched_b,,4,
+c10,mai,manh,15,crosswalk,unmatched_b,,5,
+c10,mai,manh,16,crosswalk,unmatched_b,,1,
+c10,mai,manh,16,crosswalk,unmatched_b,,4,
+c10,mai,manh,16,crosswalk,unmatched_b,,5,
+c10,mai,manh,16,crosswalk,unmatched_b,,6,
+c10,mai,manh,17,crosswalk,unmatched_b,,1,
+c10,mai,manh,17,crosswalk,unmatched_b,,4,
+c10,mai,manh,17,crosswalk,unmatched_b,,5,
+c10,mai,manh,17,crosswalk,unmatched_b,,6,
+c10,mai,manh,18,crosswalk,unmatched_b,,1,
+c10,mai,manh,18,crosswalk,unmatched_b,,4,
+c10,mai,manh,18,crosswalk,unmatched_b,,5,
+c10,mai,manh,18,crosswalk,unmatched_b,,6,
+c10,mai,manh,19,crosswalk,unmatched_b,,1,
+c10,mai,manh,19,crosswalk,unmatched_b,,4,
+c10,mai,manh,19,crosswalk,unmatched_b,,5,
+c10,mai,manh,19,crosswalk,unmatched_b,,6,
+c10,mai,thuong,0,lane,unmatched_a,9,,
+c10,mai,thuong,0,lane,unmatched_b,,1,
+c10,mai,thuong,1,lane,unmatched_a,9,,
+c10,mai,thuong,1,lane,unmatched_b,,1,
+c10,mai,thuong,2,lane,unmatched_a,9,,
+c10,mai,thuong,2,lane,unmatched_b,,1,
+c10,mai,thuong,3,lane,unmatched_a,9,,
+c10,mai,thuong,3,lane,unmatched_b,,1,
+c10,mai,thuong,4,lane,unmatched_a,9,,
+c10,mai,thuong,4,lane,unmatched_b,,1,
+c10,mai,thuong,9,lane,unmatched_a,9,,
+c10,mai,thuong,9,lane,unmatched_b,,1,
+c10,mai,thuong,10,lane,unmatched_a,9,,
+c10,mai,thuong,10,lane,unmatched_b,,1,
+c10,mai,thuong,12,lane,unmatched_a,9,,
+c10,mai,thuong,12,lane,unmatched_b,,1,
+c10,mai,thuong,13,lane,unmatched_a,9,,
+c10,mai,thuong,13,lane,unmatched_b,,1,
+c10,mai,thuong,14,lane,unmatched_a,9,,
+c10,mai,thuong,14,lane,unmatched_a,10,,
+c10,mai,thuong,14,lane,unmatched_b,,1,
+c10,mai,thuong,14,lane,unmatched_b,,2,
+c10,mai,thuong,15,lane,unmatched_a,9,,
+c10,mai,thuong,15,lane,unmatched_a,10,,
+c10,mai,thuong,15,lane,unmatched_b,,1,
+c10,mai,thuong,15,lane,unmatched_b,,2,
+c10,mai,thuong,18,lane,unmatched_a,9,,
+c10,mai,thuong,18,lane,unmatched_b,,1,
+c10,mai,thuong,1,drivable,unmatched_a,1,,
+c10,mai,thuong,13,drivable,unmatched_a,3,,
+c10,mai,thuong,0,traffic_light,unmatched_a,7,,
+c10,mai,thuong,0,traffic_light,unmatched_b,,5,
+c10,mai,thuong,1,traffic_light,attribute_disagreement,0,3,color: unknown vs green
+c10,mai,thuong,2,traffic_light,attribute_disagreement,0,3,color: unknown vs green
+c10,mai,thuong,3,traffic_light,attribute_disagreement,0,3,color: unknown vs green
+c10,mai,thuong,3,traffic_light,unmatched_a,8,,
+c10,mai,thuong,3,traffic_light,unmatched_b,,4,
+c10,mai,thuong,4,traffic_light,attribute_disagreement,0,3,color: unknown vs green
+c10,mai,thuong,4,traffic_light,unmatched_a,8,,
+c10,mai,thuong,4,traffic_light,unmatched_b,,4,
+c10,mai,thuong,5,traffic_light,attribute_disagreement,0,3,color: unknown vs green
+c10,mai,thuong,5,traffic_light,unmatched_a,8,,
+c10,mai,thuong,5,traffic_light,unmatched_b,,4,
+c10,mai,thuong,6,traffic_light,attribute_disagreement,0,3,color: unknown vs green
+c10,mai,thuong,6,traffic_light,unmatched_a,8,,
+c10,mai,thuong,6,traffic_light,unmatched_b,,4,
+c10,mai,thuong,7,traffic_light,unmatched_a,0,,
+c10,mai,thuong,7,traffic_light,unmatched_a,8,,
+c10,mai,thuong,7,traffic_light,unmatched_b,,3,
+c10,mai,thuong,7,traffic_light,unmatched_b,,4,
+c10,mai,thuong,8,traffic_light,unmatched_a,0,,
+c10,mai,thuong,8,traffic_light,unmatched_a,7,,
+c10,mai,thuong,8,traffic_light,unmatched_b,,3,
+c10,mai,thuong,8,traffic_light,unmatched_b,,5,
+c10,mai,thuong,9,traffic_light,unmatched_a,0,,
+c10,mai,thuong,9,traffic_light,unmatched_a,7,,
+c10,mai,thuong,9,traffic_light,unmatched_a,8,,
+c10,mai,thuong,9,traffic_light,unmatched_b,,3,
+c10,mai,thuong,9,traffic_light,unmatched_b,,4,
+c10,mai,thuong,9,traffic_light,unmatched_b,,5,
+c10,mai,thuong,10,traffic_light,unmatched_a,0,,
+c10,mai,thuong,10,traffic_light,unmatched_a,7,,
+c10,mai,thuong,10,traffic_light,unmatched_a,8,,
+c10,mai,thuong,10,traffic_light,unmatched_b,,3,
+c10,mai,thuong,10,traffic_light,unmatched_b,,4,
+c10,mai,thuong,10,traffic_light,unmatched_b,,5,
+c10,mai,thuong,11,traffic_light,unmatched_a,0,,
+c10,mai,thuong,11,traffic_light,unmatched_a,7,,
+c10,mai,thuong,11,traffic_light,unmatched_a,8,,
+c10,mai,thuong,11,traffic_light,unmatched_b,,3,
+c10,mai,thuong,11,traffic_light,unmatched_b,,4,
+c10,mai,thuong,11,traffic_light,unmatched_b,,5,
+c10,mai,thuong,12,traffic_light,unmatched_a,0,,
+c10,mai,thuong,12,traffic_light,unmatched_a,7,,
+c10,mai,thuong,12,traffic_light,unmatched_a,8,,
+c10,mai,thuong,12,traffic_light,unmatched_b,,3,
+c10,mai,thuong,12,traffic_light,unmatched_b,,4,
+c10,mai,thuong,12,traffic_light,unmatched_b,,5,
+c10,mai,thuong,13,traffic_light,unmatched_a,0,,
+c10,mai,thuong,13,traffic_light,unmatched_a,7,,
+c10,mai,thuong,13,traffic_light,unmatched_a,8,,
+c10,mai,thuong,13,traffic_light,unmatched_b,,3,
+c10,mai,thuong,13,traffic_light,unmatched_b,,4,
+c10,mai,thuong,13,traffic_light,unmatched_b,,5,
+c10,mai,thuong,14,traffic_light,unmatched_a,0,,
+c10,mai,thuong,14,traffic_light,unmatched_a,7,,
+c10,mai,thuong,14,traffic_light,unmatched_a,8,,
+c10,mai,thuong,14,traffic_light,unmatched_b,,3,
+c10,mai,thuong,14,traffic_light,unmatched_b,,4,
+c10,mai,thuong,14,traffic_light,unmatched_b,,5,
+c10,mai,thuong,15,traffic_light,unmatched_a,0,,
+c10,mai,thuong,15,traffic_light,unmatched_a,7,,
+c10,mai,thuong,15,traffic_light,unmatched_a,8,,
+c10,mai,thuong,15,traffic_light,unmatched_b,,3,
+c10,mai,thuong,15,traffic_light,unmatched_b,,4,
+c10,mai,thuong,15,traffic_light,unmatched_b,,5,
+c10,mai,thuong,16,traffic_light,unmatched_a,0,,
+c10,mai,thuong,16,traffic_light,unmatched_a,7,,
+c10,mai,thuong,16,traffic_light,unmatched_a,8,,
+c10,mai,thuong,16,traffic_light,unmatched_b,,3,
+c10,mai,thuong,16,traffic_light,unmatched_b,,4,
+c10,mai,thuong,16,traffic_light,unmatched_b,,5,
+c10,mai,thuong,17,traffic_light,unmatched_a,0,,
+c10,mai,thuong,17,traffic_light,unmatched_a,7,,
+c10,mai,thuong,17,traffic_light,unmatched_a,8,,
+c10,mai,thuong,17,traffic_light,unmatched_b,,3,
+c10,mai,thuong,17,traffic_light,unmatched_b,,4,
+c10,mai,thuong,17,traffic_light,unmatched_b,,5,
+c10,mai,thuong,18,traffic_light,unmatched_a,0,,
+c10,mai,thuong,18,traffic_light,unmatched_a,7,,
+c10,mai,thuong,18,traffic_light,unmatched_a,8,,
+c10,mai,thuong,18,traffic_light,unmatched_b,,3,
+c10,mai,thuong,18,traffic_light,unmatched_b,,4,
+c10,mai,thuong,18,traffic_light,unmatched_b,,5,
+c10,mai,thuong,19,traffic_light,unmatched_a,0,,
+c10,mai,thuong,19,traffic_light,unmatched_a,7,,
+c10,mai,thuong,19,traffic_light,unmatched_a,8,,
+c10,mai,thuong,19,traffic_light,unmatched_b,,3,
+c10,mai,thuong,19,traffic_light,unmatched_b,,4,
+c10,mai,thuong,19,traffic_light,unmatched_b,,5,
+c10,mai,thuong,0,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,0,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,1,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,1,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,2,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,2,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,3,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,3,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,4,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,4,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,5,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,5,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,6,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,6,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,6,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,7,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,7,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,7,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,8,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,8,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,8,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,9,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,9,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,9,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,10,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,10,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,10,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,11,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,11,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,11,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,12,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,12,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,12,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,12,traffic_sign,unmatched_b,,8,
+c10,mai,thuong,13,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,13,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,13,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,13,traffic_sign,unmatched_b,,8,
+c10,mai,thuong,14,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,14,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,14,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,14,traffic_sign,unmatched_b,,8,
+c10,mai,thuong,15,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,15,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,15,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,15,traffic_sign,unmatched_b,,8,
+c10,mai,thuong,16,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,16,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,16,traffic_sign,unmatched_a,4,,
+c10,mai,thuong,16,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,16,traffic_sign,unmatched_b,,8,
+c10,mai,thuong,17,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,17,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,17,traffic_sign,unmatched_a,4,,
+c10,mai,thuong,17,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,17,traffic_sign,unmatched_b,,8,
+c10,mai,thuong,18,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,18,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,18,traffic_sign,unmatched_a,5,,
+c10,mai,thuong,18,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,18,traffic_sign,unmatched_b,,8,
+c10,mai,thuong,19,traffic_sign,attribute_disagreement,6,6,group: other vs prohibitory
+c10,mai,thuong,19,traffic_sign,unmatched_a,2,,
+c10,mai,thuong,19,traffic_sign,unmatched_b,,7,
+c10,mai,thuong,19,traffic_sign,unmatched_b,,8,
+c10,manh,thuong,0,lane,unmatched_a,7,,
+c10,manh,thuong,0,lane,unmatched_b,,1,
+c10,manh,thuong,1,lane,unmatched_a,7,,
+c10,manh,thuong,1,lane,unmatched_b,,1,
+c10,manh,thuong,2,lane,unmatched_a,7,,
+c10,manh,thuong,2,lane,unmatched_a,9,,
+c10,manh,thuong,2,lane,unmatched_b,,1,
+c10,manh,thuong,3,lane,id_switch_candidate_a,10,2,previous A ID 8
+c10,manh,thuong,3,lane,unmatched_a,7,,
+c10,manh,thuong,3,lane,unmatched_a,8,,
+c10,manh,thuong,3,lane,unmatched_b,,1,
+c10,manh,thuong,4,lane,unmatched_a,7,,
+c10,manh,thuong,4,lane,unmatched_a,8,,
+c10,manh,thuong,4,lane,unmatched_b,,1,
+c10,manh,thuong,5,lane,unmatched_a,8,,
+c10,manh,thuong,6,lane,unmatched_a,8,,
+c10,manh,thuong,11,lane,unmatched_a,7,,
+c10,manh,thuong,11,lane,unmatched_b,,1,
+c10,manh,thuong,12,lane,unmatched_a,7,,
+c10,manh,thuong,12,lane,unmatched_b,,1,
+c10,manh,thuong,13,lane,unmatched_a,7,,
+c10,manh,thuong,13,lane,unmatched_b,,1,
+c10,manh,thuong,14,lane,unmatched_a,7,,
+c10,manh,thuong,14,lane,unmatched_a,10,,
+c10,manh,thuong,14,lane,unmatched_b,,1,
+c10,manh,thuong,14,lane,unmatched_b,,2,
+c10,manh,thuong,15,lane,unmatched_a,7,,
+c10,manh,thuong,15,lane,unmatched_a,10,,
+c10,manh,thuong,15,lane,unmatched_b,,1,
+c10,manh,thuong,15,lane,unmatched_b,,2,
+c10,manh,thuong,16,lane,unmatched_a,7,,
+c10,manh,thuong,16,lane,unmatched_b,,1,
+c10,manh,thuong,17,lane,unmatched_a,7,,
+c10,manh,thuong,17,lane,unmatched_b,,1,
+c10,manh,thuong,18,lane,unmatched_a,7,,
+c10,manh,thuong,18,lane,unmatched_b,,1,
+c10,manh,thuong,19,lane,lane_deviation,7,1,18.514 px
+c10,manh,thuong,0,traffic_light,unmatched_a,12,,
+c10,manh,thuong,0,traffic_light,unmatched_b,,4,
+c10,manh,thuong,0,traffic_light,unmatched_b,,5,
+c10,manh,thuong,1,traffic_light,unmatched_a,12,,
+c10,manh,thuong,1,traffic_light,unmatched_b,,4,
+c10,manh,thuong,1,traffic_light,unmatched_b,,5,
+c10,manh,thuong,2,traffic_light,unmatched_b,,5,
+c10,manh,thuong,3,traffic_light,unmatched_b,,5,
+c10,manh,thuong,4,traffic_light,unmatched_b,,5,
+c10,manh,thuong,5,traffic_light,unmatched_a,12,,
+c10,manh,thuong,5,traffic_light,unmatched_b,,4,
+c10,manh,thuong,5,traffic_light,unmatched_b,,5,
+c10,manh,thuong,6,traffic_light,unmatched_a,12,,
+c10,manh,thuong,6,traffic_light,unmatched_b,,4,
+c10,manh,thuong,6,traffic_light,unmatched_b,,5,
+c10,manh,thuong,7,traffic_light,unmatched_a,12,,
+c10,manh,thuong,7,traffic_light,unmatched_b,,4,
+c10,manh,thuong,7,traffic_light,unmatched_b,,5,
+c10,manh,thuong,8,traffic_light,unmatched_a,12,,
+c10,manh,thuong,8,traffic_light,unmatched_b,,4,
+c10,manh,thuong,8,traffic_light,unmatched_b,,5,
+c10,manh,thuong,9,traffic_light,unmatched_a,12,,
+c10,manh,thuong,9,traffic_light,unmatched_b,,4,
+c10,manh,thuong,9,traffic_light,unmatched_b,,5,
+c10,manh,thuong,10,traffic_light,unmatched_a,12,,
+c10,manh,thuong,10,traffic_light,unmatched_b,,4,
+c10,manh,thuong,10,traffic_light,unmatched_b,,5,
+c10,manh,thuong,11,traffic_light,unmatched_a,12,,
+c10,manh,thuong,11,traffic_light,unmatched_b,,4,
+c10,manh,thuong,11,traffic_light,unmatched_b,,5,
+c10,manh,thuong,12,traffic_light,unmatched_a,12,,
+c10,manh,thuong,12,traffic_light,unmatched_b,,4,
+c10,manh,thuong,12,traffic_light,unmatched_b,,5,
+c10,manh,thuong,13,traffic_light,unmatched_a,12,,
+c10,manh,thuong,13,traffic_light,unmatched_b,,4,
+c10,manh,thuong,13,traffic_light,unmatched_b,,5,
+c10,manh,thuong,14,traffic_light,unmatched_a,12,,
+c10,manh,thuong,14,traffic_light,unmatched_b,,4,
+c10,manh,thuong,14,traffic_light,unmatched_b,,5,
+c10,manh,thuong,15,traffic_light,unmatched_a,12,,
+c10,manh,thuong,15,traffic_light,unmatched_b,,4,
+c10,manh,thuong,15,traffic_light,unmatched_b,,5,
+c10,manh,thuong,16,traffic_light,unmatched_a,12,,
+c10,manh,thuong,16,traffic_light,unmatched_b,,4,
+c10,manh,thuong,16,traffic_light,unmatched_b,,5,
+c10,manh,thuong,17,traffic_light,unmatched_a,12,,
+c10,manh,thuong,17,traffic_light,unmatched_b,,4,
+c10,manh,thuong,17,traffic_light,unmatched_b,,5,
+c10,manh,thuong,18,traffic_light,unmatched_a,12,,
+c10,manh,thuong,18,traffic_light,unmatched_b,,4,
+c10,manh,thuong,18,traffic_light,unmatched_b,,5,
+c10,manh,thuong,19,traffic_light,unmatched_a,12,,
+c10,manh,thuong,19,traffic_light,unmatched_b,,4,
+c10,manh,thuong,19,traffic_light,unmatched_b,,5,
+c10,manh,thuong,0,traffic_sign,unmatched_a,14,,
+c10,manh,thuong,0,traffic_sign,unmatched_b,,7,
+c10,manh,thuong,1,traffic_sign,unmatched_a,14,,
+c10,manh,thuong,1,traffic_sign,unmatched_b,,7,
+c10,manh,thuong,2,traffic_sign,unmatched_a,14,,
+c10,manh,thuong,2,traffic_sign,unmatched_b,,7,
+c10,manh,thuong,3,traffic_sign,unmatched_a,14,,
+c10,manh,thuong,3,traffic_sign,unmatched_b,,7,
+c10,manh,thuong,4,traffic_sign,unmatched_a,14,,
+c10,manh,thuong,4,traffic_sign,unmatched_b,,7,
+c10,manh,thuong,5,traffic_sign,unmatched_a,14,,
+c10,manh,thuong,5,traffic_sign,unmatched_b,,7,
+c10,manh,thuong,6,traffic_sign,unmatched_b,,7,
+c10,manh,thuong,7,traffic_sign,unmatched_b,,7,
+c10,manh,thuong,8,traffic_sign,unmatched_b,,7,
+c10,manh,thuong,9,traffic_sign,unmatched_a,14,,
+c10,manh,thuong,9,traffic_sign,unmatched_b,,7,
+c10,manh,thuong,12,traffic_sign,unmatched_b,,8,
+c10,manh,thuong,13,traffic_sign,unmatched_b,,8,
+c10,manh,thuong,14,traffic_sign,unmatched_b,,8,
+c10,manh,thuong,15,traffic_sign,unmatched_b,,8,
+c10,manh,thuong,16,traffic_sign,unmatched_b,,8,
+c10,manh,thuong,17,traffic_sign,unmatched_b,,8,
+c10,manh,thuong,18,traffic_sign,unmatched_a,13,,
+c10,manh,thuong,18,traffic_sign,unmatched_b,,6,
+c10,manh,thuong,18,traffic_sign,unmatched_b,,8,
+c10,manh,thuong,19,traffic_sign,unmatched_b,,8,
+c10,manh,thuong,6,crosswalk,unmatched_a,1,,
+c10,manh,thuong,6,crosswalk,unmatched_a,2,,
+c10,manh,thuong,6,crosswalk,unmatched_a,3,,
+c10,manh,thuong,7,crosswalk,unmatched_a,1,,
+c10,manh,thuong,7,crosswalk,unmatched_a,2,,
+c10,manh,thuong,7,crosswalk,unmatched_a,3,,
+c10,manh,thuong,8,crosswalk,unmatched_a,1,,
+c10,manh,thuong,8,crosswalk,unmatched_a,2,,
+c10,manh,thuong,8,crosswalk,unmatched_a,3,,
+c10,manh,thuong,9,crosswalk,unmatched_a,1,,
+c10,manh,thuong,9,crosswalk,unmatched_a,2,,
+c10,manh,thuong,9,crosswalk,unmatched_a,3,,
+c10,manh,thuong,10,crosswalk,unmatched_a,1,,
+c10,manh,thuong,10,crosswalk,unmatched_a,3,,
+c10,manh,thuong,10,crosswalk,unmatched_a,4,,
+c10,manh,thuong,11,crosswalk,unmatched_a,1,,
+c10,manh,thuong,11,crosswalk,unmatched_a,3,,
+c10,manh,thuong,11,crosswalk,unmatched_a,4,,
+c10,manh,thuong,12,crosswalk,unmatched_a,1,,
+c10,manh,thuong,12,crosswalk,unmatched_a,3,,
+c10,manh,thuong,12,crosswalk,unmatched_a,4,,
+c10,manh,thuong,13,crosswalk,unmatched_a,1,,
+c10,manh,thuong,13,crosswalk,unmatched_a,3,,
+c10,manh,thuong,13,crosswalk,unmatched_a,4,,
+c10,manh,thuong,14,crosswalk,unmatched_a,1,,
+c10,manh,thuong,14,crosswalk,unmatched_a,3,,
+c10,manh,thuong,14,crosswalk,unmatched_a,4,,
+c10,manh,thuong,15,crosswalk,unmatched_a,1,,
+c10,manh,thuong,15,crosswalk,unmatched_a,4,,
+c10,manh,thuong,15,crosswalk,unmatched_a,5,,
+c10,manh,thuong,16,crosswalk,unmatched_a,1,,
+c10,manh,thuong,16,crosswalk,unmatched_a,4,,
+c10,manh,thuong,16,crosswalk,unmatched_a,5,,
+c10,manh,thuong,16,crosswalk,unmatched_a,6,,
+c10,manh,thuong,17,crosswalk,unmatched_a,1,,
+c10,manh,thuong,17,crosswalk,unmatched_a,4,,
+c10,manh,thuong,17,crosswalk,unmatched_a,5,,
+c10,manh,thuong,17,crosswalk,unmatched_a,6,,
+c10,manh,thuong,18,crosswalk,unmatched_a,1,,
+c10,manh,thuong,18,crosswalk,unmatched_a,4,,
+c10,manh,thuong,18,crosswalk,unmatched_a,5,,
+c10,manh,thuong,18,crosswalk,unmatched_a,6,,
+c10,manh,thuong,19,crosswalk,unmatched_a,1,,
+c10,manh,thuong,19,crosswalk,unmatched_a,4,,
+c10,manh,thuong,19,crosswalk,unmatched_a,5,,
+c10,manh,thuong,19,crosswalk,unmatched_a,6,,

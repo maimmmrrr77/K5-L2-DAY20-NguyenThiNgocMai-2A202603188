@@ -1,0 +1,330 @@
+{
+  "actual_clip_count": 10,
+  "frame_count": 200,
+  "clips": [
+    {
+      "clip_id": "c01",
+      "frame_files": 20,
+      "dimensions": {
+        "1280x720": 20
+      },
+      "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+      "source_type": "creative_commons",
+      "source_key": "youtube:-dmbiBVPVZg",
+      "declared_licence": "Creative Commons Attribution license (reuse allowed)",
+      "raw_video": "raw/v01.mp4",
+      "raw_sha256": "7bf56e87e1fc9f3b704d9eb9cbbfb6110ddb831372fe844ae2e8f69513c1a126",
+      "sidecar": {
+        "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+        "start_time_seconds": 2506,
+        "duration_seconds": 4,
+        "title": "Exploring HANOI - Scenic Downtown Driving Tour - Vietnam 4K",
+        "uploader": "Vietnam Silent Routes",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "frame_count": 20,
+        "video_file": "v01.mp4",
+        "clip_id": "c01",
+        "original_dimensions": [
+          1920,
+          1080
+        ]
+      },
+      "licence_review": "PENDING_REVIEW",
+      "privacy_review": "PENDING_REVIEW"
+    },
+    {
+      "clip_id": "c02",
+      "frame_files": 20,
+      "dimensions": {
+        "1280x720": 20
+      },
+      "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+      "source_type": "creative_commons",
+      "source_key": "youtube:-dmbiBVPVZg",
+      "declared_licence": "Creative Commons Attribution license (reuse allowed)",
+      "raw_video": "raw/v02.mp4",
+      "raw_sha256": "f5a2a96c83765387e3e73896506a3e748255a9b83a4087b4be179fd6af3a473b",
+      "sidecar": {
+        "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+        "start_time_seconds": 739,
+        "duration_seconds": 4,
+        "title": "Exploring HANOI - Scenic Downtown Driving Tour - Vietnam 4K",
+        "uploader": "Vietnam Silent Routes",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "frame_count": 20,
+        "video_file": "v02.mp4",
+        "clip_id": "c02",
+        "original_dimensions": [
+          1920,
+          1080
+        ]
+      },
+      "licence_review": "PENDING_REVIEW",
+      "privacy_review": "PENDING_REVIEW"
+    },
+    {
+      "clip_id": "c03",
+      "frame_files": 20,
+      "dimensions": {
+        "1280x720": 20
+      },
+      "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+      "source_type": "creative_commons",
+      "source_key": "youtube:-dmbiBVPVZg",
+      "declared_licence": "Creative Commons Attribution license (reuse allowed)",
+      "raw_video": "raw/v03.mp4",
+      "raw_sha256": "a096442a517ae9bc829f07f6ca6893726acbc8776e48bd76313120c80d309422",
+      "sidecar": {
+        "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+        "start_time_seconds": 376,
+        "duration_seconds": 4,
+        "title": "Exploring HANOI - Scenic Downtown Driving Tour - Vietnam 4K",
+        "uploader": "Vietnam Silent Routes",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "frame_count": 20,
+        "video_file": "v03.mp4",
+        "clip_id": "c03",
+        "original_dimensions": [
+          1920,
+          1080
+        ]
+      },
+      "licence_review": "PENDING_REVIEW",
+      "privacy_review": "PENDING_REVIEW"
+    },
+    {
+      "clip_id": "c04",
+      "frame_files": 20,
+      "dimensions": {
+        "1280x720": 20
+      },
+      "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+      "source_type": "creative_commons",
+      "source_key": "youtube:-dmbiBVPVZg",
+      "declared_licence": "Creative Commons Attribution license (reuse allowed)",
+      "raw_video": "raw/v04.mp4",
+      "raw_sha256": "eae567655b6223fb278f0480ec06d3ca80c6b41a652993984dcf7e325798482c",
+      "sidecar": {
+        "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+        "start_time_seconds": 636,
+        "duration_seconds": 4,
+        "title": "Exploring HANOI - Scenic Downtown Driving Tour - Vietnam 4K",
+        "uploader": "Vietnam Silent Routes",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "frame_count": 20,
+        "video_file": "v04.mp4",
+        "clip_id": "c04",
+        "original_dimensions": [
+          1920,
+          1080
+        ]
+      },
+      "licence_review": "PENDING_REVIEW",
+      "privacy_review": "PENDING_REVIEW"
+    },
+    {
+      "clip_id": "c05",
+      "frame_files": 20,
+      "dimensions": {
+        "1280x720": 20
+      },
+      "source": "https://www.youtube.com/watch?v=sDYJ0Ql1hok",
+      "source_type": "UNVERIFIED",
+      "source_key": "youtube:sDYJ0Ql1hok",
+      "declared_licence": "UNKNOWN",
+      "raw_video": "raw/v05.mp4",
+      "raw_sha256": "f23cc5c1aad69608c40e49adeba2254bb577cfbf45c620ecc159628ba341eddd",
+      "sidecar": {
+        "source": "https://www.youtube.com/watch?v=sDYJ0Ql1hok",
+        "start_time_seconds": 51,
+        "duration_seconds": 4,
+        "title": "Vietnam POV: Local Alley Motocyle Ride in Saigon - No.4",
+        "uploader": "The MY World",
+        "license": "UNKNOWN",
+        "license_status": "PENDING_VERIFICATION",
+        "frame_count": 20,
+        "video_file": "v05.mp4",
+        "clip_id": "c05",
+        "original_dimensions": [
+          1920,
+          1080
+        ]
+      },
+      "licence_review": "PENDING_REVIEW",
+      "privacy_review": "PENDING_REVIEW"
+    },
+    {
+      "clip_id": "c06",
+      "frame_files": 20,
+      "dimensions": {
+        "1280x720": 20
+      },
+      "source": "https://www.youtube.com/watch?v=sDYJ0Ql1hok",
+      "source_type": "UNVERIFIED",
+      "source_key": "youtube:sDYJ0Ql1hok",
+      "declared_licence": "UNKNOWN",
+      "raw_video": "raw/v06.mp4",
+      "raw_sha256": "b3e4722951bd7f16ac080fada8820415005fac4767810d76939b52996d51a93b",
+      "sidecar": {
+        "source": "https://www.youtube.com/watch?v=sDYJ0Ql1hok",
+        "start_time_seconds": 244,
+        "duration_seconds": 4,
+        "title": "Vietnam POV: Local Alley Motocyle Ride in Saigon - No.4",
+        "uploader": "The MY World",
+        "license": "UNKNOWN",
+        "license_status": "PENDING_VERIFICATION",
+        "frame_count": 20,
+        "video_file": "v06.mp4",
+        "clip_id": "c06",
+        "original_dimensions": [
+          1920,
+          1080
+        ]
+      },
+      "licence_review": "PENDING_REVIEW",
+      "privacy_review": "PENDING_REVIEW"
+    },
+    {
+      "clip_id": "c07",
+      "frame_files": 20,
+      "dimensions": {
+        "1280x720": 20
+      },
+      "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+      "source_type": "creative_commons",
+      "source_key": "youtube:-dmbiBVPVZg",
+      "declared_licence": "Creative Commons Attribution license (reuse allowed)",
+      "raw_video": "raw/v07.mp4",
+      "raw_sha256": "2b88a72bbca7d5e1bdd26f3e3897067aca6ec2799d71b301a5e41b0034ebdc23",
+      "sidecar": {
+        "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+        "start_time_seconds": 900,
+        "duration_seconds": 4,
+        "title": "Exploring HANOI - Scenic Downtown Driving Tour - Vietnam 4K",
+        "uploader": "Vietnam Silent Routes",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "frame_count": 20,
+        "video_file": "v07.mp4",
+        "clip_id": "c07",
+        "original_dimensions": [
+          1920,
+          1080
+        ]
+      },
+      "licence_review": "PENDING_REVIEW",
+      "privacy_review": "PENDING_REVIEW"
+    },
+    {
+      "clip_id": "c08",
+      "frame_files": 20,
+      "dimensions": {
+        "1280x720": 20
+      },
+      "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+      "source_type": "creative_commons",
+      "source_key": "youtube:-dmbiBVPVZg",
+      "declared_licence": "Creative Commons Attribution license (reuse allowed)",
+      "raw_video": "raw/v08.mp4",
+      "raw_sha256": "41c36905ecfc9cf6420e779d5d623c8724c6d870670e796533eae329bc4bfc15",
+      "sidecar": {
+        "source": "https://www.youtube.com/watch?v=-dmbiBVPVZg",
+        "start_time_seconds": 1136,
+        "duration_seconds": 4,
+        "title": "Exploring HANOI - Scenic Downtown Driving Tour - Vietnam 4K",
+        "uploader": "Vietnam Silent Routes",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "frame_count": 20,
+        "video_file": "v08.mp4",
+        "clip_id": "c08",
+        "original_dimensions": [
+          1920,
+          1080
+        ]
+      },
+      "licence_review": "PENDING_REVIEW",
+      "privacy_review": "PENDING_REVIEW"
+    },
+    {
+      "clip_id": "c09",
+      "frame_files": 20,
+      "dimensions": {
+        "1280x720": 20
+      },
+      "source": "https://www.youtube.com/watch?v=4ls96qwcy20",
+      "source_type": "creative_commons",
+      "source_key": "youtube:4ls96qwcy20",
+      "declared_licence": "Creative Commons Attribution license (reuse allowed)",
+      "raw_video": "raw/v09.mp4",
+      "raw_sha256": "184246dba235f36c77d2a7177f4c77790df42a2ff26a71206bec5c527715c545",
+      "sidecar": {
+        "source": "https://www.youtube.com/watch?v=4ls96qwcy20",
+        "start_time_seconds": 25,
+        "duration_seconds": 4,
+        "title": "Kinh nghiệm lái xe ô tô trời mưa bão trên cao tốc, kỹ năng lái xe an toàn khi trời mưa",
+        "uploader": "Thu Hà Nội",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "license_status": "CC_REPORTED",
+        "frame_count": 20,
+        "video_file": "v09.mp4",
+        "clip_id": "c09",
+        "original_dimensions": [
+          1920,
+          1080
+        ]
+      },
+      "licence_review": "PENDING_REVIEW",
+      "privacy_review": "PENDING_REVIEW"
+    },
+    {
+      "clip_id": "c10",
+      "frame_files": 20,
+      "dimensions": {
+        "1280x720": 20
+      },
+      "source": "https://www.youtube.com/watch?v=ESAeLT-WZdY",
+      "source_type": "creative_commons",
+      "source_key": "youtube:ESAeLT-WZdY",
+      "declared_licence": "Creative Commons Attribution license (reuse allowed)",
+      "raw_video": "raw/v10.mp4",
+      "raw_sha256": "f828bc3546cb13aa050619a9aa798779c831ebb5edb820b558749214ed18c7bb",
+      "sidecar": {
+        "source": "https://www.youtube.com/watch?v=ESAeLT-WZdY",
+        "start_time_seconds": 98,
+        "duration_seconds": 4,
+        "title": "🇻🇳 Hanoi 4K - Night Drive - Vietnam Driving Tour",
+        "uploader": "Vietnam Silent Routes",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "frame_count": 20,
+        "video_file": "v10.mp4",
+        "clip_id": "c10",
+        "original_dimensions": [
+          1920,
+          1080
+        ]
+      },
+      "licence_review": "PENDING_REVIEW",
+      "privacy_review": "PENDING_REVIEW"
+    }
+  ],
+  "duplicates_rgb": [],
+  "unique_upstream_urls": 4,
+  "duplicate_upstream_groups": [
+    [
+      "c01",
+      "c02",
+      "c03",
+      "c04",
+      "c07",
+      "c08"
+    ],
+    [
+      "c05",
+      "c06"
+    ]
+  ],
+  "identical_local_videos": [],
+  "qcd25_local_flags": [
+    "c05",
+    "c06"
+  ]
+}

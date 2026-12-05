@@ -1,0 +1,168 @@
+{
+  "candidates": [
+    {
+      "file": "Nộp/cvat_export/team_gold/188_c08_team_gold_candidate.xml",
+      "clip": "c08",
+      "issues": [],
+      "tracks": 12,
+      "shapes": 146,
+      "evaluator_warnings": [],
+      "visible_shapes": 140,
+      "status": "AUTO_PASS",
+      "frames_with_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "drivable_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "visible_by_class": {
+        "lane": 15,
+        "drivable": 40,
+        "traffic_sign": 85
+      },
+      "proposals_by_support": {
+        "2": 69,
+        "3": 71
+      },
+      "visual_scope": "PENDING_REVIEW",
+      "drivable_contact_sheet": "results/round2/overlays/guideline/c08_gold_drivable_contact.jpg",
+      "id_switch_candidates": [
+        {
+          "frame": 18,
+          "annotator": "thuong",
+          "label": "traffic_sign",
+          "direction": "gold",
+          "anchor_id": "7",
+          "previous_id": "3",
+          "new_id": "11"
+        },
+        {
+          "frame": 19,
+          "annotator": "thuong",
+          "label": "traffic_sign",
+          "direction": "gold",
+          "anchor_id": "7",
+          "previous_id": "11",
+          "new_id": "3"
+        }
+      ],
+      "flicker_candidates": []
+    },
+    {
+      "file": "Nộp/cvat_export/team_gold/188_c10_team_gold_candidate.xml",
+      "clip": "c10",
+      "issues": [],
+      "tracks": 9,
+      "shapes": 126,
+      "evaluator_warnings": [],
+      "visible_shapes": 123,
+      "status": "AUTO_PASS",
+      "frames_with_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "drivable_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "visible_by_class": {
+        "lane": 40,
+        "drivable": 20,
+        "traffic_light": 33,
+        "traffic_sign": 30
+      },
+      "proposals_by_support": {
+        "2": 54,
+        "3": 69
+      },
+      "visual_scope": "PENDING_REVIEW",
+      "drivable_contact_sheet": "results/round2/overlays/guideline/c10_gold_drivable_contact.jpg",
+      "id_switch_candidates": [
+        {
+          "frame": 3,
+          "annotator": "manh",
+          "label": "lane",
+          "direction": "source",
+          "anchor_id": "1",
+          "previous_id": "8",
+          "new_id": "10"
+        }
+      ],
+      "flicker_candidates": []
+    }
+  ]
+}

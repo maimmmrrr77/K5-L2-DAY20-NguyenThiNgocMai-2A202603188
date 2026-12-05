@@ -1,0 +1,11 @@
+﻿label,attribute,n_v0,agreement_v0,kappa_v0,n_v1,agreement_v1,kappa_v1
+lane,style,114,1.0,1.0,114,1.0,1.0
+lane,color,114,1.0,,114,1.0,
+lane,position,114,1.0,1.0,114,1.0,1.0
+lane,kind,114,1.0,,114,1.0,
+drivable,area_type,121,1.0,1.0,120,1.0,1.0
+traffic_light,color,57,0.631578947368421,0.0,57,1.0,
+traffic_light,type,57,1.0,,57,1.0,
+traffic_light,facing,57,1.0,,57,1.0,
+traffic_sign,group,295,0.2847457627118644,0.08623144790733864,295,0.5457627118644067,0.32687395702074035
+traffic_sign,facing,295,1.0,,295,1.0,

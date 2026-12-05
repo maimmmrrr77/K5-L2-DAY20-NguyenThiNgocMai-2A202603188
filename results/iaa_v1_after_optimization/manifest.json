@@ -1,0 +1,71 @@
+{
+  "config": {
+    "input": "C:\\Users\\ADMIN\\Desktop\\K5-L2-DAY20-NguyenThiNgocMai-2A202603188\\Nộp\\cvat_export\\round2",
+    "out": "results\\iaa_v1",
+    "version": "v1",
+    "team": "188",
+    "clips": [
+      "c08",
+      "c10"
+    ],
+    "frames": 20,
+    "iou": 0.5,
+    "lane_buffer": 5.0
+  },
+  "files": [
+    {
+      "clip": "c08",
+      "annotator": "mai",
+      "file": "C:\\Users\\ADMIN\\Desktop\\K5-L2-DAY20-NguyenThiNgocMai-2A202603188\\Nộp\\cvat_export\\round2\\188_c08_mai_v1.xml",
+      "sha256": "cee05981893dbf9dd5c98784211ef2a26b4ede6b70d682b8b0acc281b8dede7a",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    },
+    {
+      "clip": "c08",
+      "annotator": "manh",
+      "file": "C:\\Users\\ADMIN\\Desktop\\K5-L2-DAY20-NguyenThiNgocMai-2A202603188\\Nộp\\cvat_export\\round2\\188_c08_manh_v1.xml",
+      "sha256": "f3374ea4e9c2c853eca05ebf95b04ea34fe5abcdeb84fda205a0b58e5f41c283",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    },
+    {
+      "clip": "c08",
+      "annotator": "thuong",
+      "file": "C:\\Users\\ADMIN\\Desktop\\K5-L2-DAY20-NguyenThiNgocMai-2A202603188\\Nộp\\cvat_export\\round2\\188_c08_thuong_v1.xml",
+      "sha256": "d69db2c96a6539683b0261af25de72093bb81e18f6924f163c8c5d1124eaa9bd",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    },
+    {
+      "clip": "c10",
+      "annotator": "mai",
+      "file": "C:\\Users\\ADMIN\\Desktop\\K5-L2-DAY20-NguyenThiNgocMai-2A202603188\\Nộp\\cvat_export\\round2\\188_c10_mai_v1.xml",
+      "sha256": "47299b9586dbd30ebfae5287d414a0f809c1ee4bf9d704e135a92c102de09406",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    },
+    {
+      "clip": "c10",
+      "annotator": "manh",
+      "file": "C:\\Users\\ADMIN\\Desktop\\K5-L2-DAY20-NguyenThiNgocMai-2A202603188\\Nộp\\cvat_export\\round2\\188_c10_manh_v1.xml",
+      "sha256": "5cf22f965de5115c457ee58eaaccb5c3dd5655c4647b452e2aef9921d3132b6e",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    },
+    {
+      "clip": "c10",
+      "annotator": "thuong",
+      "file": "C:\\Users\\ADMIN\\Desktop\\K5-L2-DAY20-NguyenThiNgocMai-2A202603188\\Nộp\\cvat_export\\round2\\188_c10_thuong_v1.xml",
+      "sha256": "f4f3fd62a075aa895cd6875d9e3d64e37cc63f4285af7ec3964d53d740fa2bb3",
+      "warnings": [
+        "missing_original_size_not_verified"
+      ]
+    }
+  ]
+}

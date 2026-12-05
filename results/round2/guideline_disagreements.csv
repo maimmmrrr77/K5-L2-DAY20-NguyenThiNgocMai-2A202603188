@@ -1,0 +1,1038 @@
+﻿clip,a,b,frame,label,event,id_a,id_b,detail,source_image,overlay,review_status
+c08,mai,manh,0,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_lane.jpg,PENDING_REVIEW
+c08,mai,manh,0,lane,unmatched_b,,0,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_lane.jpg,PENDING_REVIEW
+c08,mai,manh,0,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_lane.jpg,PENDING_REVIEW
+c08,mai,manh,1,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_lane.jpg,PENDING_REVIEW
+c08,mai,manh,1,lane,unmatched_b,,0,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_lane.jpg,PENDING_REVIEW
+c08,mai,manh,1,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_lane.jpg,PENDING_REVIEW
+c08,mai,manh,2,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_lane.jpg,PENDING_REVIEW
+c08,mai,manh,2,lane,unmatched_b,,0,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_lane.jpg,PENDING_REVIEW
+c08,mai,manh,2,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_lane.jpg,PENDING_REVIEW
+c08,mai,manh,3,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_lane.jpg,PENDING_REVIEW
+c08,mai,manh,3,lane,unmatched_b,,0,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_lane.jpg,PENDING_REVIEW
+c08,mai,manh,3,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_lane.jpg,PENDING_REVIEW
+c08,mai,manh,4,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_lane.jpg,PENDING_REVIEW
+c08,mai,manh,4,lane,unmatched_b,,0,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_lane.jpg,PENDING_REVIEW
+c08,mai,manh,4,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_lane.jpg,PENDING_REVIEW
+c08,mai,manh,5,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_lane.jpg,PENDING_REVIEW
+c08,mai,manh,5,lane,unmatched_b,,0,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_lane.jpg,PENDING_REVIEW
+c08,mai,manh,5,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_lane.jpg,PENDING_REVIEW
+c08,mai,manh,6,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_lane.jpg,PENDING_REVIEW
+c08,mai,manh,6,lane,unmatched_b,,0,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_lane.jpg,PENDING_REVIEW
+c08,mai,manh,6,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_lane.jpg,PENDING_REVIEW
+c08,mai,manh,7,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_lane.jpg,PENDING_REVIEW
+c08,mai,manh,7,lane,unmatched_b,,0,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_lane.jpg,PENDING_REVIEW
+c08,mai,manh,7,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_lane.jpg,PENDING_REVIEW
+c08,mai,manh,8,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_lane.jpg,PENDING_REVIEW
+c08,mai,manh,9,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_lane.jpg,PENDING_REVIEW
+c08,mai,manh,10,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_lane.jpg,PENDING_REVIEW
+c08,mai,manh,11,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_lane.jpg,PENDING_REVIEW
+c08,mai,manh,12,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_lane.jpg,PENDING_REVIEW
+c08,mai,manh,13,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_lane.jpg,PENDING_REVIEW
+c08,mai,manh,13,lane,unmatched_b,,0,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_lane.jpg,PENDING_REVIEW
+c08,mai,manh,13,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_lane.jpg,PENDING_REVIEW
+c08,mai,manh,14,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_lane.jpg,PENDING_REVIEW
+c08,mai,manh,15,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_lane.jpg,PENDING_REVIEW
+c08,mai,manh,16,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_lane.jpg,PENDING_REVIEW
+c08,mai,manh,17,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_lane.jpg,PENDING_REVIEW
+c08,mai,manh,18,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_lane.jpg,PENDING_REVIEW
+c08,mai,manh,19,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_lane.jpg,PENDING_REVIEW
+c08,mai,manh,0,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,0,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,0,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,0,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,1,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,1,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,1,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,1,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,2,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,2,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,2,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,2,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,3,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,3,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,3,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,3,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,4,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,4,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,4,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,4,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,5,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,5,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,5,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,5,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,6,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,6,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,6,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,6,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,7,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,7,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,7,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,7,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,8,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,8,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,8,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,8,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,9,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,9,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,9,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,9,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,10,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,10,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,10,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,10,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,11,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,11,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,11,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,11,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,12,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,12,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,12,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,12,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,13,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,13,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,13,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,13,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,14,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,14,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,14,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,14,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,15,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,15,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,15,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,15,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,16,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,16,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,16,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,16,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,17,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,17,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,17,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,17,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,18,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,18,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,18,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,18,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,19,drivable,unmatched_a,8,,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,19,drivable,unmatched_a,9,,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,19,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,19,drivable,unmatched_b,,2,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_drivable.jpg,PENDING_REVIEW
+c08,mai,manh,0,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,0,traffic_sign,unmatched_b,,4,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,0,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,1,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,1,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,1,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,2,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,2,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,2,traffic_sign,unmatched_b,,5,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,2,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,3,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,3,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,3,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,4,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,4,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,4,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,5,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,5,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,5,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,6,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,6,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,6,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,6,traffic_sign,unmatched_b,,8,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,7,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,7,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,7,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,7,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,8,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,8,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,8,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,8,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,9,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,9,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,9,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,9,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,10,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,10,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,10,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,10,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,11,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,11,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,11,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,11,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,12,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,12,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,12,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,12,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,13,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,13,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,13,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,13,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,14,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,14,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,14,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,14,traffic_sign,unmatched_a,5,,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,14,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,15,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,15,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,15,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,15,traffic_sign,unmatched_a,6,,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,15,traffic_sign,unmatched_b,,5,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,15,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,16,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,16,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,16,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,16,traffic_sign,unmatched_a,6,,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,16,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,16,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,17,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,17,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,17,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,17,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,17,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,18,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,18,traffic_sign,attribute_disagreement,3,4,group: other vs information,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,18,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,18,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,18,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,18,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,19,traffic_sign,attribute_disagreement,2,6,group: other vs information,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,19,traffic_sign,attribute_disagreement,4,8,group: other vs information,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,19,traffic_sign,unmatched_a,3,,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,19,traffic_sign,unmatched_b,,4,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,19,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,manh,19,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,0,lane,lane_deviation,11,1,12.032 px,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,2,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,2,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,3,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,3,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,4,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,4,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,5,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,5,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,5,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,6,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,6,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,6,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,7,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,7,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,7,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,8,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,8,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,8,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,9,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,9,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,9,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,10,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,10,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,10,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,11,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,11,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,11,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,12,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,12,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,12,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,13,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,13,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,13,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,14,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,14,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,14,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,15,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,15,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,15,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,16,lane,unmatched_a,11,,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,16,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,16,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,17,lane,lane_deviation,11,1,5.649 px,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,17,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,18,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,19,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_lane.jpg,PENDING_REVIEW
+c08,mai,thuong,0,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,0,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,1,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,1,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,2,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,2,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,3,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,3,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,4,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,4,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,5,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,5,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,6,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,6,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,7,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,7,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,8,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,8,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,9,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,9,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,10,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,10,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,11,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,11,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,12,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,12,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,13,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,13,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,14,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,14,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,15,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,15,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,16,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,16,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,17,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,17,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,18,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,18,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,19,drivable,unmatched_a,10,,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,19,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_drivable.jpg,PENDING_REVIEW
+c08,mai,thuong,0,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,0,traffic_sign,unmatched_b,,5,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,0,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,1,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,1,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,1,traffic_sign,unmatched_b,,6,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,1,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,2,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,2,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,2,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,2,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,2,traffic_sign,unmatched_b,,10,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,3,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,3,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,3,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,3,traffic_sign,unmatched_b,,10,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,4,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,4,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,4,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,4,traffic_sign,unmatched_b,,10,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,5,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,5,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,5,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,5,traffic_sign,unmatched_b,,10,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,6,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,6,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,6,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,6,traffic_sign,unmatched_b,,10,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,7,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,7,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,7,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,7,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,8,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,8,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,8,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,8,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,9,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,9,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,9,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,9,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,10,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,10,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,10,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,10,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,11,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,11,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,11,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,11,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,12,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,12,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,12,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,12,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,13,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,13,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,13,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,13,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,13,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,14,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,14,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,14,traffic_sign,id_switch_candidate_a,5,8,previous A ID 2,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,14,traffic_sign,attribute_disagreement,5,8,group: other vs information,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,14,traffic_sign,unmatched_a,2,,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,14,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,14,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,15,traffic_sign,id_switch_candidate_a,2,8,previous A ID 5,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,15,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,15,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,15,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,15,traffic_sign,unmatched_a,6,,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,15,traffic_sign,unmatched_b,,7,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,15,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,15,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,16,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,16,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,16,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,16,traffic_sign,unmatched_a,6,,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,16,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,16,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,17,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,17,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,17,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,17,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,17,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,18,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,18,traffic_sign,attribute_disagreement,3,5,group: other vs mandatory,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,18,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,18,traffic_sign,id_switch_candidate_a,7,7,previous A ID 0,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,18,traffic_sign,attribute_disagreement,7,7,group: other vs information,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,18,traffic_sign,unmatched_a,0,,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,18,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,18,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,19,traffic_sign,id_switch_candidate_a,0,7,previous A ID 7,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,19,traffic_sign,attribute_disagreement,2,8,group: other vs information,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,19,traffic_sign,attribute_disagreement,4,10,group: other vs information,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,19,traffic_sign,unmatched_a,3,,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,19,traffic_sign,unmatched_b,,5,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,19,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,mai,thuong,19,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,0,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,0,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,0,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,1,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,2,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,3,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,4,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,4,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,4,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,5,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,5,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,5,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,5,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,6,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,6,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,6,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,6,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,7,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,7,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,7,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,7,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,8,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,8,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,8,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,8,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,9,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,9,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,9,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,9,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,10,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,10,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,10,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,10,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,11,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,11,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,11,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,11,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,12,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,12,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,12,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,12,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,13,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,13,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,13,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,13,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,14,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,14,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,14,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,14,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,15,lane,unmatched_a,0,,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,15,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,15,lane,unmatched_b,,1,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,15,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,16,lane,lane_deviation,0,1,10.545 px,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,16,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,16,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,17,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,17,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,18,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,18,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,19,lane,unmatched_a,1,,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,19,lane,unmatched_b,,2,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_lane.jpg,PENDING_REVIEW
+c08,manh,thuong,0,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,0,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,1,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,1,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,2,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,2,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,3,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,3,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,4,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,4,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,5,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,5,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,6,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,6,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,7,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,7,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,8,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,8,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,9,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,9,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,10,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,10,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,11,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,11,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,12,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,12,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,13,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,13,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,14,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,14,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,15,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,15,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,16,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,16,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,17,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,17,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,18,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,18,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,19,drivable,unmatched_b,,3,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,19,drivable,unmatched_b,,4,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_drivable.jpg,PENDING_REVIEW
+c08,manh,thuong,0,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,0,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory,Nộp/frames/c08/188_c08_001.jpg,results/round2/overlays/gold/c08_f00_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,1,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,1,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,1,traffic_sign,unmatched_b,,6,,Nộp/frames/c08/188_c08_002.jpg,results/round2/overlays/gold/c08_f01_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,2,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,2,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,2,traffic_sign,unmatched_b,,10,,Nộp/frames/c08/188_c08_003.jpg,results/round2/overlays/gold/c08_f02_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,3,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,3,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,3,traffic_sign,unmatched_b,,10,,Nộp/frames/c08/188_c08_004.jpg,results/round2/overlays/gold/c08_f03_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,4,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,4,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,4,traffic_sign,unmatched_b,,10,,Nộp/frames/c08/188_c08_005.jpg,results/round2/overlays/gold/c08_f04_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,5,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,5,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,5,traffic_sign,unmatched_b,,10,,Nộp/frames/c08/188_c08_006.jpg,results/round2/overlays/gold/c08_f05_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,6,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,6,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory,Nộp/frames/c08/188_c08_007.jpg,results/round2/overlays/gold/c08_f06_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,7,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,7,traffic_sign,attribute_disagreement,7,9,group: information vs mandatory,Nộp/frames/c08/188_c08_008.jpg,results/round2/overlays/gold/c08_f07_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,8,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,8,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,8,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_009.jpg,results/round2/overlays/gold/c08_f08_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,9,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,9,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,9,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_010.jpg,results/round2/overlays/gold/c08_f09_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,10,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,10,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,10,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_011.jpg,results/round2/overlays/gold/c08_f10_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,11,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,11,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,11,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_012.jpg,results/round2/overlays/gold/c08_f11_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,12,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,12,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,12,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_013.jpg,results/round2/overlays/gold/c08_f12_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,13,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,13,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,13,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,13,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_014.jpg,results/round2/overlays/gold/c08_f13_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,14,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,14,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,14,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,14,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_015.jpg,results/round2/overlays/gold/c08_f14_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,15,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,15,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,15,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,15,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_016.jpg,results/round2/overlays/gold/c08_f15_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,16,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,16,traffic_sign,attribute_disagreement,9,11,group: information vs prohibitory,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,16,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,16,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_017.jpg,results/round2/overlays/gold/c08_f16_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,17,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,17,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,17,traffic_sign,unmatched_a,9,,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,17,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,17,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_018.jpg,results/round2/overlays/gold/c08_f17_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,18,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,18,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,18,traffic_sign,unmatched_a,9,,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,18,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,18,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_019.jpg,results/round2/overlays/gold/c08_f18_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,19,traffic_sign,attribute_disagreement,4,5,group: information vs mandatory,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,19,traffic_sign,unmatched_a,7,,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,19,traffic_sign,unmatched_a,9,,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,19,traffic_sign,unmatched_b,,9,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c08,manh,thuong,19,traffic_sign,unmatched_b,,11,,Nộp/frames/c08/188_c08_020.jpg,results/round2/overlays/gold/c08_f19_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,2,lane,unmatched_b,,9,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_lane.jpg,PENDING_REVIEW
+c10,mai,manh,3,lane,id_switch_candidate_b,10,10,previous B ID 8,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_lane.jpg,PENDING_REVIEW
+c10,mai,manh,3,lane,unmatched_b,,8,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_lane.jpg,PENDING_REVIEW
+c10,mai,manh,4,lane,unmatched_b,,8,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_lane.jpg,PENDING_REVIEW
+c10,mai,manh,5,lane,unmatched_b,,8,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_lane.jpg,PENDING_REVIEW
+c10,mai,manh,6,lane,unmatched_b,,8,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_lane.jpg,PENDING_REVIEW
+c10,mai,manh,16,lane,lane_deviation,9,7,5.673 px,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_lane.jpg,PENDING_REVIEW
+c10,mai,manh,17,lane,lane_deviation,9,7,8.332 px,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_lane.jpg,PENDING_REVIEW
+c10,mai,manh,18,lane,lane_deviation,9,7,10.169 px,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_lane.jpg,PENDING_REVIEW
+c10,mai,manh,19,lane,lane_deviation,9,7,13.160 px,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_lane.jpg,PENDING_REVIEW
+c10,mai,manh,19,lane,lane_deviation,10,10,7.066 px,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_lane.jpg,PENDING_REVIEW
+c10,mai,manh,1,drivable,unmatched_a,1,,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_drivable.jpg,PENDING_REVIEW
+c10,mai,manh,13,drivable,unmatched_a,3,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_drivable.jpg,PENDING_REVIEW
+c10,mai,manh,0,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,0,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,0,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,1,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,1,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,1,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,2,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,2,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,2,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,3,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,3,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,3,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,4,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,4,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,4,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,5,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,5,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,5,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,6,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,6,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,6,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,7,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,7,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,7,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,8,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,8,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,8,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,9,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,9,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,9,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,10,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,10,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,10,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,11,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,11,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,11,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,12,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,12,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,12,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,13,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,13,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,13,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,13,traffic_light,unmatched_b,,11,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,13,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,14,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,14,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,14,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,14,traffic_light,unmatched_b,,11,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,14,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,15,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,15,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,15,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,15,traffic_light,unmatched_b,,11,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,15,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,16,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,16,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,16,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,16,traffic_light,unmatched_b,,11,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,16,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,17,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,17,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,17,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,18,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,18,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,18,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,19,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,19,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,19,traffic_light,unmatched_b,,12,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,mai,manh,0,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,1,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,2,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,3,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,4,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,5,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,6,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,7,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,8,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,9,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,9,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,10,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,10,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,11,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,11,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,12,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,12,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,13,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,13,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,14,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,14,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,15,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,15,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,16,traffic_sign,attribute_disagreement,4,14,group: other vs information,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,16,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,17,traffic_sign,attribute_disagreement,4,14,group: other vs information,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,17,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,18,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,18,traffic_sign,unmatched_a,5,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,18,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,19,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,19,traffic_sign,unmatched_b,,14,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,manh,6,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,6,crosswalk,unmatched_b,,2,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,6,crosswalk,unmatched_b,,3,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,7,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,7,crosswalk,unmatched_b,,2,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,7,crosswalk,unmatched_b,,3,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,8,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,8,crosswalk,unmatched_b,,2,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,8,crosswalk,unmatched_b,,3,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,9,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,9,crosswalk,unmatched_b,,2,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,9,crosswalk,unmatched_b,,3,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,10,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,10,crosswalk,unmatched_b,,3,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,10,crosswalk,unmatched_b,,4,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,11,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,11,crosswalk,unmatched_b,,3,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,11,crosswalk,unmatched_b,,4,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,12,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,12,crosswalk,unmatched_b,,3,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,12,crosswalk,unmatched_b,,4,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,13,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,13,crosswalk,unmatched_b,,3,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,13,crosswalk,unmatched_b,,4,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,14,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,14,crosswalk,unmatched_b,,3,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,14,crosswalk,unmatched_b,,4,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,15,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,15,crosswalk,unmatched_b,,4,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,15,crosswalk,unmatched_b,,5,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,16,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,16,crosswalk,unmatched_b,,4,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,16,crosswalk,unmatched_b,,5,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,17,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,17,crosswalk,unmatched_b,,4,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,17,crosswalk,unmatched_b,,5,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,17,crosswalk,unmatched_b,,6,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,18,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,18,crosswalk,unmatched_b,,4,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,18,crosswalk,unmatched_b,,5,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,18,crosswalk,unmatched_b,,6,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,19,crosswalk,unmatched_b,,1,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,19,crosswalk,unmatched_b,,4,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,19,crosswalk,unmatched_b,,5,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_crosswalk.jpg,PENDING_REVIEW
+c10,mai,manh,19,crosswalk,unmatched_b,,6,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_crosswalk.jpg,PENDING_REVIEW
+c10,mai,thuong,0,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,0,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,1,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,1,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,2,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,2,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,3,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,3,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,4,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,4,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,9,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,9,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,10,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,10,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,12,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,12,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,13,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,13,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,14,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,14,lane,unmatched_a,10,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,14,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,14,lane,unmatched_b,,2,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,15,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,15,lane,unmatched_a,10,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,15,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,15,lane,unmatched_b,,2,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,18,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,18,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_lane.jpg,PENDING_REVIEW
+c10,mai,thuong,1,drivable,unmatched_a,1,,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_drivable.jpg,PENDING_REVIEW
+c10,mai,thuong,13,drivable,unmatched_a,3,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_drivable.jpg,PENDING_REVIEW
+c10,mai,thuong,0,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,0,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,3,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,3,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,4,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,4,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,5,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,5,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,6,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,6,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,7,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,7,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,7,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,7,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,8,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,8,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,8,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,8,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,9,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,9,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,9,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,9,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,9,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,9,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,10,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,10,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,10,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,10,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,10,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,10,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,11,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,11,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,11,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,11,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,11,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,11,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,12,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,12,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,12,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,12,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,12,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,12,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,13,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,13,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,13,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,13,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,13,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,13,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,14,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,14,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,14,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,14,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,14,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,14,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,15,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,15,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,15,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,15,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,15,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,15,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,16,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,16,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,16,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,16,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,16,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,16,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,17,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,17,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,17,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,17,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,17,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,17,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,18,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,18,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,18,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,18,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,18,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,18,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,19,traffic_light,unmatched_a,0,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,19,traffic_light,unmatched_a,7,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,19,traffic_light,unmatched_a,8,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,19,traffic_light,unmatched_b,,3,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,19,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,19,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,mai,thuong,0,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,1,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,2,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,3,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,4,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,5,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,6,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,6,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,7,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,7,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,8,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,8,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,9,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,9,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,10,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,10,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,11,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,11,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,12,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,12,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,12,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,13,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,13,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,13,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,14,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,14,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,14,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,15,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,15,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,15,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,16,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,16,traffic_sign,unmatched_a,4,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,16,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,16,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,17,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,17,traffic_sign,unmatched_a,4,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,17,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,17,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,18,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,18,traffic_sign,unmatched_a,5,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,18,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,18,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,19,traffic_sign,unmatched_a,2,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,19,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_sign.jpg,PENDING_REVIEW
+c10,mai,thuong,19,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,0,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,0,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,1,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,1,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,2,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,2,lane,unmatched_a,9,,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,2,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,3,lane,id_switch_candidate_a,10,2,previous A ID 8,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,3,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,3,lane,unmatched_a,8,,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,3,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,4,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,4,lane,unmatched_a,8,,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,4,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,5,lane,unmatched_a,8,,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,6,lane,unmatched_a,8,,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,11,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,11,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,12,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,12,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,13,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,13,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,14,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,14,lane,unmatched_a,10,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,14,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,14,lane,unmatched_b,,2,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,15,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,15,lane,unmatched_a,10,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,15,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,15,lane,unmatched_b,,2,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,16,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,16,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,17,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,17,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,18,lane,unmatched_a,7,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,18,lane,unmatched_b,,1,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,19,lane,lane_deviation,7,1,18.514 px,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_lane.jpg,PENDING_REVIEW
+c10,manh,thuong,0,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,0,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,0,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,1,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,1,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,1,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,2,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,3,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,4,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,5,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,5,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,5,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,6,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,6,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,6,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,7,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,7,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,7,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,8,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,8,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,8,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,9,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,9,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,9,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,10,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,10,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,10,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,11,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,11,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,11,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,12,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,12,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,12,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,13,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,13,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,13,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,14,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,14,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,14,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,15,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,15,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,15,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,16,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,16,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,16,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,17,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,17,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,17,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,18,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,18,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,18,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,19,traffic_light,unmatched_a,12,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,19,traffic_light,unmatched_b,,4,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,19,traffic_light,unmatched_b,,5,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_light.jpg,PENDING_REVIEW
+c10,manh,thuong,0,traffic_sign,unmatched_a,14,,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,0,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_001.jpg,results/round2/overlays/gold/c10_f00_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,1,traffic_sign,unmatched_a,14,,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,1,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_002.jpg,results/round2/overlays/gold/c10_f01_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,2,traffic_sign,unmatched_a,14,,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,2,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_003.jpg,results/round2/overlays/gold/c10_f02_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,3,traffic_sign,unmatched_a,14,,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,3,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_004.jpg,results/round2/overlays/gold/c10_f03_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,4,traffic_sign,unmatched_a,14,,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,4,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_005.jpg,results/round2/overlays/gold/c10_f04_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,5,traffic_sign,unmatched_a,14,,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,5,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_006.jpg,results/round2/overlays/gold/c10_f05_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,6,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,7,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,8,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,9,traffic_sign,unmatched_a,14,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,9,traffic_sign,unmatched_b,,7,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,12,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,13,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,14,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,15,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,16,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,17,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,18,traffic_sign,unmatched_a,13,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,18,traffic_sign,unmatched_b,,6,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,18,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,19,traffic_sign,unmatched_b,,8,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_traffic_sign.jpg,PENDING_REVIEW
+c10,manh,thuong,6,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,6,crosswalk,unmatched_a,2,,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,6,crosswalk,unmatched_a,3,,,Nộp/frames/c10/188_c10_007.jpg,results/round2/overlays/gold/c10_f06_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,7,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,7,crosswalk,unmatched_a,2,,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,7,crosswalk,unmatched_a,3,,,Nộp/frames/c10/188_c10_008.jpg,results/round2/overlays/gold/c10_f07_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,8,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,8,crosswalk,unmatched_a,2,,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,8,crosswalk,unmatched_a,3,,,Nộp/frames/c10/188_c10_009.jpg,results/round2/overlays/gold/c10_f08_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,9,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,9,crosswalk,unmatched_a,2,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,9,crosswalk,unmatched_a,3,,,Nộp/frames/c10/188_c10_010.jpg,results/round2/overlays/gold/c10_f09_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,10,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,10,crosswalk,unmatched_a,3,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,10,crosswalk,unmatched_a,4,,,Nộp/frames/c10/188_c10_011.jpg,results/round2/overlays/gold/c10_f10_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,11,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,11,crosswalk,unmatched_a,3,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,11,crosswalk,unmatched_a,4,,,Nộp/frames/c10/188_c10_012.jpg,results/round2/overlays/gold/c10_f11_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,12,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,12,crosswalk,unmatched_a,3,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,12,crosswalk,unmatched_a,4,,,Nộp/frames/c10/188_c10_013.jpg,results/round2/overlays/gold/c10_f12_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,13,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,13,crosswalk,unmatched_a,3,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,13,crosswalk,unmatched_a,4,,,Nộp/frames/c10/188_c10_014.jpg,results/round2/overlays/gold/c10_f13_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,14,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,14,crosswalk,unmatched_a,3,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,14,crosswalk,unmatched_a,4,,,Nộp/frames/c10/188_c10_015.jpg,results/round2/overlays/gold/c10_f14_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,15,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,15,crosswalk,unmatched_a,4,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,15,crosswalk,unmatched_a,5,,,Nộp/frames/c10/188_c10_016.jpg,results/round2/overlays/gold/c10_f15_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,16,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,16,crosswalk,unmatched_a,4,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,16,crosswalk,unmatched_a,5,,,Nộp/frames/c10/188_c10_017.jpg,results/round2/overlays/gold/c10_f16_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,17,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,17,crosswalk,unmatched_a,4,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,17,crosswalk,unmatched_a,5,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,17,crosswalk,unmatched_a,6,,,Nộp/frames/c10/188_c10_018.jpg,results/round2/overlays/gold/c10_f17_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,18,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,18,crosswalk,unmatched_a,4,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,18,crosswalk,unmatched_a,5,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,18,crosswalk,unmatched_a,6,,,Nộp/frames/c10/188_c10_019.jpg,results/round2/overlays/gold/c10_f18_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,19,crosswalk,unmatched_a,1,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,19,crosswalk,unmatched_a,4,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,19,crosswalk,unmatched_a,5,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_crosswalk.jpg,PENDING_REVIEW
+c10,manh,thuong,19,crosswalk,unmatched_a,6,,,Nộp/frames/c10/188_c10_020.jpg,results/round2/overlays/gold/c10_f19_crosswalk.jpg,PENDING_REVIEW

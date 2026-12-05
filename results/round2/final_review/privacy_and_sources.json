@@ -1,0 +1,31 @@
+{
+  "metadata_counts": {
+    "bugtracker": 0,
+    "email": 19,
+    "path": 0,
+    "url": 19,
+    "username": 19
+  },
+  "public_repo_status": "UNVERIFIED",
+  "visibility_check": "Anonymous GitHub repository/API request did not return visibility",
+  "sanitized_copy_created": false,
+  "evidence_privacy": "INTERNAL_ONLY_FACES_PLATES_VISIBLE_IN_REVIEWED_IMAGES",
+  "licence_status": {
+    "c05": "UNVERIFIED",
+    "c06": "UNVERIFIED"
+  },
+  "upstream_groups": [
+    [
+      "c01",
+      "c02",
+      "c03",
+      "c04",
+      "c07",
+      "c08"
+    ],
+    [
+      "c05",
+      "c06"
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "label_samples": 60,
+  "samples_by_clip": {
+    "c05": 6,
+    "c02": 9,
+    "c07": 9,
+    "c09": 5,
+    "c04": 12,
+    "c03": 9,
+    "c06": 3,
+    "c01": 7
+  },
+  "samples_by_class": {
+    "drivable": 20,
+    "traffic_light": 13,
+    "lane": 8,
+    "traffic_sign": 15,
+    "crosswalk": 4
+  },
+  "missing_inputs": [],
+  "source_files": [
+    "Nộp/cvat_export/round1/188_c01_mai_v0.xml",
+    "Nộp/cvat_export/round1/188_c02_manh_v0.xml",
+    "Nộp/cvat_export/round1/188_c03_mai_v0.xml",
+    "Nộp/cvat_export/round1/188_c04_manh_v0.xml",
+    "Nộp/cvat_export/round1/188_c05_thuong_v0.xml",
+    "Nộp/cvat_export/round1/188_c06_thuong_v0.xml",
+    "Nộp/cvat_export/round1/188_c07_thuong_v0.xml",
+    "Nộp/cvat_export/round1/188_c09_manh_v0.xml"
+  ],
+  "confirmed_samples": 0,
+  "tracking_counts": {
+    "QCV-21": 6,
+    "QCV-23": 223,
+    "QCV-24": 70
+  },
+  "qc1_qc2_legacy_status": "Official QC1-01…12 and QC2-13…20 definitions not in the Lab HTML"
+}

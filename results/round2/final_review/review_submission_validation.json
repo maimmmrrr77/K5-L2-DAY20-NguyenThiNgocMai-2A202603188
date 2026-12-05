@@ -1,0 +1,1015 @@
+{
+  "files": [
+    {
+      "file": "Nộp/cvat_export/round2/188_c08_mai_v1.xml",
+      "clip": "c08",
+      "issues": [],
+      "tracks": 12,
+      "shapes": 161,
+      "evaluator_warnings": [
+        "missing_original_size_not_verified"
+      ],
+      "visible_shapes": 155,
+      "status": "AUTO_PASS",
+      "frames_with_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "labels_by_frame": [
+        7,
+        7,
+        6,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        8
+      ],
+      "consecutive_duplicate_vertices": 0
+    },
+    {
+      "file": "Nộp/cvat_export/round2/188_c08_manh_v1.xml",
+      "clip": "c08",
+      "issues": [],
+      "tracks": 10,
+      "shapes": 160,
+      "evaluator_warnings": [
+        "missing_original_size_not_verified"
+      ],
+      "visible_shapes": 159,
+      "status": "AUTO_PASS",
+      "frames_with_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "labels_by_frame": [
+        8,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9
+      ],
+      "consecutive_duplicate_vertices": 0
+    },
+    {
+      "file": "Nộp/cvat_export/round2/188_c08_thuong_v1.xml",
+      "clip": "c08",
+      "issues": [],
+      "tracks": 12,
+      "shapes": 205,
+      "evaluator_warnings": [
+        "missing_original_size_not_verified"
+      ],
+      "visible_shapes": 202,
+      "status": "AUTO_PASS",
+      "frames_with_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "labels_by_frame": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "consecutive_duplicate_vertices": 0
+    },
+    {
+      "file": "Nộp/cvat_export/round2/188_c10_mai_v1.xml",
+      "clip": "c10",
+      "issues": [],
+      "tracks": 12,
+      "shapes": 163,
+      "evaluator_warnings": [
+        "missing_original_size_not_verified"
+      ],
+      "visible_shapes": 159,
+      "status": "AUTO_PASS",
+      "frames_with_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "labels_by_frame": [
+        7,
+        8,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        8,
+        8,
+        9,
+        9,
+        9,
+        8
+      ],
+      "consecutive_duplicate_vertices": 0
+    },
+    {
+      "file": "Nộp/cvat_export/round2/188_c10_manh_v1.xml",
+      "clip": "c10",
+      "issues": [],
+      "tracks": 15,
+      "shapes": 192,
+      "evaluator_warnings": [
+        "missing_original_size_not_verified"
+      ],
+      "visible_shapes": 187,
+      "status": "AUTO_PASS",
+      "frames_with_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "labels_by_frame": [
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        10,
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        11,
+        11
+      ],
+      "consecutive_duplicate_vertices": 0
+    },
+    {
+      "file": "Nộp/cvat_export/round2/188_c10_thuong_v1.xml",
+      "clip": "c10",
+      "issues": [],
+      "tracks": 9,
+      "shapes": 168,
+      "evaluator_warnings": [
+        "missing_original_size_not_verified"
+      ],
+      "visible_shapes": 168,
+      "status": "AUTO_PASS",
+      "frames_with_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "labels_by_frame": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "consecutive_duplicate_vertices": 0
+    },
+    {
+      "file": "Nộp/cvat_export/team_gold/188_c08_team_gold_candidate.xml",
+      "clip": "c08",
+      "issues": [],
+      "tracks": 12,
+      "shapes": 146,
+      "evaluator_warnings": [],
+      "visible_shapes": 140,
+      "status": "AUTO_PASS",
+      "frames_with_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "labels_by_frame": [
+        8,
+        7,
+        7,
+        7,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        7,
+        7,
+        8,
+        7,
+        8,
+        7
+      ],
+      "consecutive_duplicate_vertices": 0
+    },
+    {
+      "file": "Nộp/cvat_export/team_gold/188_c10_team_gold_candidate.xml",
+      "clip": "c10",
+      "issues": [],
+      "tracks": 9,
+      "shapes": 126,
+      "evaluator_warnings": [],
+      "visible_shapes": 123,
+      "status": "AUTO_PASS",
+      "frames_with_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "labels_by_frame": [
+        6,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "consecutive_duplicate_vertices": 0
+    }
+  ],
+  "private_qc_candidate": {
+    "file": "results/round2/final_review/qc_repairs/188_c03_mai_qc_candidate.xml",
+    "clip": "c03",
+    "issues": [
+      {
+        "track_id": "1",
+        "frame": 0,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "1",
+        "frame": 1,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "1",
+        "frame": 2,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "1",
+        "frame": 3,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "1",
+        "frame": 4,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "1",
+        "frame": 5,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "1",
+        "frame": 6,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "1",
+        "frame": 7,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "1",
+        "frame": 8,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "1",
+        "frame": 9,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 0,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 1,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 2,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 3,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 4,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 5,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 6,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 7,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 9,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 10,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 11,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 12,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 13,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 14,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 15,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 16,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 17,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 18,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "2",
+        "frame": 19,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "3",
+        "frame": 0,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "3",
+        "frame": 1,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "4",
+        "frame": 0,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "4",
+        "frame": 1,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "4",
+        "frame": 2,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "4",
+        "frame": 3,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "4",
+        "frame": 4,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "4",
+        "frame": 5,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "6",
+        "frame": 1,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "6",
+        "frame": 2,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "7",
+        "frame": 4,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "7",
+        "frame": 5,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "8",
+        "frame": 6,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "8",
+        "frame": 7,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "8",
+        "frame": 8,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "8",
+        "frame": 9,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "8",
+        "frame": 10,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "8",
+        "frame": 11,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "9",
+        "frame": 6,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "9",
+        "frame": 7,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "11",
+        "frame": 7,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "11",
+        "frame": 8,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "12",
+        "frame": 7,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "12",
+        "frame": 8,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "14",
+        "frame": 8,
+        "label": "traffic_light",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "14",
+        "frame": 9,
+        "label": "traffic_light",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "15",
+        "frame": 8,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "15",
+        "frame": 9,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "16",
+        "frame": 8,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "16",
+        "frame": 9,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "17",
+        "frame": 9,
+        "label": "traffic_light",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "17",
+        "frame": 10,
+        "label": "traffic_light",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "18",
+        "frame": 9,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "18",
+        "frame": 10,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "18",
+        "frame": 12,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "18",
+        "frame": 13,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "18",
+        "frame": 14,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "18",
+        "frame": 15,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "18",
+        "frame": 16,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "18",
+        "frame": 17,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "18",
+        "frame": 18,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "18",
+        "frame": 19,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "19",
+        "frame": 9,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "19",
+        "frame": 10,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "21",
+        "frame": 14,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "21",
+        "frame": 15,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "21",
+        "frame": 16,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "21",
+        "frame": 17,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      },
+      {
+        "track_id": "21",
+        "frame": 18,
+        "label": "traffic_sign",
+        "detail": "invalid or duplicate attribute edge_zone=false"
+      }
+    ],
+    "tracks": 22,
+    "shapes": 107,
+    "evaluator_warnings": [],
+    "visible_shapes": 82,
+    "status": "AUTO_FAIL"
+  },
+  "visible_labels": 1293,
+  "tracks": 91,
+  "round1_before": {
+    "Nộp/cvat_export/round1/188_c01_mai_v0.xml": "5188220a195b33be1808f82abba471d8a2ebae9a369b4aa72ae8b4a3e38315ca",
+    "Nộp/cvat_export/round1/188_c02_manh_v0.xml": "b5aaa1ced0b06945610468a9852f47c4ac73251995d154bad2ac882b40b1f25c",
+    "Nộp/cvat_export/round1/188_c03_mai_v0.xml": "5e2311e09730dd190675ade7fd8217da5e0dd3626899d26986ed364d87751632",
+    "Nộp/cvat_export/round1/188_c04_manh_v0.xml": "8941d7ddf5614a1abb4ff1d73764647efa9e1e46ad64f4ae98659a6a5e3aaa83",
+    "Nộp/cvat_export/round1/188_c05_thuong_v0.xml": "574c91176c0b5d6fa6f32f4528a1e61e24eab6c559779853a7f09cdb8f703a6b",
+    "Nộp/cvat_export/round1/188_c06_thuong_v0.xml": "e224ec9cf3fd1132725740e6c945821ebe8ee146d70be574251a52740f99f4c1",
+    "Nộp/cvat_export/round1/188_c07_thuong_v0.xml": "743766e809eabaea41524011376b34fe3b513b4e2ba2ccb3ad1bf7315f5e5e8a",
+    "Nộp/cvat_export/round1/188_c08_mai_v0.xml": "6352675eb7d4de18874377e60b459d2d8307ff2aed168a6e3c8258ffd8e5eee8",
+    "Nộp/cvat_export/round1/188_c08_manh_v0.xml": "47f2614440eaddecdeee1fbbc3a5c53b0b3af2e9437f25dd092dcc123df193ea",
+    "Nộp/cvat_export/round1/188_c08_thuong_v0.xml": "fdc707718e4cdaab08ac2a368fcf130022cef399a9ffb7f21adbb26f2a873d77",
+    "Nộp/cvat_export/round1/188_c09_manh_v0.xml": "173e2312f45b5cd35a3e900f427610e958bea28c5058c5ad6ac65af09f6f7934",
+    "Nộp/cvat_export/round1/188_c10_mai_v0.xml": "1663f279811017906c25fc76f898af691385ae6a4e31fdf800ba2f3b75511aea",
+    "Nộp/cvat_export/round1/188_c10_manh_v0.xml": "7604ac63568de93b211a78b13d766d971c3e6b254a77cb86e94fb8a72a639902",
+    "Nộp/cvat_export/round1/188_c10_thuong_v0.xml": "2109ccb47d1fd1e99b3a8b909d330af5a2a3fd3ffbd5a56a845453128bbd15d6"
+  },
+  "round1_after": {
+    "Nộp/cvat_export/round1/188_c01_mai_v0.xml": "5188220a195b33be1808f82abba471d8a2ebae9a369b4aa72ae8b4a3e38315ca",
+    "Nộp/cvat_export/round1/188_c02_manh_v0.xml": "b5aaa1ced0b06945610468a9852f47c4ac73251995d154bad2ac882b40b1f25c",
+    "Nộp/cvat_export/round1/188_c03_mai_v0.xml": "5e2311e09730dd190675ade7fd8217da5e0dd3626899d26986ed364d87751632",
+    "Nộp/cvat_export/round1/188_c04_manh_v0.xml": "8941d7ddf5614a1abb4ff1d73764647efa9e1e46ad64f4ae98659a6a5e3aaa83",
+    "Nộp/cvat_export/round1/188_c05_thuong_v0.xml": "574c91176c0b5d6fa6f32f4528a1e61e24eab6c559779853a7f09cdb8f703a6b",
+    "Nộp/cvat_export/round1/188_c06_thuong_v0.xml": "e224ec9cf3fd1132725740e6c945821ebe8ee146d70be574251a52740f99f4c1",
+    "Nộp/cvat_export/round1/188_c07_thuong_v0.xml": "743766e809eabaea41524011376b34fe3b513b4e2ba2ccb3ad1bf7315f5e5e8a",
+    "Nộp/cvat_export/round1/188_c08_mai_v0.xml": "6352675eb7d4de18874377e60b459d2d8307ff2aed168a6e3c8258ffd8e5eee8",
+    "Nộp/cvat_export/round1/188_c08_manh_v0.xml": "47f2614440eaddecdeee1fbbc3a5c53b0b3af2e9437f25dd092dcc123df193ea",
+    "Nộp/cvat_export/round1/188_c08_thuong_v0.xml": "fdc707718e4cdaab08ac2a368fcf130022cef399a9ffb7f21adbb26f2a873d77",
+    "Nộp/cvat_export/round1/188_c09_manh_v0.xml": "173e2312f45b5cd35a3e900f427610e958bea28c5058c5ad6ac65af09f6f7934",
+    "Nộp/cvat_export/round1/188_c10_mai_v0.xml": "1663f279811017906c25fc76f898af691385ae6a4e31fdf800ba2f3b75511aea",
+    "Nộp/cvat_export/round1/188_c10_manh_v0.xml": "7604ac63568de93b211a78b13d766d971c3e6b254a77cb86e94fb8a72a639902",
+    "Nộp/cvat_export/round1/188_c10_thuong_v0.xml": "2109ccb47d1fd1e99b3a8b909d330af5a2a3fd3ffbd5a56a845453128bbd15d6"
+  },
+  "output_sha256": {
+    "Nộp/cvat_export/round2/188_c08_mai_v1.xml": "0a3cdd39617d6dad15862ebb24662d79a2bd4d6f8c12e0dae237b6e55fcac9fe",
+    "Nộp/cvat_export/round2/188_c08_manh_v1.xml": "f3374ea4e9c2c853eca05ebf95b04ea34fe5abcdeb84fda205a0b58e5f41c283",
+    "Nộp/cvat_export/round2/188_c08_thuong_v1.xml": "e25d5b47c547a49bb9c649708d4890eff0509e29c26eeb985429304573bf454e",
+    "Nộp/cvat_export/round2/188_c10_mai_v1.xml": "2f35d494f9f3cab7ac7134422e5947dededc291b4c0eeedb753cc3dd38858093",
+    "Nộp/cvat_export/round2/188_c10_manh_v1.xml": "5b79d654cfdd44bc9b5d9d5cc7ca461a1a142b39fe16eb240e65416708bb72ab",
+    "Nộp/cvat_export/round2/188_c10_thuong_v1.xml": "f4f3fd62a075aa895cd6875d9e3d64e37cc63f4285af7ec3964d53d740fa2bb3",
+    "Nộp/cvat_export/team_gold/188_c08_team_gold_candidate.xml": "ac6d03cd72245e3c8280a8fb66f290b8288f6d6da73d985fe39f2e0025dd7106",
+    "Nộp/cvat_export/team_gold/188_c10_team_gold_candidate.xml": "07b95bbe2aea4f7d9227efa3b15da264400eeeaf3de48d38b6e9c74ee7397a35"
+  },
+  "evaluator_sha256": "6213f91d6ab222d31e986318a2a8e594ed4a4185fedd34ea0fd6003218b63a4d",
+  "iaa_config": {
+    "input": "Nộp\\cvat_export\\round2",
+    "out": "results\\iaa_v1",
+    "version": "v1",
+    "team": "188",
+    "clips": [
+      "c08",
+      "c10"
+    ],
+    "frames": 20,
+    "iou": 0.5,
+    "lane_buffer": 5.0
+  },
+  "iaa_command": [
+    "iaa\\iaa_video.py",
+    "--input",
+    "Nộp\\cvat_export\\round2",
+    "--out",
+    "results\\iaa_v1",
+    "--team",
+    "188",
+    "--clips",
+    "c08",
+    "c10",
+    "--version",
+    "v1",
+    "--frames",
+    "20",
+    "--iou",
+    "0.5",
+    "--lane-buffer",
+    "5"
+  ],
+  "iaa_identical_csv": true,
+  "cvat_import_export_verified": false
+}
