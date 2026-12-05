@@ -9,8 +9,8 @@
 | Thành viên | Họ tên | MSV | Round 1 | Round 2 |
 |---|---|---|---|
 | TV1 | Nguyễn Thị Ngọc Mai | 2A202603188 | Data Lead + Annotator | Guideline Owner |
-| TV2 | Họ tên | MSV | Reviewer + Annotator | Annotator chính |
-| TV3 | Họ tên | MSV | Guideline Owner + Annotator | Reviewer |
+| TV2 | Phạm Đức Mạnh | 2A202603079 | Reviewer + Annotator | Annotator chính |
+| TV3 | Bùi Thị Thường | 2A202603136 | Guideline Owner + Annotator | Reviewer |
 
 ## 2. Phân chia dữ liệu
 
@@ -57,8 +57,8 @@ Ghi các điểm còn phân vân vào edge-case log. Chốt bốn lớp dự ki�
 
 | TV1 | TV2 | TV3 |
 |---|---|---|
-| 188_c08_ann1 | 188_c08_ann2 | 188_c08_ann3 |
-| 188_c10_ann1 | 188_c10_ann2 | 188_c10_ann3 |
+| 188_c08_ann1 | 188_c08_ann2 | 188_c08_thuong_v0 |
+| 188_c10_ann1 | 188_c10_ann2 | 188_c10_thuong_v0 |
 | 188_c01 | 188_c02 | 188_c06 |
 | 188_c03 | 188_c04 | 188_c07 |
 | 188_c05 | 188_c09 | — |
